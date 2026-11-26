@@ -683,7 +683,7 @@
       { nome: 'São Paulo, capital', curta: 'São Paulo', texto: [
         'São Paulo é a maior cidade da América do Sul, com cerca de 11,5 milhões de habitantes na capital e mais de 20 milhões na região metropolitana, e tem o maior PIB entre os municípios do país. Aqui estão a bolsa de valores, as sedes dos principais bancos e empresas, hospitais e universidades de referência nacional, a maior rede de metrô e trens do Brasil e dois aeroportos, Congonhas e Guarulhos.',
         'No mercado imobiliário, os bairros entre a Avenida Paulista e a Faria Lima lideram a procura: Pinheiros, Jardins, Vila Olímpia, Itaim, Perdizes e Vila Mariana. São ruas arborizadas, com gastronomia, parques, hospitais e estações de metrô, onde os lançamentos compactos, com lazer completo e serviços no prédio, têm alta demanda de moradia e de locação, de executivos, estudantes e profissionais da saúde.'
-      ], construtoras: ['Cyrela', 'Mitre', 'Even', 'EZTEC', 'Capital Concreto', 'Vitacon', 'Trisul', 'Tegra', 'Lavvi', 'Adolpho Lindenberg', 'JHSF', 'Paulo Mauro', 'Planik', 'Nortis', 'AW Realty', 'Munir Abbud', 'Benx', 'R. Yasbek', 'Bianchi Realty', 'Courchevel Incorporadora', 'One', 'Lampur', 'Living', 'WDS', 'Kallas', 'Meta'] },
+      ], construtoras: ['Cyrela', 'Mitre', 'Even', 'EZTEC', 'Capital Concreto', 'Vitacon', 'Trisul', 'Tegra', 'Lavvi', 'Adolpho Lindenberg', 'JHSF', 'Paulo Mauro', 'Planik', 'Nortis', 'AW Realty', 'Munir Abbud', 'Benx', 'R. Yasbek', 'Bianchi Realty', 'Courchevel Incorporadora', 'One', 'Lampur', 'Living', 'WDS', 'Kallas', 'Meta', 'Fraiha'] },
       // (10/11/2026) a Living (Grupo Cyrela) entrou com tres empreendimentos no ABC paulista; textos meus, a confirmar
       // (11/11/2026) Sao Caetano entrou com o Casa Parque Ceramica, da Mitre com a Basilar
       { nome: 'Santo André, São Bernardo do Campo e São Caetano do Sul', curta: 'Grande ABC', lista: ['Santo André', 'São Bernardo do Campo', 'São Caetano do Sul'], quantas: 3, texto: [
@@ -979,6 +979,15 @@
   var WD = 'fotos/parcerias/wds/';
   // (18/11/2026) Kallas: prefixos Knn pelo numero do book kNN (scratchpad/pdfs/kl/mapa.txt)
   var KL = 'fotos/parcerias/kallas/';
+  // (26/11/2026) Fraiha: prefixos FRnn pelo numero da ficha fNN (scratchpad/fr-novos)
+  var FR = 'fotos/parcerias/fraiha/';
+  var FR01 = FR + 'ybira-jurupis/', fotoFR01 = fotoEm(FR01);
+  var FR02 = FR + 'ybira-chibaras/', fotoFR02 = fotoEm(FR02);
+  var FR03 = FR + '145-vianna/', fotoFR03 = fotoEm(FR03);
+  var FR04 = FR + 'park-avenue/', fotoFR04 = fotoEm(FR04);
+  var FR05 = FR + 'san-paolo/', fotoFR05 = fotoEm(FR05);
+  var FR06 = FR + 'park-avenue-studios/', fotoFR06 = fotoEm(FR06);
+  var FR07 = FR + 'expand/', fotoFR07 = fotoEm(FR07);
   // (19/11/2026) Meta: prefixos MEnn pelo numero do book mNN (scratchpad/pdfs/mt/mapa.txt); MT e da Mitre
   var ME = 'fotos/parcerias/meta/';
   var ME01 = ME + 'the-club/', fotoME01 = fotoEm(ME01);
@@ -2970,6 +2979,48 @@
     numeros: [['600 m', 'da Praça Vinicius de Moraes'], ['1,4 km', 'do Hospital Albert Einstein'], ['1,7 km', 'do Clube Paineiras'], ['4 km', 'do JK Iguatemi']],
     polos: 'Por perto: Praça Vinicius de Moraes, Clube Paineiras, Parque Alfredo Volpi, Clube Pinheiros, Parque do Povo, Colégio Miguel de Cervantes, Colégio Porto Seguro, Colégio Santo Américo, Avenues School, Shopping Cidade Jardim, JK Iguatemi, Shopping Iguatemi, Hospital Albert Einstein, Hospital São Luiz e Laboratório Fleury.',
     fonte: 'Fonte: book do Casa Arbo (Meta Incorporadora), com as distâncias citadas no próprio material.'
+  };
+  var REG_FR01 = {
+    titulo: 'A região · Moema',
+    texto: 'Moema é um dos bairros mais desejados de São Paulo, com um dos mais altos IDHs da cidade (0,961): ruas arborizadas, cafés, restaurantes, mercados e serviços que permitem resolver a vida a pé, a poucos minutos do Parque Ibirapuera. O empreendimento fica numa esquina da Alameda dos Jurupis com a Avenida Moema, perto da gastronomia de Osteria Zucco, Aguzzo Cucina e Toro Sushi, de escolas como Colégio CONSA, Escola Bilíngue Twice e Escola Catamarã e de clubes como o Esporte Clube Sírio e o Clube Atlético Monte Líbano.',
+    numeros: [['0,961', 'IDH de Moema, um dos mais altos da cidade'], ['cerca de 1 km', 'do Shopping Ibirapuera'], ['cerca de 2 km', 'do Parque Ibirapuera']],
+    polos: 'Por perto: Parque Ibirapuera, MAM, Fundação Bienal, Shopping Ibirapuera, Parque das Bicicletas, Esporte Clube Sírio, Clube Atlético Monte Líbano, Livraria da Vila, Colégio CONSA, Escola Bilíngue Twice, Escola Catamarã, Escola Morumbi, Osteria Zucco, Aguzzo Cucina, Toro Sushi, Huto, Farabbud, Casa Almeida e Spa L\'Occitane.',
+    fonte: 'Fonte: book e ficha do Fraiha Ybirá Jurupis (Fraiha Incorporadora), com os lugares e o IDH citados no material (IDH segundo o ArchDaily Brasil); o book não traz distâncias, e as de 1 km e 2 km são estimativas aproximadas pelo mapa.'
+  };
+  var REG_FR02 = {
+    titulo: 'A região · Moema',
+    texto: 'Moema é um dos bairros mais desejados de São Paulo, com um dos mais altos IDHs da cidade (0,961): ruas arborizadas, cafés, restaurantes, mercados e serviços que permitem resolver a vida a pé, a poucos minutos do Parque Ibirapuera. O empreendimento ocupa a esquina da Avenida Chibarás com a Alameda dos Maracatins, a 7 minutos a pé da Estação Moema do metrô, perto da gastronomia de Osteria Zucco, Aguzzo Cucina e Toro Sushi, de escolas como Colégio CONSA, Escola Bilíngue Twice e Escola Catamarã e de clubes como o Esporte Clube Sírio e o Clube Atlético Monte Líbano.',
+    numeros: [['7 min', 'a pé da Estação Moema do metrô'], ['0,961', 'IDH de Moema, um dos mais altos da cidade'], ['cerca de 1 km', 'do Shopping Ibirapuera'], ['cerca de 2 km', 'do Parque Ibirapuera']],
+    polos: 'Por perto: Estação Moema, Parque Ibirapuera, MAM, Fundação Bienal, Shopping Ibirapuera, Parque das Bicicletas, Esporte Clube Sírio, Clube Atlético Monte Líbano, Livraria da Vila, Colégio CONSA, Escola Bilíngue Twice, Escola Catamarã, Escola Morumbi, Osteria Zucco, Aguzzo Cucina, Toro Sushi, Huto, Farabbud, Casa Almeida e Spa L\'Occitane.',
+    fonte: 'Fonte: book e ficha do Fraiha Ybirá Chibarás (Fraiha Incorporadora), com os lugares, os 7 minutos até a Estação Moema e o IDH citados no material (IDH segundo o ArchDaily Brasil); as distâncias de 1 km e 2 km não estão no book e são estimativas aproximadas pelo mapa.'
+  };
+  var REG_FR03 = {
+    titulo: 'A região · Pinheiros',
+    texto: 'A Rua Cristiano Viana fica no trecho mais arborizado e residencial de Pinheiros, entre a Rua Teodoro Sampaio e a Avenida Rebouças, na divisa com o Jardim América e a poucos minutos dos Jardins: o book fala em viver o melhor dos dois bairros. Em volta estão o Hospital das Clínicas, a futura unidade do Hospital Albert Einstein, a Estação Oscar Freire da Linha 4 do metrô, o comércio da Rua Oscar Freire e da Rua dos Pinheiros, a Praça Benedito Calixto e restaurantes como Bosco, Arturito, Le Jazz e Les Présidents.',
+    numeros: [['2 min', 'da Avenida Rebouças'], ['5 min', 'do Hospital das Clínicas'], ['6 min', 'da Estação Oscar Freire do metrô'], ['6 min', 'da Rua Oscar Freire']],
+    polos: 'Por perto: Bosco, Adega Santiago, Arturito, Le Jazz, Les Présidents, Gero, Figueira Rubaiyat, Rua Oscar Freire, Shops Jardins, Shopping Iguatemi, Shopping Eldorado, St Marche, Praça Benedito Calixto, Rua dos Pinheiros, Clube Athletico Paulistano, Clube Pinheiros, Museu da Imagem e do Som, DAN Galeria, Zipper Galeria, Casa Santa Luzia, Parque Ibirapuera, Hospital das Clínicas, futura unidade do Hospital Albert Einstein, Alameda Gabriel Monteiro da Silva, Avenida Faria Lima e Avenida Paulista.',
+    fonte: 'Fonte: book do 145/Vianna (Fraiha Incorporadora), com os tempos de deslocamento citados no próprio material.'
+  };
+  var REG_FR04 = {
+    titulo: 'A região · Indianópolis',
+    texto: 'Na esquina da Avenida República do Líbano com a Alameda dos Arapanés, entre Indianópolis e Moema, o Park Avenue tem o Parque Ibirapuera como vizinho e vista para o parque, o Clube Atlético Monte Líbano e o Parque das Bicicletas. A Estação Moema da Linha Lilás do metrô fica a cerca de 600 m a pé, e a Avenida Ibirapuera a 140 m; por perto estão a Praça Cidade de Milão, a Praça Pereira Coutinho, o Shopping Ibirapuera, o JK Iguatemi, o MAC USP, a Cinemateca Brasileira, escolas como Móbile e Lourenço Castanho, os hospitais Alvorada Moema, Edmundo Vasconcelos e São Luiz, e o Aeroporto de Congonhas a 4 km.',
+    numeros: [['300 m', 'do Clube Atlético Monte Líbano'], ['500 m', 'do Parque das Bicicletas'], ['600 m', 'da Estação Moema (Linha Lilás)'], ['3,7 km', 'do JK Iguatemi']],
+    polos: 'Por perto: Parque Ibirapuera, Clube Atlético Monte Líbano, Parque das Bicicletas, Estação Moema e Estação Eucaliptos da Linha Lilás, Praça Cidade de Milão, Praça Pereira Coutinho, Shopping Ibirapuera, JK Iguatemi, MAC USP, Cinemateca Brasileira, Auditório Ibirapuera, Colégio Móbile, Escola Lourenço Castanho, Hospital Alvorada Moema, Hospital Edmundo Vasconcelos, Hospital Rede D\'Or São Luiz, Hospital Santa Paula e Aeroporto de Congonhas.',
+    fonte: 'Fonte: books do Park Avenue e do Park Avenue Studios (Fraiha e EZTEC), com as distâncias citadas no próprio material, estimadas pelo Google Maps.'
+  };
+  var REG_FR05 = {
+    titulo: 'A região · Alto de Pinheiros',
+    texto: 'O Alto de Pinheiros é um bairro de ruas verdes, calmas e arborizadas, com parques e praças que convidam a caminhar ao ar livre. O San Paolo fica na esquina da Rua Vupabussu com a Rua Natingui, a poucos passos da Paróquia Cruz Torta e da Avenida Pedroso de Morais, em frente a bares e restaurantes de referência em São Paulo, como Bráz Pizzaria, Carmella, Pecorino e Bar Pirajá, e a poucos minutos do Instituto Tomie Ohtake, do Colégio Santa Cruz, do Parque Villa-Lobos e dos shoppings Villa-Lobos e Iguatemi.',
+    numeros: [['2 min', 'a pé da Paróquia Cruz Torta'], ['4 min', 'a pé da Avenida Pedroso de Morais'], ['4 min', 'de carro da Marginal Pinheiros'], ['10 min', 'de carro do Parque Villa-Lobos']],
+    polos: 'Por perto: Paróquia Cruz Torta, Avenida Pedroso de Morais, Praça Panamericana, Marginal Pinheiros, Bráz Pizzaria, Carmella, Pecorino, Bar Pirajá, Fábrica Dengo, Bacio di Latte, Instituto Tomie Ohtake, Colégio Santa Cruz, Parque Villa-Lobos, Shopping Villa-Lobos e Shopping Iguatemi. O book cita ainda os condomínios de campo a 1 h a 1 h 45 min: Haras Larissa, Fazenda Boa Vista, Fazenda da Grama, Terras de São José e Quinta da Baroneza.',
+    fonte: 'Fonte: book do San Paolo (Fraiha Incorporadora), com os tempos de deslocamento citados no próprio material, a partir do Google Maps.'
+  };
+  var REG_FR07 = {
+    titulo: 'A região · Pinheiros',
+    texto: 'O Expand fica no trecho baixo da Rua Cardeal Arcoverde, no lado de Pinheiros que o book descreve entre a Marginal Pinheiros, a Avenida Faria Lima, a Avenida Eusébio Matoso e a Avenida Professor Frederico Hermann Júnior: a região da Faria Lima que mais atraiu investimentos nos últimos anos, hoje referência em gastronomia, cultura, entretenimento e acessibilidade. Em volta estão o Largo da Batata, a Estação Faria Lima da Linha 4 do metrô, os escritórios da Faria Lima, o Shopping Eldorado e o acesso à Marginal Pinheiros.',
+    numeros: [['Faria Lima', 'o principal eixo de negócios da cidade, ao lado'], ['Linha 4', 'Estação Faria Lima do metrô, no Largo da Batata'], ['Marginal', 'acesso rápido à Marginal Pinheiros'], ['Eldorado', 'Shopping Eldorado na vizinhança']],
+    polos: 'Por perto: Marginal Pinheiros, Largo da Batata, Estação Faria Lima do metrô (Linha 4), Avenida Faria Lima, Avenida Eusébio Matoso, Avenida Professor Frederico Hermann Júnior e Shopping Eldorado.',
+    fonte: 'Fonte: book do Expand (Fraiha Incorporadora), que cita os polos da região mas não traz distâncias; a descrição do entorno complementa o book com o mapa da cidade.'
   };
   var ZS_IPIRANGA_MITRE = {
     titulo: 'A região · Alto do Ipiranga e Vila Gumercindo',
@@ -16200,6 +16251,202 @@
         fotos: [fotoME01('fachada-residences', 'Fachada das residences', true), fotoME01('fotomontagem', 'Fotomontagem com a vista da cidade'), fotoME01('fachada-studios-offices', 'Fachada de studios e offices', true), fotoME01('fachada-detalhe', 'Detalhe da fachada das residences'), fotoME01('entrada-residences', 'Entrada das residences'), fotoME01('lazer-10-pavimento', 'Lazer no 10º pavimento'), fotoME01('piscina-raia-25m', 'Piscina com raia de 25 m'), fotoME01('piscina-coberta', 'Piscina coberta climatizada'), fotoME01('pickleball', 'Pickleball arena'), fotoME01('padel', 'Padel arena'), fotoME01('beach-tennis', 'Beach tennis arena'), fotoME01('fitness', 'Fitness'), fotoME01('bbq-gourmet', 'BBQ gourmet & coffee lounge'), fotoME01('gourmet-deck', 'Gourmet deck'), fotoME01('quadra-recreativa', 'Quadra recreativa'), fotoME01('jogos-sport-bar', 'Jogos e sport bar'), fotoME01('brinquedoteca', 'Brinquedoteca'), fotoME01('beauty-center', 'Beauty center'), fotoME01('lobby-residences', 'Lobby das residences'), fotoME01('living-integrado', 'Living integrado da residence'), fotoME01('suite-master', 'Suíte master'), fotoME01('penthouse', 'Penthouse'), fotoME01('rooftop-privativo', 'Rooftop privativo da penthouse'), fotoME01('studio-pe-direito-duplo', 'Studio com pé-direito duplo'), fotoME01('fachada-offices-lojas', 'Fachada de offices e lojas'), fotoME01('office', 'Office')]
       }
     ],
+    // (26/11/2026) Fraiha Incorporadora: portfolio Oportunidades nov/2026 + books dos Linktrees (scratchpad/pdfs/fr)
+    'Fraiha': [
+      {
+        nome: '145/Vianna',
+        cidade: 'São Paulo, capital', bairro: 'Pinheiros',
+        resumo: '3 e 4 suítes · 207 e 263 m²',
+        tipo: 'Apartamento', status: 'Em obras',
+        texto: 'Uma torre de 108 metros de altura na Rua Cristiano Viana, em Pinheiros, a poucos passos dos Jardins, com apenas dois apartamentos por andar: residências "tailor made" de 207 m² com 3 suítes e de 263 m² com 4 suítes, todas com 3 vagas determinadas e depósito privativo, dois elevadores sociais privativos com controle de acesso por final, altura de 3,15 m de piso a piso, sala integrada ao terraço sem viga aparente e plantas flexíveis, com opções de sala íntima ou living ampliado. Arquitetura de Pablo Slemenson, interiores de Paula Aveiro e paisagismo de Benedito Abbud, com os ambientes externos pensados como prolongamento dos internos. O lazer ocupa o térreo, com lobby de pé-direito duplo, fitness, quadra de beach tennis, coworking, salão de jogos e salão de festas, e o mezanino, com piscina de raia de 25 m, deck molhado, piscina infantil, espaço wellness com sauna, sala de massagem, brinquedoteca de 3 ambientes, playground e quadra de pickleball. Pela tabela da Fraiha de novembro/2026, o empreendimento está em obras, com entrega prevista para abril de 2030.',
+        area: ['Planta tipo de 207 m², 3 suítes', 'Opção de 207 m² com 2 suítes e sala íntima', 'Opção de 207 m² com 3 suítes e living integrado', 'Planta tipo de 263 m², 4 suítes', 'Opção de 263 m² com 3 suítes, sala íntima e suíte master com banhos individuais', 'Opção de 263 m² com 4 suítes e living integrado'],
+        tipologia: 'Apartamentos de 3 e 4 suítes, dois por andar',
+        vagas: '3 vagas determinadas e depósito privativo nas unidades residenciais',
+        torres: '1 torre de 35 pavimentos e 108 m de altura',
+        unidades: '48 apartamentos residenciais, do 7º ao 30º andar (além de unidades não residenciais do 2º ao 6º andar e uma loja)',
+        valores: [
+          'A partir de R$ 5.803.000',
+          '207 m², 3 suítes, 3 vagas e depósito: R$ 5.803.000',
+          '263 m², 4 suítes, 3 vagas e depósito: R$ 7.233.000',
+          'Valores "a partir de" da tabela Oportunidades Fraiha, novembro/2026. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Cristiano Viana, 145 · Pinheiros, São Paulo',
+        infra: { piscina: 'Piscina adulto com raia de 25 m, deck molhado e piscina infantil', academia: 'Amplo fitness', festas: 'Salão de festas com área externa', gourmet: 'Infraestrutura para churrasqueira nos terraços das unidades', kids: 'Brinquedoteca com 3 ambientes e playground', quadra: 'Quadra de beach tennis e quadra de pickleball e recreativa', portaria: 'Portaria, delivery storage e bicicletário', coworking: 'Coworking com 2 ambientes e private meeting room' },
+        lazerGrupos: [['Térreo', ['Lobby com pé-direito duplo', 'Amplo fitness', 'Quadra de beach tennis', 'Coworking', 'Private meeting room', 'Salão de jogos', 'Salão de festas', 'Área externa do salão de festas', 'Delivery storage', 'Bicicletário', 'Vagas de visitantes']], ['1º pavimento (mezanino)', ['Brinquedoteca com 3 ambientes', 'Playground', 'Quadra de pickleball e recreativa', 'Sala de massagem', 'Espaço wellness com sauna', 'Solário', 'Piscina adulto com raia de 25 m', 'Deck molhado', 'Piscina infantil']], ['Também no book', ['Pet place', 'Garagem com comunicação visual da Dea Design']]],
+        diferenciais: ['Apenas dois apartamentos por andar', '2 elevadores sociais privativos por final, com controle de acesso', 'Altura de 3,15 m de piso a piso e sala integrada ao terraço sem viga aparente', 'Plantas flexíveis, com opções de sala íntima e living integrado', 'Persianas motorizadas e aquecimento de piso no banho da suíte master', 'Gerador full para 100% do prédio e aquecimento solar nos banhos e na cozinha', 'Uma tomada para carro elétrico por unidade', 'Reúso de águas pluviais'],
+        creditos: [['Arquitetura', 'Pablo Slemenson Arquitetura'], ['Paisagismo', 'Benedito Abbud'], ['Interiores', 'Paula Aveiro'], ['Comunicação visual da garagem', 'Dea Design'], ['Incorporação', 'Fraiha Incorporadora']],
+        plantas: [{ src: FR03 + 'planta-207.webp', nome: '207 m² · 3 suítes', meta: 'Planta tipo' }, { src: FR03 + 'planta-207-sala-intima.webp', nome: '207 m² · 2 suítes', meta: 'Opção com sala íntima' }, { src: FR03 + 'planta-207-living.webp', nome: '207 m² · 3 suítes', meta: 'Opção com living integrado' }, { src: FR03 + 'planta-263.webp', nome: '263 m² · 4 suítes', meta: 'Planta tipo' }, { src: FR03 + 'planta-263-sala-intima.webp', nome: '263 m² · 3 suítes', meta: 'Opção com sala íntima e suíte master com banhos individuais' }, { src: FR03 + 'planta-263-living.webp', nome: '263 m² · 4 suítes', meta: 'Opção com living integrado' }],
+        implantacao: [{ src: FR03 + 'implantacao.webp', nome: 'Implantação', meta: 'Térreo' }, { src: FR03 + 'implantacao-mezanino.webp', nome: 'Implantação', meta: '1º pavimento (mezanino)' }],
+        legal: 'Idealização: Fraiha Incorporadora Ltda. Incorporadora responsável: VMF Desenvolvimento Imobiliário Ltda. O book (impresso em maio/2025) informa que o projeto estava em aprovação na Prefeitura de São Paulo (SEI 1020.2023/0011972-1), com tipologia mista (unidades residenciais, não residenciais e loja) e memorial de incorporação a ser registrado no 13º Cartório de Registro de Imóveis de São Paulo. Pela tabela Oportunidades Fraiha de novembro/2026, o empreendimento está em obras, com entrega prevista para abril de 2030. Confirme a disponibilidade com a equipe de vendas.',
+        torre: FR03 + 'fachada-torre.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_FR03,
+        fotos: [fotoFR03('fachada-torre', 'Fachada', true), fotoFR03('fachada-vista', 'A torre e a vista de Pinheiros e dos Jardins'), fotoFR03('entrada', 'Entrada principal'), fotoFR03('lobby', 'Lobby com pé-direito duplo'), fotoFR03('fitness', 'Fitness'), fotoFR03('beach-tennis', 'Quadra de beach tennis'), fotoFR03('coworking', 'Coworking'), fotoFR03('salao-de-festas', 'Salão de festas'), fotoFR03('brinquedoteca', 'Brinquedoteca'), fotoFR03('pickleball', 'Quadra de pickleball e recreativa'), fotoFR03('sala-de-massagem', 'Sala de massagem'), fotoFR03('piscina-deck', 'Piscina e deck molhado'), fotoFR03('piscina-raia', 'Piscina com raia de 25 m'), fotoFR03('living-207', 'Living do apartamento de 207 m²'), fotoFR03('suite-master-207', 'Suíte master do apartamento de 207 m², opção 2 suítes'), fotoFR03('living-263', 'Living integrado do apartamento de 263 m²')]
+      },
+      {
+        nome: 'Expand Pinheiros',
+        cidade: 'São Paulo, capital', bairro: 'Pinheiros',
+        resumo: '1 suíte ou 2 dorms. · 48 e 73 m²',
+        tipo: 'Apartamento', status: 'Pronto para morar',
+        texto: 'Pronto para morar na Rua Cardeal Arcoverde, em Pinheiros, na região da Faria Lima, o Expand tem proposta arquitetônica moderna, pórtico de entrada e hall social com acabamentos nobres, circulação livre e arte brasileira. São apartamentos de 48 m² com 1 suíte e 1 ou 2 vagas determinadas e de 73 m² com 2 dormitórios (1 suíte) e 2 vagas determinadas, os dois com ambientes integrados, ampla suíte e amplo terraço; no de 73 m², os banheiros têm iluminação natural. O lazer se divide em duas áreas: no térreo, com mais de 3.400 m², piscina coberta e aquecida com raia de 25 m, piscinas externas, quadra de tênis e futebol, fitness, sauna e sala de massagem, salão de festas, churrasqueira e forno de pizza, brinquedoteca, pet place, coworking, laundry space e bicicletário com ferramentas; no rooftop, espaço gourmet, salão de jogos, sala de TV e terraço com churrasqueira e forno de pizza. As áreas comuns foram entregues equipadas e decoradas. Pela tabela da Fraiha de novembro/2026, as unidades à venda estão mobiliadas e decoradas.',
+        area: ['48 m², 1 suíte, 1 ou 2 vagas (finais 4 e 6)', '73 m², 2 dormitórios sendo 1 suíte, 2 vagas (finais 1 e 3)'],
+        tipologia: 'Apartamentos de 1 suíte e de 2 dormitórios (1 suíte), mobiliados e decorados',
+        vagas: '1 ou 2 vagas determinadas no de 48 m² e 2 vagas determinadas no de 73 m², com vagas para visitantes',
+        torres: '1 torre',
+        unidades: '',
+        valores: [
+          'A partir de R$ 1.809.000',
+          '48 m², 1 suíte, 1 ou 2 vagas: R$ 1.809.000',
+          '73 m², 2 dorms. (1 suíte), 2 vagas: R$ 2.531.000',
+          'Valores "a partir de" da tabela Oportunidades Fraiha, novembro/2026, para unidades mobiliadas e decoradas. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Cardeal Arcoverde, 2958 · Pinheiros, São Paulo',
+        infra: { piscina: 'Piscina coberta e aquecida com raia de 25 m e piscinas externas', academia: 'Fitness', festas: 'Salão de festas', gourmet: 'Espaço gourmet e terraço com churrasqueira e forno de pizza no rooftop', kids: 'Brinquedoteca', quadra: 'Quadra de tênis e futebol', portaria: 'Pórtico de entrada e hall social', coworking: 'Coworking' },
+        lazerGrupos: [['Térreo', ['Piscina coberta e aquecida com raia de 25 m', 'Piscinas externas', 'Quadra de tênis e futebol', 'Fitness', 'Sauna e sala de massagem', 'Salão de festas', 'Churrasqueira e forno de pizza', 'Brinquedoteca', 'Pet place & care', 'Coworking', 'Laundry space', 'Bicicletário com ferramentas']], ['Rooftop', ['Espaço gourmet', 'Salão de jogos', 'Sala de TV', 'Terraço com churrasqueira e forno de pizza']]],
+        diferenciais: ['Pronto para morar, com unidades mobiliadas e decoradas', 'Duas áreas de lazer: térreo com mais de 3.400 m² e rooftop', 'Piscina coberta e aquecida com raia de 25 m', 'Fechadura biométrica na entrada social dos apartamentos', 'Infraestrutura para ar-condicionado multi split e persianas automatizadas nos dormitórios', 'Gerador para as áreas comuns e todos os elevadores', 'Áreas comuns entregues equipadas e decoradas', 'Vagas determinadas e vagas para visitantes'],
+        creditos: [['Incorporação', 'Fraiha Incorporadora']],
+        plantas: [{ src: FR07 + 'planta-48.webp', nome: '48 m² · 1 suíte', meta: 'Finais 4 e 6' }, { src: FR07 + 'planta-73.webp', nome: '73 m² · 2 dorms. (1 suíte)', meta: 'Finais 1 e 3' }],
+        legal: 'Realização: Fraiha Incorporadora. O book não traz ficha técnica nem texto legal. Empreendimento pronto; pela tabela Oportunidades Fraiha de novembro/2026, as unidades à venda estão mobiliadas e decoradas. Infraestrutura para ar-condicionado multi split sujeita a consulta de disponibilidade, conforme o book. Confirme a disponibilidade com a equipe de vendas.',
+        torre: FR07 + 'fachada-noturna.webp', notaImagens: 'Fotos do empreendimento pronto e de apartamentos decorados. Móveis e decoração podem variar conforme a unidade.', regiao: REG_FR07,
+        fotos: [fotoFR07('fachada', 'Fachada'), fotoFR07('fachada-noturna', 'A torre à noite', true), fotoFR07('portico', 'Pórtico de entrada'), fotoFR07('hall-social', 'Hall social', true), fotoFR07('vista-aerea', 'Vista aérea do lazer do térreo'), fotoFR07('piscinas-externas', 'Piscinas externas'), fotoFR07('piscina-coberta', 'Piscina coberta e aquecida com raia de 25 m'), fotoFR07('quadra', 'Quadra de tênis e futebol'), fotoFR07('fitness', 'Fitness'), fotoFR07('salao-de-festas', 'Salão de festas'), fotoFR07('churrasqueira', 'Churrasqueira e forno de pizza'), fotoFR07('brinquedoteca', 'Brinquedoteca', true), fotoFR07('pet-place', 'Pet place'), fotoFR07('coworking', 'Coworking'), fotoFR07('espaco-gourmet', 'Espaço gourmet no rooftop'), fotoFR07('salao-de-jogos', 'Salão de jogos no rooftop'), fotoFR07('terraco-rooftop', 'Terraço com churrasqueira e forno de pizza no rooftop'), fotoFR07('varanda-73', 'Varanda do apartamento de 73 m²'), fotoFR07('living-73', 'Living do apartamento de 73 m²'), fotoFR07('living-48', 'Living do apartamento de 48 m²'), fotoFR07('dormitorio-48', 'Dormitório do apartamento de 48 m²')]
+      },
+      {
+        nome: 'Park Avenue',
+        cidade: 'São Paulo, capital', bairro: 'Indianópolis',
+        resumo: '3 e 4 suítes · 240 e 298 m²',
+        tipo: 'Apartamento', status: 'Pronto para morar',
+        texto: 'Pronto para morar, o Park Avenue une a Fraiha e a EZTEC numa torre de 102 m de altura na esquina da Avenida República do Líbano com a Alameda dos Arapanés, com o Parque Ibirapuera como vizinho. São 21 pavimentos tipo e coberturas duplex, com apenas 2 apartamentos por andar e 44 unidades no total: plantas de 240 m² com 3 suítes e de 298 m² com 4 suítes, ambas com opção de family room, 4 vagas determinadas e depósito, e coberturas de 464 e 579 m² com 6 vagas. A arquitetura de Pablo Slemenson põe o acesso pela Alameda dos Arapanés, mais tranquila, e volta as salas para a vista do Parque Ibirapuera e do Clube Monte Líbano, com pé-direito alto (piso a piso de 3,20 m), grandes caixilhos e planta estruturalmente flexível. Os interiores são de Fernanda Marques, com materiais nobres e naturais, e o paisagismo de Alex Hanazaki distribui o verde pelos espaços de uso comum. O lazer se divide em três níveis: térreo com salão de festas, salão de jogos, brinquedoteca e playground; 3º pavimento com o Wellness Center e a piscina de 25 metros; e 4º pavimento com piscinas adulto e infantil, bar, solarium, lounges e fitness com vista para o parque.',
+        area: ['Final 2: 240 m², 3 suítes, 4 vagas e depósito', 'Final 2, opção: 240 m², 2 suítes + family room', 'Final 1: 298 m², 4 suítes, 4 vagas e depósito', 'Final 1, opção: 298 m², 3 suítes + family room', 'Coberturas duplex de 464 m² e 579 m², 4 suítes e 6 vagas, com elevador privativo'],
+        tipologia: 'Apartamentos de 3 e 4 suítes e coberturas duplex',
+        vagas: '4 vagas determinadas e depósito (6 vagas nas coberturas)',
+        torres: '1 torre de 102 m de altura',
+        unidades: '44 unidades, 2 por andar',
+        valores: [
+          'A partir de R$ 11.816.220',
+          '240 m², 3 suítes, 4 vagas e depósito: R$ 11.816.220',
+          '298 m², 4 suítes, 4 vagas e depósito: R$ 14.620.790',
+          'Valores "a partir de" da tabela Oportunidades Fraiha, novembro/2026. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Alameda dos Arapanés, 65, esquina com a Av. República do Líbano · Indianópolis, São Paulo',
+        infra: { piscina: 'Piscina de 25 metros no Wellness Center, piscina adulto com deck molhado e piscina infantil', academia: 'Fitness cardio, musculação, multiúso e externo', festas: 'Salão de festas com copa e jardim de apoio', gourmet: 'Bar lounge na piscina', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria, delivery storage e sala para motoristas com WC', coworking: 'Meeting room' },
+        lazerGrupos: [['Térreo', ['Lobby', 'Portaria', 'Delivery storage', 'Meeting room', 'Pet place', 'Sala para motoristas com WC', 'Salão de festas com copa e jardim de apoio', 'Salão de jogos', 'Brinquedoteca', 'Playground']], ['3º pavimento · Wellness Center', ['Piscina de 25 metros', 'Sala de massagem', 'Sauna seca', 'Hidromassagem']], ['4º pavimento · Lazer', ['Lobby', 'Piscina adulto', 'Deck molhado', 'Piscina infantil', 'Bar lounge piscina', 'Solarium', 'Lounges externos', 'Fitness cardio', 'Fitness musculação', 'Fitness multiúso', 'Fitness externo']]],
+        diferenciais: ['Vista para o Parque Ibirapuera, o Clube Monte Líbano e o Parque das Bicicletas', 'Apenas 2 apartamentos por andar, com 2 elevadores sociais de alta velocidade por final', 'Piso a piso de 3,20 m', 'Ponto de recarga de carro elétrico por unidade', 'Gerador para 100% do prédio', 'Aquecimento solar central para banhos e cozinha', 'Tratamento acústico no contrapiso do living e das suítes', 'Piso aquecido no banho da suíte master'],
+        creditos: [['Arquitetura', 'Pablo Slemenson'], ['Interiores', 'Fernanda Marques'], ['Paisagismo', 'Alex Hanazaki'], ['Realização', 'EZTEC'], ['Construção', 'Fraiha'], ['Incorporação', 'Fraiha']],
+        plantas: [{ src: FR04 + 'planta-240.webp', nome: '240 m² · 3 suítes', meta: 'Final 2, sala integrada' }, { src: FR04 + 'planta-240-opcao.webp', nome: '240 m² · 2 suítes + family room', meta: 'Final 2, planta opção' }, { src: FR04 + 'planta-298.webp', nome: '298 m² · 4 suítes', meta: 'Final 1, sala integrada' }, { src: FR04 + 'planta-298-opcao.webp', nome: '298 m² · 3 suítes + family room', meta: 'Final 1, planta opção' }],
+        implantacao: [{ src: FR04 + 'implantacao.webp', nome: 'Implantação', meta: 'Pavimento térreo' }, { src: FR04 + 'implantacao-lazer.webp', nome: 'Implantação', meta: '3º pavimento (Wellness Center) e 4º pavimento (lazer)' }],
+        legal: 'Realização: EZTEC; realização e construção: Fraiha. Harisa Empreendimentos Imobiliários S.A., CNPJ 09.371.363/0001-08: registro nº 03 na matrícula 244.188, no 14º Cartório Oficial de Registro de Imóveis de São Paulo, em 01/11/2022. Empreendimento pronto. As plantas são ilustrativas e possuem sugestão de decoração; as medidas são de face a face das paredes. Material sujeito a alterações. Confirme a disponibilidade com a equipe de vendas.',
+        torre: FR04 + 'fachada.webp', notaImagens: 'Fotos do empreendimento pronto, do material da Fraiha; plantas ilustrativas, com sugestão de decoração.', regiao: REG_FR04,
+        fotos: [fotoFR04('fachada', 'Fachada', true), fotoFR04('vista-aerea', 'Vista aérea, esquina da Av. República do Líbano com a Al. dos Arapanés'), fotoFR04('entrada-arapanes', 'Entrada pela Alameda dos Arapanés'), fotoFR04('acesso-republica-do-libano', 'Embasamento na Av. República do Líbano'), fotoFR04('lobby', 'Lobby'), fotoFR04('lazer-4-pavimento', 'Lazer do 4º pavimento'), fotoFR04('piscina-adulto', 'Piscina adulto'), fotoFR04('piscina-25m', 'Piscina de 25 metros do Wellness Center'), fotoFR04('lounge-externo', 'Lounge externo'), fotoFR04('salao-de-festas', 'Salão de festas'), fotoFR04('salao-de-jogos', 'Salão de jogos'), fotoFR04('brinquedoteca', 'Brinquedoteca'), fotoFR04('fitness', 'Fitness'), fotoFR04('playground', 'Playground'), fotoFR04('vista-25-andar', 'Vista do 25º andar')]
+      },
+      {
+        nome: 'Park Avenue Studios',
+        cidade: 'São Paulo, capital', bairro: 'Indianópolis',
+        resumo: 'Studios · 22 m²',
+        tipo: 'Studio', status: 'Pronto para morar',
+        texto: 'Pronto para morar, o Park Avenue Studios é o único studio residencial da Avenida República do Líbano, a poucos metros do Parque Ibirapuera e a cerca de 600 m a pé da Estação Moema da Linha Lilás. São 46 studios de 22 m² em dois andares no embasamento do complexo Park Avenue, da Fraiha com a EZTEC, com acesso totalmente independente pela Avenida República do Líbano e uso exclusivamente residencial. A arquitetura é de Pablo Slemenson, com fachada contemporânea Hunter Douglas, e os interiores são de Fernanda Marques. As unidades são entregues com ar-condicionado VRF instalado, e o edifício tem portaria virtual com CFTV, lavanderia coletiva e gerador para as áreas comuns. Um endereço pensado tanto para morar quanto para investir, entre o Parque Ibirapuera, o Clube Monte Líbano e a infraestrutura de Moema.',
+        area: ['Studio de 22 m²'],
+        tipologia: 'Studios residenciais',
+        vagas: 'Sem vaga',
+        torres: '2 andares de studios no embasamento do complexo Park Avenue',
+        unidades: '46 studios',
+        valores: [
+          'A partir de R$ 592.320',
+          'Studio de 22 m², sem vaga: R$ 592.320',
+          'Valores "a partir de" da tabela Oportunidades Fraiha, novembro/2026. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Av. República do Líbano, 2344, esquina com a Al. dos Arapanés · Indianópolis, São Paulo',
+        infra: { piscina: '', academia: '', festas: '', gourmet: '', kids: '', quadra: '', portaria: 'Portaria virtual com CFTV', coworking: '' },
+        lazerGrupos: [['Áreas comuns', ['Lobby', 'Lavanderia coletiva']]],
+        diferenciais: ['Único studio residencial da Av. República do Líbano', 'A poucos metros do Parque Ibirapuera e a 600 m a pé da Estação Moema', 'Acesso totalmente independente pela Av. República do Líbano', 'Exclusivamente residencial', 'Ar-condicionado VRF instalado nas unidades', 'Gerador para as áreas comuns', 'Fachada contemporânea Hunter Douglas'],
+        creditos: [['Arquitetura', 'Pablo Slemenson'], ['Interiores', 'Fernanda Marques'], ['Paisagismo', 'Alex Hanazaki'], ['Realização', 'EZTEC'], ['Construção', 'Fraiha'], ['Incorporação', 'Fraiha']],
+        plantas: [{ src: FR06 + 'planta-22.webp', nome: '22 m² · studio', meta: 'Planta do studio' }],
+        implantacao: [],
+        legal: 'Realização: EZTEC; realização e construção: Fraiha. Harisa Empreendimentos Imobiliários S.A., CNPJ 09.371.363/0001-08: registro nº 03 na matrícula 244.188, no 14º Cartório Oficial de Registro de Imóveis de São Paulo, em 01/11/2022. Empreendimento pronto. As perspectivas e as plantas são ilustrativas, com sugestão de decoração com móveis e utensílios de dimensões comerciais, e não fazem parte do contrato; as medidas são de face a face das paredes. Material sujeito a alterações. Confirme a disponibilidade com a equipe de vendas.',
+        torre: FR06 + 'fachada.webp', notaImagens: 'Perspectivas ilustradas do material da Fraiha, feitas antes da entrega; o empreendimento já está pronto.', regiao: REG_FR04,
+        fotos: [fotoFR06('fachada', 'Fachada do complexo Park Avenue', true), fotoFR06('vista-aerea', 'Vista aérea com o Parque Ibirapuera e o Clube Monte Líbano'), fotoFR06('embasamento', 'Embasamento na Av. República do Líbano'), fotoFR06('lobby', 'Lobby dos studios'), fotoFR06('studio', 'Studio de 22 m²'), fotoFR06('lavanderia', 'Lavanderia coletiva'), fotoFR06('parque-ibirapuera', 'Parque Ibirapuera'), fotoFR06('estacao-moema', 'Estação Moema da Linha Lilás')]
+      },
+      {
+        nome: 'San Paolo',
+        cidade: 'São Paulo, capital', bairro: 'Alto de Pinheiros',
+        resumo: '3 e 4 suítes · 277 e 342 m²',
+        tipo: 'Apartamento', status: 'Pronto para morar',
+        texto: 'Um edifício de 120 metros de altura num terreno de 3.121 m², na esquina da Rua Vupabussu com a Rua Natingui, no Alto de Pinheiros, pronto para morar. São apartamentos de 277 m², com 3 suítes, e de 342 m², com 4 suítes, com vista espetacular, piso a piso de 3,24 m, suíte master com rouparia walk-in e opção de banhos individuais ou integrados, terraço social com previsão para churrasqueira e cooktop, gerador para 100% do prédio, aquecimento solar central e vagas determinadas com depósito privativo. Arquitetura de Pablo Slemenson, interiores de Fernanda Marques, que entrega as áreas comuns equipadas e decoradas, e paisagismo do Cenário Arquitetura da Paisagem. O lazer reúne dois lobbies de 7,7 m de pé-direito, quadra de tênis com apoio, piscinas descobertas adulto e infantil e um wellness & spa center com piscina coberta aquecida e sistema de correnteza para natação, spa com hidromassagem, sauna seca e sala de massagem.',
+        area: ['Planta tipo de 277 m², 3 suítes', 'Planta tipo de 342 m², 4 suítes', 'Piso a piso de 3,24 m'],
+        tipologia: 'Apartamentos de 3 e 4 suítes',
+        vagas: '3 vagas e depósito (277 m²) ou 4 vagas e depósito (342 m²), determinadas, com ponto para carregador de carro elétrico em 1 vaga por apartamento',
+        torres: '1 torre de 120 m de altura, com dois finais e lobbies independentes',
+        unidades: 'Sob consulta',
+        valores: [
+          'A partir de R$ 12.494.000',
+          '277 m², 3 suítes, 3 vagas e depósito: R$ 12.494.000',
+          '342 m², 4 suítes, 4 vagas e depósito: R$ 15.746.000',
+          'Valores "a partir de" da tabela Oportunidades Fraiha, novembro/2026. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Vupabussu, 210, esquina com a Rua Natingui · Alto de Pinheiros, São Paulo',
+        infra: { piscina: 'Piscinas descobertas adulto e infantil e piscina coberta aquecida com sistema de correnteza', academia: 'Fitness amplo com espaço multiúso', festas: 'Salão de festas amplo, com copa e apoio externo', gourmet: 'Previsão para churrasqueira e cooktop no terraço social', kids: 'Brinquedoteca e playground coberto e descoberto', quadra: 'Quadra de tênis com apoio', portaria: 'Portarias social e de serviço com clausura', coworking: 'Coworking equipado para videoconferência' },
+        lazerGrupos: [['Térreo', ['Lobbies dos finais 1 e 2 com 7,7 m de pé-direito', 'Salão de festas amplo', 'Lounge com escada escultural de acesso ao mezanino', 'Fitness amplo com espaço multiúso', 'Sala de massagem', 'Salão de jogos teen e praça teen', 'Brinquedoteca com lavabo', 'Playground coberto e descoberto', 'Quadra de tênis com apoio', 'Coworking equipado para videoconferência', 'Delivery storage com geladeira', 'Pet place']], ['1º pavimento: wellness & spa center', ['Piscinas descobertas adulto e infantil', 'Piscina coberta aquecida Treino Pro, com sistema profissional de correnteza para natação', 'Spa com hidromassagem', 'Sauna seca']]],
+        diferenciais: ['Terreno de 3.121 m² na esquina da Rua Vupabussu com a Rua Natingui', 'Prédio com 120 m de altura e vista espetacular', 'Áreas comuns entregues equipadas e decoradas por Fernanda Marques', 'Piso a piso de 3,24 m e gerador full (100% do prédio)', '6 elevadores de alta velocidade, 2 sociais por final com controle de acesso', 'Suíte master com opção de banhos individuais ou integrados e aquecimento de piso', 'Infraestrutura para ar-condicionado VRF e aspiração central', 'Vagas determinadas com depósito privativo e ponto para carro elétrico', 'Reúso de águas pluviais nos jardins das áreas comuns'],
+        creditos: [['Arquitetura', 'Pablo Slemenson Arquitetura'], ['Interiores', 'Fernanda Marques Arquitetos Associados'], ['Paisagismo', 'Cenário Arquitetura da Paisagem'], ['Subsolos', 'DEA Design'], ['Intermediação', 'Fraiha Vendas'], ['Incorporação', 'Fraiha Incorporadora']],
+        plantas: [{ src: FR05 + 'planta-277.webp', nome: '277 m² · 3 suítes', meta: 'Planta tipo, com sugestão de decoração' }, { src: FR05 + 'planta-342.webp', nome: '342 m² · 4 suítes', meta: 'Planta tipo, com sugestão de decoração' }],
+        implantacao: [{ src: FR05 + 'implantacao.webp', nome: 'Implantação', meta: 'Térreo' }, { src: FR05 + 'implantacao-1-pavimento.webp', nome: 'Implantação', meta: '1º pavimento' }],
+        legal: 'Idealização: Fraiha Incorporadora; intermediação: Fraiha Vendas Negócios Imobiliários Ltda. (CRECI/SP 36.188-J). Incorporadora responsável: Natin Desenvolvimento Imobiliário SPE Ltda.: incorporação registrada em 26/08/2021 sob R.4 na matrícula 151.681 do 10º Cartório de Registro de Imóveis de São Paulo, nos termos da Lei nº 4.591/64. Os móveis, equipamentos, pisos, pia, bancada e churrasqueira do terraço das plantas são sugestão de decoração e não fazem parte do memorial descritivo. A quadra de tênis não tem medidas oficiais. Pela tabela Oportunidades Fraiha de novembro/2026, o empreendimento está pronto para morar. Confirme a disponibilidade com a equipe de vendas.',
+        torre: FR05 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_FR05,
+        fotos: [fotoFR05('fachada', 'Fachada', true), fotoFR05('fachada-dia', 'Fachada durante o dia', true), fotoFR05('fachada-aerea', 'Fotomontagem da fachada no Alto de Pinheiros'), fotoFR05('esquina', 'A esquina da Rua Natingui com a Rua Vupabussu'), fotoFR05('detalhe-fachada', 'Detalhe da fachada'), fotoFR05('lobby', 'Lobby'), fotoFR05('salao-de-festas', 'Salão de festas'), fotoFR05('quadra-de-tenis', 'Quadra de tênis'), fotoFR05('piscinas-descobertas', 'Piscinas descobertas adulto e infantil'), fotoFR05('piscina-coberta', 'Piscina coberta aquecida Treino Pro e spa com hidromassagem'), fotoFR05('sauna-spa', 'Sauna seca e spa com hidromassagem'), fotoFR05('fitness', 'Fitness'), fotoFR05('lounge', 'Lounge'), fotoFR05('brinquedoteca', 'Brinquedoteca'), fotoFR05('suite-master-277', 'Suíte master do apartamento de 277 m²'), fotoFR05('suite-master-342', 'Suíte master do apartamento de 342 m²')]
+      },
+      {
+        nome: 'Ybirá Chibarás',
+        cidade: 'São Paulo, capital', bairro: 'Moema',
+        resumo: '3 suítes · 194 m²',
+        tipo: 'Apartamento', status: 'Lançamento',
+        texto: 'Na esquina da Avenida Chibarás com a Alameda dos Maracatins, a 7 minutos a pé da Estação Moema, o Fraiha Ybirá Chibarás faz parte da Wellbeing Series da Fraiha, em que o bem-estar começa na arquitetura e orienta cada decisão do projeto. É uma torre de 24 pavimentos tipo num terreno de 1.600,62 m², com só 48 apartamentos de 194 m² e 3 suítes, 2 por andar com elevador social privativo por final, 2 a 4 vagas determinadas e fachada ativa com 2 lojas; a Fraiha optou por não ter studios nem unidades HIS. Arquitetura de Pablo Slemenson (PSA Arquitetos), paisagismo de Benedito Abbud, interiores de Paula Aveiro e experiência wellness de Tania Ginjas. No térreo ficam o lobby em madeira, pedra e vegetação, Private Meeting Room, salão de festas com jardim, brinquedoteca, playground, salão de jogos e pet place; no 1º pavimento, amplo fitness, Private Pool House com Vitality Pool gourmet, o Wellness Therapy Center, com Performance Pool aquecida de 25 m, Vitality Pool, Cold Pool, sauna finlandesa e Outdoor Studio Mind & Body, e o Aqua Pavilion, com piscinas adulto e infantil, prainha, pool house e solarium. Os apartamentos têm living amplo, suíte master de cerca de 24 m² com closet, despensa, rouparia e plantas flexíveis. Lançamento em novembro de 2026, com entrega prevista para agosto de 2030.',
+        area: ['194,19 m², 3 suítes (planta padrão e opções com living ampliado)', 'Opções de 194 m² com 2 suítes e living ampliado', 'Terreno de 1.600,62 m²'],
+        tipologia: 'Apartamentos de 3 suítes, 2 por andar',
+        vagas: '2 a 4 vagas determinadas, com ponto para carro elétrico',
+        torres: '1 torre (24 pavimentos tipo)',
+        unidades: '48 apartamentos e 2 lojas na fachada ativa',
+        valores: [
+          'A partir de R$ 4.636.600',
+          '194 m², 3 suítes, 2 a 4 vagas: R$ 4.636.600',
+          'Valores "a partir de" da tabela Oportunidades Fraiha, novembro/2026. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Avenida Chibarás, 321, esquina com a Alameda dos Maracatins · Moema, São Paulo',
+        infra: { piscina: 'Performance Pool de 25 m aquecida e Aqua Pavilion com piscina adulto, infantil e prainha', academia: 'Amplo fitness e Outdoor Studio Mind & Body', festas: 'Salão de festas com copa e jardim', gourmet: 'Private Pool House com Vitality Pool gourmet', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria de segurança com clausuras, projeto da Haganá, e delivery storage', coworking: 'Private Meeting Room' },
+        lazerGrupos: [['Térreo', ['Lobby social', 'Delivery storage', 'Private Meeting Room', 'Salão de festas', 'Jardim do salão de festas', 'Brinquedoteca', 'Playground', 'Salão de jogos', 'Pet place']], ['1º pavimento', ['Amplo fitness', 'Private Pool House com Vitality Pool gourmet']], ['1º pavimento: Wellness Therapy Center', ['Performance Pool de 25 m', 'Wellness Recovery Room', 'Sauna finlandesa', 'Vitality Pool', 'Cold Pool', 'Sensorial Lounge', 'Quiet Lounge', 'Outdoor Studio Mind & Body']], ['1º pavimento: Aqua Pavilion', ['Piscina adulto', 'Banco submerso com hidromassagem', 'Prainha', 'Piscina infantil', 'Pool house', 'Solarium']], ['Subsolo', ['Garagem', 'Bicicletário']]],
+        diferenciais: ['Só 48 apartamentos, 2 por andar, sem studios nem HIS', 'Elevador social privativo por final, com controle de acesso', 'Circuito de spa assinado por Tania Ginjas, com Performance Pool de 25 m aquecida', 'Private Pool House para receber, com uso por reserva', 'Segurança com projeto da Haganá e gerador full para 100% do prédio', 'Suíte master de cerca de 24 m² com closet, despensa e rouparia', 'Terraço com previsão de fechamento em vidro e terraço técnico na área de serviço', 'Aquecimento central solar, infraestrutura VRF, automação e porta blindada com fechadura eletrônica'],
+        creditos: [['Arquitetura', 'Pablo Slemenson · PSA Arquitetos'], ['Paisagismo', 'Benedito Abbud'], ['Interiores', 'Paula Aveiro'], ['Experiência wellness', 'Tania Ginjas'], ['Incorporação', 'Fraiha Incorporadora']],
+        plantas: [{ src: FR02 + 'planta-194.webp', nome: '194 m² · 3 suítes', meta: 'Planta tipo padrão, final 01' }, { src: FR02 + 'planta-194-living-ampliado.webp', nome: '194 m² · 3 suítes', meta: 'Opção living ampliado, final 01' }, { src: FR02 + 'planta-194-final-02.webp', nome: '194 m² · 3 suítes', meta: 'Opção 01, living ampliado, final 02' }, { src: FR02 + 'planta-194-opcao-2.webp', nome: '194 m² · 2 suítes', meta: 'Opção 02, living ampliado, final 01' }, { src: FR02 + 'planta-194-opcao-3.webp', nome: '194 m² · 2 suítes', meta: 'Opção 03, living ampliado, final 01' }],
+        implantacao: [{ src: FR02 + 'implantacao.webp', nome: 'Implantação', meta: 'Térreo' }, { src: FR02 + 'implantacao-1-pavimento.webp', nome: 'Implantação', meta: '1º pavimento: fitness, Wellness Therapy Center e Aqua Pavilion' }],
+        legal: 'Gestão e vendas: Fraiha Incorporadora. Incorporadora responsável: Mabruk Desenvolvimento Imobiliário Ltda. Projeto aprovado na PMSP pelo Alvará de Aprovação de Edificação Nova nº 42631-24-SP-ALV (processo SEI nº 1020.2024/0013536-2); empreendimento incorporado nos termos da Lei 4.591/64, conforme R.1, de 27/07/2026, da matrícula 267.074 do 14º Cartório de Registro de Imóveis de São Paulo. Lançamento em novembro de 2026 e entrega prevista para agosto de 2030, pela tabela Oportunidades Fraiha de novembro/2026. Confirme a disponibilidade com a equipe de vendas.',
+        torre: FR02 + 'fachada-torre.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_FR02,
+        fotos: [fotoFR02('fachada-torre', 'Fachada', true), fotoFR02('fachada', 'A torre vista da esquina'), fotoFR02('embasamento', 'Embasamento na esquina'), fotoFR02('lobby', 'Lobby social'), fotoFR02('performance-pool', 'Performance Pool de 25 m'), fotoFR02('piscina', 'Aqua Pavilion: piscina e prainha'), fotoFR02('pool-house', 'Pool house'), fotoFR02('quiet-lounge', 'Quiet Lounge'), fotoFR02('sauna', 'Sauna finlandesa'), fotoFR02('outdoor-studio', 'Outdoor Studio Mind & Body'), fotoFR02('private-pool-house', 'Private Pool House com Vitality Pool gourmet'), fotoFR02('fitness', 'Amplo fitness'), fotoFR02('salao-de-festas', 'Salão de festas'), fotoFR02('jardim-salao-de-festas', 'Jardim do salão de festas'), fotoFR02('brinquedoteca', 'Brinquedoteca'), fotoFR02('pet-place', 'Pet place'), fotoFR02('living-194', 'Living do apartamento de 194 m²'), fotoFR02('suite-master-194', 'Suíte master do apartamento de 194 m²')]
+      },
+      {
+        nome: 'Ybirá Jurupis',
+        cidade: 'São Paulo, capital', bairro: 'Moema',
+        resumo: '2 e 3 suítes · 103 e 166 m²',
+        tipo: 'Apartamento', status: 'Lançamento',
+        texto: 'Numa das esquinas mais charmosas de Moema, na Alameda dos Jurupis com a Avenida Moema, o Fraiha Ybirá Jurupis abre a Wellbeing Series da Fraiha: um projeto em que o bem-estar orienta todas as decisões, do endereço ao desenho dos apartamentos. São duas torres num terreno de 2.000 m², com apenas 2 apartamentos por andar e 82 unidades no total, sem studios nem unidades HIS: a Torre A tem 22 pavimentos tipo com 44 apartamentos de 166 m² e 3 suítes, e a Torre B tem 19 pavimentos tipo com 38 apartamentos de 103 m² e 2 suítes. Arquitetura de Jonas Birger, paisagismo de Benedito Abbud, interiores de Paula Aveiro, experiência wellness de Tania Ginjas e conceito Longevity Living de Charles Vasserman, com desenho universal sem barreiras e espaços para avós, pais e netos. No térreo ficam lobby, amplo fitness, Recovery Lounge com Infrared Sauna, pilates, beauty studio, coworking, salão de festas, brinquedoteca, playground e bosque; no 1º pavimento, o Wellness Therapy Center, com Performance Pool aquecida e coberta de 20 m, Vitality Pool, Cold Pool, sauna finlandesa e Suíte Termal com jatos, e o Aqua Pavilion, com piscinas adulto e infantil, prainha, solarium, bar, Praça do Fogo e Private Gourmet House. Lançamento em novembro de 2026, com entrega prevista para junho de 2031.',
+        area: ['Torre A: 166,70 m², 3 suítes (opção com living ampliado e 2 suítes)', 'Torre B: 103,85 m², 2 suítes (opções com living ampliado)', 'Terreno de 2.000 m²'],
+        tipologia: 'Apartamentos de 2 e 3 suítes, 2 por andar',
+        vagas: '2 vagas determinadas no de 103 m²; 2 ou 3 vagas determinadas no de 166 m², com ponto para carro elétrico',
+        torres: '2 torres (22 e 19 pavimentos tipo)',
+        unidades: '82 apartamentos (44 na Torre A e 38 na Torre B)',
+        valores: [
+          'A partir de R$ 2.461.700',
+          '103 m², 2 suítes, 2 vagas: R$ 2.461.700',
+          '166 m², 3 suítes, 2 ou 3 vagas: R$ 3.967.400',
+          'Valores "a partir de" da tabela Oportunidades Fraiha, novembro/2026. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Alameda dos Jurupis, 543, esquina com a Avenida Moema · Moema, São Paulo',
+        infra: { piscina: 'Performance Pool de 20 m aquecida e coberta e Aqua Pavilion com piscina adulto, infantil e prainha', academia: 'Amplo fitness e pilates', festas: 'Salão de festas com copa', gourmet: 'Private Gourmet House', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria de segurança com clausuras e delivery storage', coworking: 'Coworking e Private Meeting Room' },
+        lazerGrupos: [['Térreo', ['Lobby social', 'Amplo fitness', 'Recovery Lounge com Infrared Sauna', 'Pilates', 'Brinquedoteca', 'Playground', 'Bosque', 'Salão de festas', 'Beauty studio', 'Coworking', 'Private Meeting Room', 'Salão de jogos juvenil', 'Lounge com espelho d\'água', 'Delivery storage']], ['1º pavimento: Wellness Therapy Center', ['Performance Pool de 20 m', 'Wellness Recovery Room', 'Vitality Pool', 'Cold Pool', 'Quiet Lounge', 'Relax Lounge', 'Sensory Shower', 'Sauna finlandesa', 'Suíte Termal com jatos']], ['1º pavimento: Aqua Pavilion', ['Piscina adulto', 'Banco submerso com hidromassagem', 'Prainha', 'Piscina infantil', 'Solarium', 'Bar', 'Praça do Fogo', 'Private Gourmet House', 'Pet place e terraço pet']], ['Subsolo', ['Bicicletário com tomadas para bike elétrica']]],
+        diferenciais: ['Apenas 2 apartamentos por andar e 82 unidades, sem studios nem HIS', 'Elevador social exclusivo por final na Torre A', 'Circuito de spa assinado por Tania Ginjas, com Performance Pool de 20 m aquecida e coberta', 'Longevity Living by Charles Vasserman, com desenho universal sem barreiras', 'Gerador full para 100% do prédio', 'Aquecimento central de água com energia solar e apoio a gás', 'Infraestrutura de ar-condicionado mini-VRF, automação, persianas motorizadas e porta blindada com fechadura eletrônica', 'Vagas determinadas com ponto para carro elétrico'],
+        creditos: [['Arquitetura', 'Jonas Birger'], ['Paisagismo', 'Benedito Abbud'], ['Interiores', 'Paula Aveiro'], ['Experiência wellness', 'Tania Ginjas'], ['Longevity Living', 'Charles Vasserman'], ['Incorporação', 'Fraiha Incorporadora']],
+        plantas: [{ src: FR01 + 'planta-166.webp', nome: '166 m² · 3 suítes', meta: 'Planta tipo padrão, final 01, Torre A' }, { src: FR01 + 'planta-166-living-ampliado.webp', nome: '166 m² · 2 suítes', meta: 'Opção living ampliado, final 01, Torre A' }, { src: FR01 + 'planta-103.webp', nome: '103 m² · 2 suítes', meta: 'Opção 02, living ampliado, final 03, Torre B' }, { src: FR01 + 'planta-103-opcao-3.webp', nome: '103 m² · 2 suítes', meta: 'Opção 03, living ampliado, final 03, Torre B' }],
+        implantacao: [{ src: FR01 + 'implantacao.webp', nome: 'Implantação', meta: 'Térreo' }, { src: FR01 + 'implantacao-1-pavimento.webp', nome: 'Implantação', meta: '1º pavimento: Wellness Therapy Center e Aqua Pavilion' }],
+        legal: 'Gestão e vendas: Fraiha Incorporadora. Incorporadora responsável: Paradis Desenvolvimento Imobiliário Ltda. Projeto aprovado na PMSP pelo Alvará de Aprovação de Edificação Nova nº 58660-25-SP-ALV (processo SEI nº 1020.2025/0020001-8); empreendimento incorporado nos termos da Lei 4.591/64, conforme R.1, de 29/07/2026, da matrícula 270.038 do 14º Cartório de Registro de Imóveis de São Paulo. Lançamento em novembro de 2026 e entrega prevista para junho de 2031, pela tabela Oportunidades Fraiha de novembro/2026. Confirme a disponibilidade com a equipe de vendas.',
+        torre: FR01 + 'fachada-torre.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_FR01,
+        fotos: [fotoFR01('fachada-torre', 'Fachada das duas torres', true), fotoFR01('fachada', 'Fachada'), fotoFR01('embasamento', 'Embasamento na esquina'), fotoFR01('lobby', 'Lobby social'), fotoFR01('performance-pool', 'Performance Pool de 20 m'), fotoFR01('piscina', 'Aqua Pavilion: piscina adulto e prainha'), fotoFR01('sauna', 'Sauna finlandesa'), fotoFR01('recovery-lounge', 'Recovery Lounge com Infrared Sauna'), fotoFR01('fitness', 'Amplo fitness'), fotoFR01('lounge-espelho-dagua', 'Lounge com espelho d\'água'), fotoFR01('praca-do-fogo', 'Praça do Fogo'), fotoFR01('private-gourmet-house', 'Private Gourmet House'), fotoFR01('salao-de-festas', 'Salão de festas'), fotoFR01('brinquedoteca', 'Brinquedoteca'), fotoFR01('playground', 'Playground'), fotoFR01('living-166', 'Living do apartamento de 166 m²'), fotoFR01('suite-master-166', 'Suíte master do apartamento de 166 m²')]
+      }
+    ],
     'Mitre': [
       /* (11/11/2026) os quatro books que ela mandou: Althea (out/2026), Casa Parque Ceramica (so imagem; ficha pela
          corretagem), Raizes Premium Campo Belo (2025) e, no fim da lista, Haus Mitre Campo Belo (abr/2021, entregue 2024) */
@@ -18677,7 +18924,9 @@
     // (18/11/2026) logo da Kallas (verde), sem fundo
     'Kallas': { src: 'fotos/parcerias/kallas.png', w: 542, h: 183 },
     // (19/11/2026) logo da Meta: letras escuras e o A amarelo, sem fundo
-    'Meta': { src: 'fotos/parcerias/meta.png', w: 578, h: 263 }
+    'Meta': { src: 'fotos/parcerias/meta.png', w: 578, h: 263 },
+    // (26/11/2026) logo da Fraiha, sem fundo
+    'Fraiha': { src: 'fotos/parcerias/fraiha.png', w: 560, h: 269 }
   };
 
   /* (06/11/2026) Por enquanto so aparece a parceria que ja tem material de verdade. Pedidos dela:
@@ -18695,7 +18944,8 @@
   // (18/11/2026) WDS entra (posta no fim da lista da capital)
   // (18/11/2026) Kallas entra (posta no fim da lista da capital)
   // (19/11/2026) Meta entra (posta no fim da lista da capital)
-  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta'];
+  // (26/11/2026) Fraiha entra (posta no fim da lista da capital)
+  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha'];
   var filtrado = NO_AR.length > 0;
   // (13/11/2026) parceria no ar so em algumas cidades: a Cyrela tambem esta nas listas de Porto Alegre e do Rio,
   // mas os empreendimentos dela que temos sao todos da capital; nas outras cidades ela continua guardada
@@ -19033,7 +19283,8 @@
     'WDS': { nome: 'WDS', sede: 'SP', ufs: ['SP'], fonte: 'site da WDS', texto: 'A WDS Construtora e Incorporadora atua há mais de 30 anos no desenvolvimento imobiliário na cidade de São Paulo. Constrói e incorpora empreendimentos residenciais em bairros como Perdizes, Pinheiros, Brooklin, Bela Vista e Santana, com linhas como W.Stay e WDS Prime.' },
     'Kallas': { fundacao: 1983, sede: 'SP', ufs: ['SP'], fonte: 'sites do Grupo Kallas e da Kazzas', texto: 'O Grupo Kallas atua em incorporação e construção no estado de São Paulo há mais de 40 anos, a partir de uma operação iniciada em 1983. A marca Kallas atende a média e a alta renda; a Kazzas, com a linha KZ, o segmento econômico, na capital, na Grande São Paulo e no litoral.' },
     // (19/11/2026) Meta: fundacao pela Bloomberg Linea (2009, Alexandre Souza Lima); o resto pelos books
-    'Meta': { nome: 'Meta Incorporadora', fundacao: 2009, sede: 'SP', ufs: ['SP'], fonte: 'books da Meta e Bloomberg Línea', texto: 'A Meta Incorporadora é uma incorporadora boutique de São Paulo, fundada em 2009, dedicada a empreendimentos residenciais e comerciais de alto padrão, com arquitetura assinada e atenção ao design. As obras ficam a cargo da Souza Lima Construtora, do mesmo grupo, com mais de 25 anos de experiência em obras de altíssimo padrão na cidade.' }
+    'Meta': { nome: 'Meta Incorporadora', fundacao: 2009, sede: 'SP', ufs: ['SP'], fonte: 'books da Meta e Bloomberg Línea', texto: 'A Meta Incorporadora é uma incorporadora boutique de São Paulo, fundada em 2009, dedicada a empreendimentos residenciais e comerciais de alto padrão, com arquitetura assinada e atenção ao design. As obras ficam a cargo da Souza Lima Construtora, do mesmo grupo, com mais de 25 anos de experiência em obras de altíssimo padrão na cidade.' },
+    'Fraiha': { nome: 'Fraiha Incorporadora', fundacao: 1972, sede: 'SP', ufs: ['SP'], fonte: 'portfólio Oportunidades nov/2026 e books da Fraiha', texto: 'A Fraiha Incorporadora desenvolve e constrói empreendimentos de alto padrão nos melhores endereços de São Paulo desde 1972. São mais de 40 empreendimentos entregues e mais de 500 mil m² construídos, em bairros como Moema, Pinheiros, Alto de Pinheiros e Ibirapuera, com vendas pela própria Fraiha Vendas, na Avenida Moema.' }
   };
   var SIGLAS = { ac: 'AC', al: 'AL', ap: 'AP', am: 'AM', ba: 'BA', ce: 'CE', df: 'DF', es: 'ES', go: 'GO', ma: 'MA', mt: 'MT', ms: 'MS', mg: 'MG', pa: 'PA', pb: 'PB', pr: 'PR', pe: 'PE', pi: 'PI', rj: 'RJ', rn: 'RN', rs: 'RS', ro: 'RO', rr: 'RR', sc: 'SC', sp: 'SP', se: 'SE', to: 'TO' };
   function sobreDe(parceira, lista) {
