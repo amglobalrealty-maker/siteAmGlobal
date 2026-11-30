@@ -723,7 +723,9 @@
       { nome: 'Emirados Árabes', texto: [
         'Dubai é o principal mercado imobiliário dos Emirados Árabes Unidos: um centro global de negócios, com políticas que atraem moradores e investidores do mundo todo, educação, saúde e infraestrutura de primeiro nível e vantagens fiscais, como a ausência de imposto sobre a renda.',
         'Os lançamentos se concentram na orla, como a Palm Jumeirah e as Dubai Islands, e em comunidades planejadas perto de Downtown Dubai, com lazer de resort, praia ou lagoa e procura constante de compradores estrangeiros, para morar e para alugar.'
-      ], construtoras: ['BEYOND', 'Prescott'] }
+        // (30/11/2026) lote d2: Abu Dhabi entra com o Sobha City
+        , 'Em Abu Dhabi, a capital, as novas comunidades crescem em volta da Yas Island, com parques temáticos, marinas, golfe e a futura Disney, a poucos minutos do Aeroporto Internacional Zayed.'
+      ], construtoras: ['BEYOND', 'Binghatti', 'DAMAC', 'Emaar', 'Imtiaz', 'Prescott', 'Sobha', 'Zoya'] }
     ] }
     ] }
   ];
@@ -999,6 +1001,23 @@
   var PR01 = PR + 'the-caden/', fotoPR01 = fotoEm(PR01);
   var BY01 = BY + 'bella/', fotoBY01 = fotoEm(BY01);
   var BY02 = BY + 'shione/', fotoBY02 = fotoEm(BY02);
+  // (30/11/2026) Emirados Arabes, lote d2: DAMAC, Binghatti, Emaar, Sobha, Imtiaz e Zoya
+  var DC = 'fotos/parcerias/damac/', BG = 'fotos/parcerias/binghatti/', EM = 'fotos/parcerias/emaar/', SB = 'fotos/parcerias/sobha/', IM = 'fotos/parcerias/imtiaz/', ZY = 'fotos/parcerias/zoya/';
+  var DC01 = DC + 'chelsea-residences/', fotoDC01 = fotoEm(DC01);
+  var DC02 = DC + 'damac-islands-2/', fotoDC02 = fotoEm(DC02);
+  var DC03 = DC + 'safa-two/', fotoDC03 = fotoEm(DC03);
+  var BG01 = BG + 'starfall/', fotoBG01 = fotoEm(BG01);
+  var BG02 = BG + 'vision-iconic/', fotoBG02 = fotoEm(BG02);
+  var EM01 = EM + 'valia/', fotoEM01 = fotoEm(EM01);
+  var SB01 = SB + 'sobha-city/', fotoSB01 = fotoEm(SB01);
+  var IM01 = IM + 'kore/', fotoIM01 = fotoEm(IM01);
+  var ZY01 = ZY + 'mirari-lagoon/', fotoZY01 = fotoEm(ZY01);
+  var NOTA_DAMAC = 'Material da DAMAC Properties (damacproperties.com). Imagens ilustrativas; acabamentos sujeitos a alteração e móveis das perspectivas não incluídos. Metragens, valores, prazos e disponibilidade sob consulta com a equipe de vendas.';
+  var NOTA_BINGHATTI = 'Material da Binghatti (binghatti.com). Imagens, metragens e materiais aproximados e sujeitos a alteração; prevalece o contrato de compra e venda (SPA). Valores, prazos e disponibilidade sob consulta com a equipe de vendas.';
+  var NOTA_EMAAR = 'Material da Emaar (emaar.com). Imagens ilustrativas, sujeitas a alteração. Metragens, valores, prazos e disponibilidade sob consulta com a equipe de vendas.';
+  var NOTA_SOBHA = 'Material da Sobha Realty (apresentação do Sobha City). Imagens ilustrativas; valores, plano de pagamento e prazo da apresentação, sujeitos a termos e condições e a alteração sem aviso. Confirme a disponibilidade com a equipe de vendas.';
+  var NOTA_IMTIAZ = 'Material da Imtiaz (imtiaz.ae). Imagens ilustrativas; parte das perspectivas internas é preliminar e será atualizada pela incorporadora. Metragens, valores, prazos e disponibilidade sob consulta com a equipe de vendas.';
+  var NOTA_ZOYA = 'Material da Zoya Developments (zoyadevelopments.ae). Imagens ilustrativas, sujeitas a alteração. Metragens, valores, prazos e disponibilidade sob consulta com a equipe de vendas.';
   var NOTA_BEYOND = 'Material da BEYOND (beyonddevelopments.ae). Imagens ilustrativas e não vinculantes; móveis soltos, luminárias e revestimentos decorativos não estão incluídos. Prevalece o contrato de compra e venda (SPA). Metragens, valores, prazos e disponibilidade sob consulta com a equipe de vendas.';
   // (19/11/2026) Meta: prefixos MEnn pelo numero do book mNN (scratchpad/pdfs/mt/mapa.txt); MT e da Mitre
   var ME = 'fotos/parcerias/meta/';
@@ -3055,6 +3074,70 @@
     numeros: [['10 min', 'da estação Gold Souq do metrô'], ['19 min', 'do Aeroporto Internacional de Dubai (DXB)'], ['25 min', 'do DIFC'], ['26 min', 'de Downtown Dubai']],
     polos: 'Por perto: Gold Souq, Dubai Frame (22 min), DIFC, Downtown Dubai e Business Bay (33 min), com ligação por estrada e por mar.',
     fonte: 'Fonte: brochura do SHIONE (BEYOND), com os tempos de deslocamento informados no material.'
+  };
+  // (30/11/2026) Emirados Arabes, lote d2: regioes pelas brochuras
+  var REG_DC01 = {
+    titulo: 'A região · Dubai Maritime City',
+    texto: 'Dubai Maritime City é, nas palavras da DAMAC, a encarnação da visão da cidade, entre o passado e o futuro de Dubai, de frente para o mar. O Chelsea Residences ocupa ali um enclave próprio, com praia privativa, a poucos minutos de Jumeirah, de City Walk e de Downtown Dubai.',
+    numeros: [['14 min', 'da J1 Beach'], ['15 min', 'de City Walk'], ['18 min', 'do metrô'], ['22 min', 'de Downtown Dubai'], ['23 min', 'do Aeroporto Internacional de Dubai (DXB)']],
+    polos: 'Por perto: Jumeirah Beach, Burj Al Arab, Safa Park, DIFC, Business Bay, Burj Khalifa, Dubai Harbour, Palm Jumeirah e o Dubai Creek Golf & Yacht Club.',
+    fonte: 'Fonte: brochura do Chelsea Residences by DAMAC, com os tempos de deslocamento do mapa do material.'
+  };
+  var REG_DC02 = {
+    titulo: 'A região · DAMAC Islands',
+    texto: 'O DAMAC Islands 2 continua a comunidade DAMAC Islands, que esgotou no lançamento, no corredor da Sheikh Mohammed Bin Zayed Road e da Emirates Road, a sul do centro de Dubai: uma comunidade de casas com lagoas, praias e parques temáticos inspirados em ilhas tropicais, perto de Sports City, Motor City e DAMAC Hills.',
+    numeros: [['15 min', 'de Sports City, Motor City e DAMAC Hills'], ['20 min', 'do Expo 2020 (Expo City)'], ['23 min', 'do Aeroporto Al Maktoum'], ['25 min', 'do Dubai Investment Park'], ['40 min', 'do Aeroporto Internacional de Dubai (DXB)']],
+    polos: 'Por perto: Sports City, Motor City, DAMAC Hills, Expo City Dubai e o Aeroporto Internacional Al Maktoum; Burj Al Arab a 35 minutos.',
+    fonte: 'Fonte: brochura do DAMAC Islands 2 (nov/2025), com os tempos de deslocamento informados no material.'
+  };
+  var REG_DC03 = {
+    titulo: 'A região · Sheikh Zayed Road',
+    texto: 'O Safa Two fica na Sheikh Zayed Road, a principal avenida de Dubai, do outro lado da rua do Safa One: juntos, os dois prédios formam um arco na passagem entre o centro de Dubai e as áreas mais novas da cidade. A torre tem vista para o canal, o Burj Al Arab, as World Islands e a Palm Jumeirah.',
+    numeros: [],
+    polos: 'À vista: o canal, o Burj Al Arab, a Palm Jumeirah e as World Islands.',
+    fonte: 'Fonte: brochura do Safa Two de GRISOGONO (DAMAC).'
+  };
+  var REG_BG01 = {
+    titulo: 'A região · Al Jaddaf',
+    texto: 'Al Jaddaf fica na margem oeste do Dubai Creek, onde a cidade mistura tradição e urbanismo novo: a orla ainda guarda estaleiros de dhows, os barcos tradicionais, e o Jaddaf Waterfront reúne o Jameel Arts Centre, com parque de esculturas e anfiteatro, a Mohammed Bin Rashid Library e, ao lado, o Dubai Design District (d3). O Starfall fica na ponta norte do bairro, com saída rápida para a Sheikh Rashid Road e a estação Al Jaddaf do metrô a uma curta caminhada.',
+    numeros: [['2 min', 'da estação Al Jaddaf do metrô'], ['6 min', 'do Aeroporto Internacional de Dubai (DXB)'], ['8 min', 'de Downtown Dubai e do Burj Khalifa'], ['9 min', 'de Business Bay e de Dubai Festival City'], ['10 min', 'do Museum of the Future']],
+    polos: 'Por perto: Jaddaf Waterfront (3 min de carro), Jameel Arts Centre, Mohammed Bin Rashid Library, Dubai Design District, Dubai Creek Harbour, Dubai Mall e a Garhoud Bridge.',
+    fonte: 'Fonte: brochura do Binghatti Starfall, com os tempos de deslocamento informados no material.'
+  };
+  var REG_BG02 = {
+    titulo: 'A região · Nad Al Sheba',
+    texto: 'Nad Al Sheba é um bairro nobre de Dubai, conhecido pelo hipismo e pelo Meydan Racecourse. Ali fica o Mercedes-Benz Places | Binghatti City, onde está a Vision Iconic Tower, entre as avenidas Al Ain Road e Al Khail Road, com acesso a Downtown Dubai, Business Bay e ao aeroporto.',
+    numeros: [],
+    polos: 'Por perto: The Meydan Hotel e Meydan Racecourse, Downtown Dubai, Dubai Mall, Burj Khalifa, Dubai Opera, Business Bay, Museum of the Future, Dubai Frame, Dubai World Trade Centre, Dubai Festival City e o Aeroporto Internacional de Dubai.',
+    fonte: 'Fonte: brochura da Vision Iconic Tower (Binghatti).'
+  };
+  var REG_EM01 = {
+    titulo: 'A região · Dubai Creek Harbour',
+    texto: 'Dubai Creek Harbour, da Emaar, junta o charme histórico do Creek a um skyline novo: a Creek Marina para barcos, o Ras Al Khor Wildlife Sanctuary com seus flamingos ao lado, e um bairro de uso misto com bulevar e parques. A futura Linha Azul do metrô vai ligar o bairro ao resto da cidade, e o Dubai Square fica em frente.',
+    numeros: [['10 min', 'do Aeroporto Internacional de Dubai (DXB)'], ['15 min', 'do Burj Khalifa e de Downtown Dubai'], ['25 min', 'da Dubai Marina'], ['40 min', 'do Aeroporto Al Maktoum']],
+    polos: 'Por perto: Creek Marina, Ras Al Khor Wildlife Sanctuary, Dubai Square, Downtown Dubai e Burj Khalifa; futuras linhas Azul e Dourada do metrô.',
+    fonte: 'Fonte: brochura do Valia (Emaar), com os tempos de deslocamento informados no material.'
+  };
+  var REG_SB01 = {
+    titulo: 'A região · Abu Dhabi, ao lado da Yas Island',
+    texto: 'O Sobha City é a estreia da Sobha em Abu Dhabi, capital dos Emirados: uma comunidade de canais, áreas verdes e orla, vizinha da Yas Island e do Aeroporto Internacional Zayed. Na Yas Island estão o Yas Mall, o Ferrari World, o Yas Waterworld, o SeaWorld Abu Dhabi, a Etihad Arena, o circuito de Fórmula 1, o Yas Links e a futura Disney.',
+    numeros: [],
+    polos: 'Por perto: Yas Mall, Ferrari World, Yas Waterworld, SeaWorld Abu Dhabi, Etihad Arena, Yas Beach, Yas Links, Yas Island Waterfront, a futura Disney World e o Aeroporto Internacional Zayed.',
+    fonte: 'Fonte: apresentação do Sobha City (Sobha Realty).'
+  };
+  var REG_IM01 = {
+    titulo: 'A região · Dubailand',
+    texto: 'O KORE fica em Dubailand, a 15 minutos dos espaços de esporte e lazer de Meydan, a pista de ciclismo, o campo de golfe, o hipódromo, o Meydan Central Park, o canal com o calçadão, e do Ras Al Khor Wildlife Sanctuary. Dubai Creek Harbour, Downtown Dubai, o Dubai Design District, Business Bay e o aeroporto ficam a 20 minutos.',
+    numeros: [['15 min', 'de Meydan (ciclismo, golfe, hipódromo e parque)'], ['15 min', 'do Ras Al Khor Wildlife Sanctuary'], ['20 min', 'de Downtown Dubai e Business Bay'], ['20 min', 'do Aeroporto Internacional de Dubai (DXB)']],
+    polos: 'Por perto: Meydan Cycling Track, Wellfit Meydan, Meydan Golf, Meydan Racecourse, Meydan Central Park, Dubai Creek Harbour, Dubai Design District e Dubai Hills Golf Club.',
+    fonte: 'Fonte: brochura do KORE by Imtiaz, com os tempos de deslocamento informados no material.'
+  };
+  var REG_ZY01 = {
+    titulo: 'A região · Dubai Industrial City',
+    texto: 'Dubai Industrial City está virando um bairro onde moradia, comércio e conexões se encontram, com investimento pesado em infraestrutura e acesso direto à Sheikh Mohammed Bin Zayed Road. Fica perto do Aeroporto Internacional Al Maktoum, da Expo City Dubai e da Palm Jebel Ali, um dos eixos de crescimento da cidade.',
+    numeros: [['8 min', 'do Sapphire Mall'], ['10 min', 'do Aeroporto Al Maktoum (DWC)'], ['10 min', 'da Expo City Dubai'], ['20 min', 'da Palm Jebel Ali'], ['38 min', 'da Palm Jumeirah']],
+    polos: 'Por perto: Sapphire Mall, Expo City Dubai, IMG Worlds, Palm Jebel Ali, Dubai Festival City, Ibn Battuta Mall e Al Marmoom Lakes & Reserve.',
+    fonte: 'Fonte: brochura do Mirari Lagoon by Zoya, com os tempos de deslocamento informados no material.'
   };
   var ZS_IPIRANGA_MITRE = {
     titulo: 'A região · Alto do Ipiranga e Vila Gumercindo',
@@ -16522,6 +16605,187 @@
         fotos: [fotoBY02('fachada', 'Os dois edifícios'), fotoBY02('vista-aerea', 'Vista aérea ao entardecer'), fotoBY02('fachada-detalhe', 'Fachadas com pontes horizontais'), fotoBY02('podio', 'Pódio com espelhos d\'água'), fotoBY02('jardins', 'Jardins de inspiração japonesa'), fotoBY02('piscina-adulto', 'Piscina adulto elevada'), fotoBY02('piscina-borda-infinita', 'Piscina de borda infinita'), fotoBY02('chegada', 'Chegada'), fotoBY02('paisagismo', 'Paisagismo'), fotoBY02('lobby', 'Lobby', true), fotoBY02('academia', 'Academia'), fotoBY02('kids', 'Área kids'), fotoBY02('cozinha-do-chef', 'Cozinha de chef para moradores'), fotoBY02('lounge', 'Lounge de moradores'), fotoBY02('living', 'Living'), fotoBY02('living-jantar', 'Living e jantar'), fotoBY02('suite', 'Suíte'), fotoBY02('cozinha', 'Cozinha'), fotoBY02('banheiro', 'Banheiro', true), fotoBY02('duplex-living', 'Signature Collection: living com pé-direito duplo'), fotoBY02('duplex-suite', 'Signature Collection: suíte'), fotoBY02('duplex-cozinha', 'Signature Collection: cozinha'), fotoBY02('siora', 'Masterplan Siora'), fotoBY02('praia', 'A praia de Siora'), fotoBY02('piscinas-siora', 'Piscinas de Siora'), fotoBY02('dubai-islands', 'Dubai Islands')]
       }
     ],
+    // (30/11/2026) Emirados Arabes, lote d2, pelas brochuras
+    'Binghatti': [
+      {
+        nome: 'Binghatti Starfall',
+        cidade: 'Emirados Árabes', bairro: 'Al Jaddaf, Dubai',
+        resumo: 'Studios a 2 quartos · 40 a 133 m²',
+        tipo: 'Apartamento',
+        texto: 'O Binghatti Starfall é um prédio residencial com lojas de 19 andares em Al Jaddaf, às margens do Dubai Creek. A fachada tem uma grade que dá sombra e privacidade, e a estrutura passa do telhado formando um topo aberto que, à noite, imita uma cascata de luz de estrelas. São 754 apartamentos e 17 lojas no térreo: o primeiro andar residencial fica acima dos 4 pisos de garagem, na altura do metrô elevado, longe do barulho da rua. Do canto, a vista se abre para o Dubai Creek, a Garhoud Bridge, Zaabeel e o skyline de Downtown com o Burj Khalifa. No deck de lazer, mais de 10 itens: piscina adulto aquecida com jacuzzi, piscina infantil com splash, academia, plataforma de yoga, deck de observação com telescópios e lounges para as famílias. O prédio tem concierge e o pós-venda da Binghatti cuida da administração e da locação por temporada.',
+        area: ['Studio: 39,88 a 42,11 m² (com varanda)', '1 quarto: 58,09 a 72,33 m²', '2 quartos: 79,52 a 133 m²', 'Áreas totais das plantas da brochura'],
+        tipologia: 'Studios, apartamentos de 1 e 2 quartos e Royal Suites de 1 e 2 quartos',
+        torres: 'Torre única: 2 subsolos, térreo, 4 pisos de garagem, 14 andares residenciais e rooftop',
+        unidades: '754 apartamentos (528 studios, 168 de 1 quarto, 55 de 2 quartos, 1 Royal Suite de 1 quarto e 2 de 2 quartos) e 17 lojas',
+        valores: 'Sob consulta',
+        endereco: 'Al Jaddaf · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Piscina adulto aquecida com jacuzzi e piscina infantil com splash', academia: 'Academia com vestiários', festas: '', gourmet: '', kids: 'Piscina infantil com área de splash', quadra: '', portaria: 'Concierge e recepção no lobby de pé-direito duplo', coworking: 'Lounges para as famílias' },
+        lazerGrupos: [['Água', ['Piscina adulto aquecida com jacuzzi', 'Piscina infantil com área de splash', 'Duchas e gazebo multiuso']], ['Bem-estar', ['Academia com vestiários', 'Plataforma de yoga e aeróbica ao ar livre', 'Deck de observação com telescópios']], ['Convivência', ['Lounges e áreas rebaixadas para as famílias', '17 lojas no térreo', 'Concierge']]],
+        diferenciais: ['Topo aberto que vira um farol de luz à noite', 'A 2 minutos da estação Al Jaddaf do metrô', 'Apartamentos acima da altura do metrô elevado', 'Deck de observação com telescópios', 'Pós-venda e locação por temporada pela Binghatti'],
+        creditos: [['Incorporação e construção', 'Binghatti']],
+        legal: NOTA_BINGHATTI,
+        torre: BG01 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_BG01,
+        fotos: [fotoBG01('fachada', 'Fachada ao entardecer'), fotoBG01('fachada-noite', 'O prédio à noite'), fotoBG01('vista-aerea', 'Vista aérea'), fotoBG01('jardins', 'Deck de lazer'), fotoBG01('cabanas', 'Cabanas na piscina'), fotoBG01('academia', 'Academia'), fotoBG01('lobby', 'Lobby'), fotoBG01('living', 'Living'), fotoBG01('living-2', 'Living e cozinha'), fotoBG01('jantar', 'Jantar com vista'), fotoBG01('suite', 'Suíte'), fotoBG01('materiais', 'Paleta de materiais')]
+      },
+      {
+        nome: 'Vision Iconic Tower',
+        cidade: 'Emirados Árabes', bairro: 'Nad Al Sheba, Dubai',
+        resumo: '1 a 5 quartos · 65 a 95 m² no 1 quarto',
+        tipo: 'Apartamento',
+        texto: 'A Vision Iconic Tower é a torre principal do Mercedes-Benz Places | Binghatti City, em Nad Al Sheba 1: uma hipertorre de uso misto num terreno de mais de 22 mil m², com uma espinha curva e escalonada revestida de prata e pódios horizontais inspirados nas grades clássicas da Mercedes-Benz. No centro, um pódio circular guarda uma praça d\'água de 2.966 m² com a estrela de três pontas; no topo, um farol iluminado marca o skyline de Dubai. A chegada é por um bulevar com portaria, lobby de pé-direito duplo e manobrista. São 1.426 apartamentos de 1 a 5 quartos, com automação e tecnologia com IA para clima e iluminação, varandas curvas e acabamentos em pedra, painéis ripados, vidro e cromo acetinado; 27 lojas no térreo. Serviços Binghatti Bespoke e Masaken: concierge 24 horas, administração, locação por temporada e manutenção.',
+        area: ['1 quarto: 64,50 a 95,22 m² (com varanda)', 'Áreas das plantas de 1 quarto da brochura; demais tipologias sob consulta'],
+        tipologia: 'Apartamentos de 1, 2, 3, 4 e 5 quartos',
+        torres: 'Torre única: térreo, mezanino, 5 pódios, 78 andares, 4 pisos técnicos e rooftop',
+        unidades: '1.426 apartamentos (1.017 de 1 quarto, 281 de 2, 110 de 3, 9 de 4 e 9 de 5 quartos) e 27 lojas',
+        valores: 'Sob consulta',
+        endereco: 'Mercedes-Benz Places | Binghatti City, Nad Al Sheba 1 · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Sky infinity pool, piscina no pódio e piscina privativa', academia: 'Academia, yoga e área de bem-estar ao ar livre', festas: 'Estúdios de entretenimento', gourmet: 'Serviço de alimentos e bebidas', kids: '', quadra: 'Pista de corrida no skyline', portaria: 'Portaria no bulevar, lobby de pé-direito duplo, concierge e manobrista', coworking: 'Áreas externas climatizadas' },
+        lazerGrupos: [['Água', ['Sky infinity pool', 'Piscina no pódio', 'Piscina privativa', 'Praça d\'água de 2.966 m²']], ['Bem-estar', ['Spa', 'Academia', 'Yoga e área de bem-estar ao ar livre', 'Pista de corrida no skyline']], ['Serviços', ['Concierge', 'Manobrista', 'Serviço de alimentos e bebidas', 'Estúdios de entretenimento', 'Áreas externas climatizadas']]],
+        diferenciais: ['Torre principal do Mercedes-Benz Places | Binghatti City', 'Pódios inspirados nas grades da Mercedes-Benz e farol no topo', 'Praça d\'água de 2.966 m² com a estrela de três pontas', 'Certificação WELL e LEED em busca', 'Casas com automação e tecnologia com IA'],
+        creditos: [['Incorporação', 'Binghatti'], ['Marca', 'Mercedes-Benz Places']],
+        implantacao: [{ src: BG02 + 'water-plaza.webp', nome: 'Pódio circular', meta: 'A praça d\'água com a estrela de três pontas' }],
+        legal: NOTA_BINGHATTI,
+        torre: BG02 + 'torre.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_BG02,
+        fotos: [fotoBG02('torre', 'A torre'), fotoBG02('vista-noturna', 'Mercedes-Benz Places | Binghatti City à noite'), fotoBG02('torre-skyline', 'A torre ao entardecer'), fotoBG02('torre-piscina', 'A torre e a piscina', true), fotoBG02('chegada', 'Chegada'), fotoBG02('lobby-carro', 'Lobby'), fotoBG02('lobby', 'Lobby', true), fotoBG02('residencia', 'Residência', true), fotoBG02('biblioteca', 'Biblioteca', true), fotoBG02('water-plaza', 'Pódio circular com a praça d\'água'), fotoBG02('suite', 'Suíte com vista'), fotoBG02('living', 'Living'), fotoBG02('living-vista', 'Living com vista para o skyline'), fotoBG02('suite-2', 'Suíte')]
+      }
+    ],
+    'DAMAC': [
+      {
+        nome: 'Chelsea Residences by DAMAC',
+        cidade: 'Emirados Árabes', bairro: 'Dubai Maritime City, Dubai',
+        resumo: '1 a 3 quartos · praia privativa',
+        tipo: 'Apartamento',
+        texto: 'A DAMAC é a parceira oficial de incorporação do Chelsea F.C., e o Chelsea Residences leva o clube inglês para a orla de Dubai. São seis torres em dois conjuntos, Chelsea Residences 1 e 2, inspiradas nos recifes de coral, num enclave próprio de Dubai Maritime City, com praia privativa. Os apartamentos de 1, 2 e 3 quartos têm janelas com vista de 270 graus e design biofílico. O lazer mistura futebol, bem-estar e resort: campo de futebol no rooftop (The Stamford Summit), sala de simulação de futebol, centro de treinamento de atletas, piscina de borda infinita, recife de coral para nadar com balanço sobre a água, Chelsea Lion Beach, academia aquática, spa com crioterapia, terapia de chuva e de som de cascata, cinema Stamford, Powerhouse Lounge para dias de jogo, Sunset Bar e restaurante de alta gastronomia saudável.',
+        tipologia: 'Apartamentos de 1, 2 e 3 quartos',
+        torres: '6 torres em 2 conjuntos: térreo + 2 de garagem + 25, 28, 30 e 33 andares',
+        valores: 'Sob consulta',
+        endereco: 'Dubai Maritime City · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Piscina de borda infinita, piscina de areia, piscina infantil e recife de coral', academia: 'Academia aquática, centro de treinamento de atletas e academia ao ar livre', festas: 'Powerhouse Lounge e Sunset Bar', gourmet: 'Restaurante de gastronomia saudável, café de monodieta e Captain\'s Table', kids: 'Área kids com tema submarino, interna e externa', quadra: 'Campo de futebol no rooftop (The Stamford Summit)', portaria: 'Grande átrio de chegada', coworking: '' },
+        lazerGrupos: [['Futebol', ['The Stamford Summit: campo de futebol no rooftop', 'Sala de simulação de futebol', 'Centro de treinamento de atletas Chelsea', 'Legends\' Walkway', 'Cinema Stamford e Pride Lounge', 'Powerhouse Lounge para os dias de jogo']], ['Água e praia', ['Praia privativa e Chelsea Lion Beach', 'Piscina de borda infinita', 'Recife de coral para nadar, com balanço sobre a água', 'Piscina de areia e piscina infantil', 'Beach club']], ['Bem-estar', ['Spa Serenity e Starlit Wellness Centre', 'Crioterapia e túnel de tratamento com água', 'Terapia de chuva e de som de cascata', 'Aerial yoga, yoga e academia ao ar livre', 'Pods de relaxamento na floresta e Tranquillity Falls', 'Caminho dos cinco sentidos e Kneipp parkour']], ['Gastronomia', ['Restaurante de alta gastronomia saudável', 'Café de monodieta', 'Sunset Bar e Oasis Bar', 'Aqua Dining']]],
+        diferenciais: ['Parceria oficial da DAMAC com o Chelsea F.C.', 'Praia privativa em Dubai Maritime City', 'Campo de futebol no rooftop e sala de simulação de futebol', 'Janelas com vista de 270 graus', 'Mais de 30 itens de lazer, bem-estar e gastronomia'],
+        creditos: [['Incorporação', 'DAMAC Properties'], ['Parceria', 'Chelsea F.C.']],
+        legal: NOTA_DAMAC,
+        torre: DC01 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_DC01,
+        fotos: [fotoDC01('fachada', 'As torres de frente para o mar'), fotoDC01('vista-aerea', 'Vista aérea do conjunto'), fotoDC01('torres-noite', 'As torres à noite'), fotoDC01('torres-entardecer', 'As torres ao entardecer'), fotoDC01('piscinas', 'Piscinas e o mar'), fotoDC01('torre', 'Torre e piscinas vistas do alto'), fotoDC01('rooftop', 'Rooftop'), fotoDC01('lagoa', 'Lagoa e pavilhões'), fotoDC01('piscina-borda-infinita', 'Piscina de borda infinita'), fotoDC01('beach-club', 'Beach club'), fotoDC01('rooftop-pitch', 'The Stamford Summit: campo no rooftop'), fotoDC01('simulador', 'Sala de simulação de futebol'), fotoDC01('academia', 'Centro de treinamento de atletas'), fotoDC01('recife-de-coral', 'Recife de coral'), fotoDC01('kids', 'Área kids com tema submarino'), fotoDC01('spa', 'Spa'), fotoDC01('wellness', 'Starlit Wellness Centre'), fotoDC01('rain-therapy', 'Terapia de chuva'), fotoDC01('yoga', 'Sala de yoga'), fotoDC01('aerial-yoga', 'Aerial yoga'), fotoDC01('tunel', 'Túnel de tratamento com água'), fotoDC01('sunset-bar', 'Sunset Bar'), fotoDC01('pods', 'Pods de relaxamento na floresta'), fotoDC01('cascata', 'Tranquillity Falls'), fotoDC01('lounge', 'Powerhouse Lounge'), fotoDC01('cinema', 'Cinema Stamford'), fotoDC01('restaurante', 'Restaurante'), fotoDC01('leao', 'O leão do Chelsea na chegada'), fotoDC01('chegada', 'Chegada'), fotoDC01('lobby', 'Lobby'), fotoDC01('living', 'Living'), fotoDC01('living-jantar', 'Living e jantar'), fotoDC01('suite', 'Suíte'), fotoDC01('suite-vista', 'Suíte com vista para o mar'), fotoDC01('banheiro', 'Banheiro'), fotoDC01('closet', 'Closet'), fotoDC01('varanda', 'Varanda')]
+      },
+      {
+        nome: 'DAMAC Islands 2',
+        cidade: 'Emirados Árabes', bairro: 'DAMAC Islands, Dubai',
+        resumo: 'Villas e townhouses de 4 a 6 quartos',
+        tipo: 'Casa (villas, twin villas e townhouses)',
+        texto: 'Depois de o DAMAC Islands esgotar, o DAMAC Islands 2 continua a comunidade com oito novos núcleos inspirados em ilhas: Bahamas, Tahiti, Bermuda, Barbados, Cuba, Maui, Mauritius e Antigua. A vida ali se organiza em cinco pilares de eco-living (natureza, bem-estar, aventura, convívio e cultura), com mais de 45 itens de lazer: lago e eco park com jardim zen, jardim botânico com borboletário e observação de aves, cascata com restaurante escondido e deck de yoga, parque solar com recarga e ciclovias, spa de cura, zona de hidroterapia com piscinas de água salgada, tirolesa, passarela entre as copas, casa na árvore, caiaques, clubhouse com lagoa natural, coworking com cabines inteligentes, eco lodge e praça cultural com cúpula climatizada, palco e mercado. As casas são villas de luxo com piscina privativa, twin villas lado a lado com entrada e jardim próprios e townhouses com jardim e terraço na cobertura.',
+        area: ['Luxury Villa (6 quartos + dependência): 583,09 m²', 'Twin Villa (5 quartos + dependência): 324,44 m²', 'Townhouse de ponta (5 quartos + dependência): 293,41 m²', 'Townhouse de meio (4 quartos): 203,04 m²', 'Townhouse de meio (5 quartos + dependência): 262,85 m²', 'Áreas vendáveis informadas na brochura'],
+        tipologia: 'Villas de 6 quartos, twin villas de 5 quartos e townhouses de 4 e 5 quartos',
+        valores: 'Sob consulta',
+        endereco: 'DAMAC Islands · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Lagoa natural, piscinas de água salgada e piscinas orgânicas', academia: 'Eco Performance Grounds e centro de fitness e bem-estar', festas: 'Clubhouse interno e externo e praça cultural', gourmet: 'Churrasco na caverna, café da manhã na tenda e restaurante escondido na cascata', kids: 'Eco Explorers Land e parque de casas na árvore', quadra: 'Campo esportivo', portaria: '', coworking: 'Eco Smart Co-Working com cabines integradas com IA' },
+        lazerGrupos: [['Natureza', ['Lago e eco park com jardim zen e trilha', 'Jardim botânico com borboletário, observação de aves e pomar', 'Cascata com restaurante escondido e deck de yoga Opal', 'Parque solar com estações de recarga e ciclovias para patinete']], ['Bem-estar', ['Island Vida Wellness: spa de cura, jardim de ervas e cristais', 'Hidroterapia com piscinas de água salgada, bar de chás e aromaterapia', 'Eco Performance Grounds: academia ecológica, treino biodinâmico e campo esportivo']], ['Aventura', ['Caiaques de madeira, pontes suspensas e jardins flutuantes', 'Sky Woods: casa na árvore, passarela entre as copas e tirolesa', 'Eco Explorers Land com decks de observação']], ['Convívio e cultura', ['Clubhouse interno e externo com lagoa natural', 'Eco Smart Co-Working', 'Eco Lodge com piscinas orgânicas e cozinha da horta à mesa', 'Praça cultural com cúpula climatizada, palco e mercado de comida', 'Garden of Insight: museu-biblioteca, arte e jardim de estudos']]],
+        diferenciais: ['Continuação do DAMAC Islands, que esgotou no lançamento', 'Oito núcleos inspirados em ilhas tropicais', 'Mais de 45 itens de lazer em cinco pilares de eco-living', 'Villas de luxo com piscina privativa e vista para a lagoa', 'Certificações LEED no portfólio da DAMAC'],
+        creditos: [['Incorporação', 'DAMAC Properties']],
+        implantacao: [{ src: DC02 + 'implantacao.webp', nome: 'Implantação', meta: 'Núcleos Bermuda e Cuba' }],
+        legal: NOTA_DAMAC,
+        torre: DC02 + 'villa-piscina.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_DC02,
+        fotos: [fotoDC02('vista-aerea', 'Vista aérea das lagoas'), fotoDC02('masterplan', 'Masterplan'), fotoDC02('masterplan-ilhas', 'Os núcleos e as lagoas'), fotoDC02('lagoa', 'Lagoa central'), fotoDC02('lago', 'Lago e eco park'), fotoDC02('jardim-botanico', 'Jardim botânico'), fotoDC02('cascata', 'Cascata'), fotoDC02('parque-solar', 'Parque solar'), fotoDC02('wellness', 'Island Vida Wellness'), fotoDC02('academia', 'Eco Performance Grounds'), fotoDC02('hidroterapia', 'Zona de hidroterapia'), fotoDC02('trilha', 'Trilha com caiaques e jardins flutuantes'), fotoDC02('eco-explorers', 'Eco Explorers Land'), fotoDC02('sky-woods', 'Sky Woods'), fotoDC02('coworking', 'Eco Smart Co-Working'), fotoDC02('clubhouse', 'Clubhouse externo com lagoa natural'), fotoDC02('clubhouse-interno', 'Clubhouse interno'), fotoDC02('eco-lodge', 'Eco Lodge'), fotoDC02('jantar-na-natureza', 'Jantar na natureza'), fotoDC02('jardim-cultural', 'Garden of Insight'), fotoDC02('praca-cultural', 'Praça cultural'), fotoDC02('villa', 'Luxury villa'), fotoDC02('villa-piscina', 'Luxury villa com piscina'), fotoDC02('living', 'Living da villa'), fotoDC02('suite', 'Suíte da villa'), fotoDC02('banheiro', 'Banheiro da suíte'), fotoDC02('twin-villa', 'Twin villa'), fotoDC02('twin-villa-jardim', 'Twin villa e jardim'), fotoDC02('twin-living', 'Living da twin villa'), fotoDC02('cozinha', 'Cozinha'), fotoDC02('twin-suite', 'Suíte da twin villa'), fotoDC02('townhouses', 'Townhouses'), fotoDC02('townhouses-jardim', 'Townhouses e jardins')]
+      },
+      {
+        nome: 'Safa Two de GRISOGONO',
+        cidade: 'Emirados Árabes', bairro: 'Sheikh Zayed Road, Dubai',
+        resumo: 'Studios a 3 quartos · torre na Sheikh Zayed Road',
+        tipo: 'Apartamento',
+        texto: 'O Safa Two é assinado com exclusividade pela joalheria suíça de GRISOGONO e inspirado nos rubis da marca: tons de escarlate do lobby aos detalhes e móveis dos interiores. Desenhado como um diamante lapidado, quer ser o marco mais reconhecível da Sheikh Zayed Road, do outro lado da rua do Safa One, com quem forma um arco. No pódio, uma piscina com praia artificial e palmeiras naturais; no 60º andar, o Ruby Heart, com uma piscina de borda infinita sobre a Sheikh Zayed Road e restaurantes; no 85º, a floresta de neblina mais alta do mundo, um observatório, a Edgewalk na beira da torre e um escorregador de vidro em espiral. Os apartamentos usam paredes móveis para mudar a planta quando o morador quiser.',
+        tipologia: 'Studios e apartamentos de 1, 2 e 3 quartos',
+        torres: 'Torre única, com apartamentos até o 72º andar e lazer no 60º e no 85º',
+        valores: 'Sob consulta',
+        endereco: 'Sheikh Zayed Road · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Piscina com praia artificial no pódio e piscina de borda infinita Sapphire no 60º andar', academia: '', festas: '', gourmet: 'Restaurantes no Ruby Heart e cafés e restaurantes no 85º andar', kids: '', quadra: '', portaria: 'Lobby assinado pela de GRISOGONO', coworking: '' },
+        lazerGrupos: [['Pódio', ['Piscina com praia artificial e palmeiras naturais', 'Jardins']], ['Ruby Heart (60º andar)', ['Piscina de borda infinita Sapphire sobre a Sheikh Zayed Road', 'Restaurantes de alto padrão']], ['85º andar', ['Floresta de neblina, a mais alta do mundo', 'Observatório', 'Edgewalk na beira da torre', 'Escorregador de vidro em espiral', 'Cafés e restaurantes']]],
+        diferenciais: ['Assinatura da joalheria suíça de GRISOGONO', 'Forma inspirada num diamante lapidado', 'Floresta de neblina, observatório e Edgewalk no 85º andar', 'Paredes móveis para mudar a planta do apartamento', 'Vista para o canal, o Burj Al Arab, as World Islands e a Palm Jumeirah'],
+        creditos: [['Incorporação', 'DAMAC Properties'], ['Marca', 'de GRISOGONO']],
+        legal: NOTA_DAMAC,
+        torre: DC03 + 'torre-skyline.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_DC03,
+        fotos: [fotoDC03('torre-skyline', 'A torre e o skyline de Dubai'), fotoDC03('torre-nuvens', 'A torre acima das nuvens', true), fotoDC03('safa-one-e-two', 'Safa One e Safa Two na Sheikh Zayed Road'), fotoDC03('fachada', 'Fachada', true), fotoDC03('lobby', 'Lobby'), fotoDC03('praia-artificial', 'Piscina com praia artificial'), fotoDC03('jardins', 'Jardins e piscinas do pódio'), fotoDC03('piscina-infinita', 'Piscina de borda infinita'), fotoDC03('piscina-suspensa', 'Piscina suspensa'), fotoDC03('edgewalk', 'Edgewalk'), fotoDC03('escorregador', 'Escorregador de vidro', true), fotoDC03('floresta-neblina', 'Floresta de neblina'), fotoDC03('floresta', 'Floresta de neblina e restaurante'), fotoDC03('deck', 'Deck da piscina'), fotoDC03('living', 'Living com paredes móveis'), fotoDC03('living-duplo', 'Living com pé-direito duplo'), fotoDC03('escada', 'Escada em espiral'), fotoDC03('suite', 'Suíte')]
+      }
+    ],
+    'Emaar': [
+      {
+        nome: 'Valia',
+        cidade: 'Emirados Árabes', bairro: 'Dubai Creek Harbour, Dubai',
+        resumo: '1 a 4 quartos · Dubai Creek Harbour',
+        tipo: 'Apartamento',
+        texto: 'O Valia é uma torre residencial da Emaar em Dubai Creek Harbour, erguida sobre um pódio de uso misto num bairro animado, entre o movimento do bulevar e a calma de um parque de bairro. A fachada usa materiais locais, vidro alto e revestimento de alumínio, e toda unidade tem varanda. A chegada tem espelhos d\'água e um lobby de pé-direito alto. Os apartamentos vão de 1 a 4 quartos, com acabamentos de alto padrão e sistemas que monitoram e controlam o consumo de energia. No lazer, deck de yoga, churrasqueira, cabanas, academia ao ar livre, quadra de padel, splash pad e playgrounds, piscina climatizada e piscina infantil, com um parque linear para ver o pôr do sol.',
+        tipologia: 'Apartamentos de 1 a 4 quartos',
+        valores: 'Sob consulta',
+        endereco: 'Dubai Creek Harbour · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Piscina climatizada e piscina infantil', academia: 'Academia ao ar livre e deck de yoga', festas: '', gourmet: 'Área de churrasco', kids: 'Splash pad e playgrounds', quadra: 'Quadra de padel', portaria: 'Lobby de pé-direito alto e chegada com espelhos d\'água', coworking: 'Cabanas privativas' },
+        lazerGrupos: [['Relaxar e reunir', ['Deck de yoga', 'Área de churrasco', 'Cabanas privativas', 'Parque linear']], ['Movimento', ['Academia ao ar livre', 'Quadra de padel', 'Splash pad e playgrounds']], ['Água', ['Piscina climatizada', 'Piscina infantil']]],
+        diferenciais: ['Emaar, a maior incorporadora fora da China', 'Toda unidade com varanda', 'Em frente ao Dubai Square, com a futura Linha Azul do metrô', 'Ao lado da Creek Marina e do Ras Al Khor Wildlife Sanctuary', 'Sistemas de controle de energia em cada apartamento'],
+        creditos: [['Incorporação', 'Emaar']],
+        legal: NOTA_EMAAR,
+        torre: EM01 + 'torres.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_EM01,
+        fotos: [fotoEM01('torres', 'As torres', true), fotoEM01('fachada', 'Fachada e o Creek'), fotoEM01('creek', 'Dubai Creek Harbour ao entardecer'), fotoEM01('masterplan', 'Masterplan de Dubai Creek Harbour'), fotoEM01('parque', 'Parque'), fotoEM01('lounge', 'Lounge ao ar livre'), fotoEM01('kids', 'Playground'), fotoEM01('yoga', 'Deck de yoga'), fotoEM01('lobby', 'Lobby'), fotoEM01('piscina', 'Piscina'), fotoEM01('living', 'Living'), fotoEM01('living-jantar', 'Living e jantar'), fotoEM01('suite', 'Suíte'), fotoEM01('dubai-square', 'Dubai Square'), fotoEM01('metro', 'A futura Linha Azul do metrô'), fotoEM01('burj-khalifa', 'Burj Khalifa', true)]
+      }
+    ],
+    'Imtiaz': [
+      {
+        nome: 'KORE',
+        cidade: 'Emirados Árabes', bairro: 'Dubailand, Dubai',
+        resumo: 'Studios a 2 quartos · residência de bem-estar',
+        tipo: 'Apartamento',
+        texto: 'O KORE, da Imtiaz, em Dubailand, é um prédio pensado inteiro em torno do desempenho físico e da longevidade, com três pilares: treinar, nutrir e recuperar. Para treinar, uma academia de 297 m² equipada pela Technogym, com 50 aparelhos e avaliação física com IA; a The Hike, a escada transformada em treino (cada degrau, 0,15 caloria); piscina adulto com deck para o pôr do sol; quadra de padel e área de yoga. Para nutrir, uma horta comestível e a Harvest Table, mesa compartilhada de comida saudável, e apartamentos abertos à luz natural, com janelas do piso ao teto. Para recuperar, terapia de luz vermelha da One Hype Wellness com oito protocolos, sauna e, em cada casa, o sistema de sono da Heveya, com colchão de látex orgânico, travesseiros e roupa de cama. O lobby, o lounge e a Work Station juntam trabalho e bem-estar. Os apartamentos são studios, de 1 e de 2 quartos.',
+        tipologia: 'Studios e apartamentos de 1 e 2 quartos',
+        valores: 'Sob consulta',
+        endereco: 'Dubailand · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Piscina adulto com deck para o pôr do sol', academia: 'Academia de 297 m² equipada pela Technogym, com 50 aparelhos', festas: 'Lounge', gourmet: 'Horta comestível e Harvest Table', kids: '', quadra: 'Quadra de padel', portaria: 'Lobby', coworking: 'KORE Work Station e coworking' },
+        lazerGrupos: [['Treinar', ['Academia Technogym com 50 aparelhos', 'Avaliação física com IA (Technogym check-up)', 'The Hike: a escada como treino', 'Piscina adulto com deck', 'Quadra de padel', 'Área de yoga']], ['Nutrir', ['Horta comestível', 'Harvest Table, a mesa compartilhada', 'Apartamentos com luz natural e janelas do piso ao teto']], ['Recuperar', ['Terapia de luz vermelha com oito protocolos', 'Sauna', 'Sistema de sono Heveya em cada apartamento']], ['Convivência', ['Lobby e lounge', 'KORE Work Station', 'Coworking com foco em bem-estar']]],
+        diferenciais: ['Prédio pensado em torno de treino, nutrição e recuperação', 'Academia equipada pela Technogym, três vezes maior que a média', 'Terapia de luz vermelha da One Hype Wellness', 'Sistema de sono Heveya incluso em cada apartamento', 'A 15 minutos de Meydan e a 20 de Downtown Dubai'],
+        creditos: [['Incorporação', 'Imtiaz'], ['Academia', 'Technogym'], ['Sono', 'Heveya']],
+        legal: NOTA_IMTIAZ,
+        torre: IM01 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_IM01,
+        fotos: [fotoIM01('fachada', 'Fachada'), fotoIM01('fachada-rua', 'O prédio na rua'), fotoIM01('vista-aerea', 'Vista aérea'), fotoIM01('rooftop-torre', 'Rooftop'), fotoIM01('torre', 'A torre', true), fotoIM01('torre-skyline', 'A torre e o skyline de Dubai'), fotoIM01('academia', 'Academia'), fotoIM01('academia-lounge', 'Academia e lounge'), fotoIM01('academia-2', 'Academia'), fotoIM01('escada', 'The Hike', true), fotoIM01('the-hike', 'The Hike'), fotoIM01('piscina', 'Piscina com vista para o skyline'), fotoIM01('piscina-deck', 'Piscina e deck'), fotoIM01('padel', 'Quadra de padel'), fotoIM01('padel-noite', 'Padel à noite'), fotoIM01('yoga', 'Yoga'), fotoIM01('horta', 'Horta comestível'), fotoIM01('jardim', 'Jardim'), fotoIM01('red-light', 'Terapia de luz vermelha', true), fotoIM01('sauna', 'Sauna', true), fotoIM01('lobby', 'Lobby'), fotoIM01('lounge', 'Lounge'), fotoIM01('work-station', 'KORE Work Station'), fotoIM01('bar', 'Lounge com bar'), fotoIM01('studio', 'Studio'), fotoIM01('suite', 'Suíte'), fotoIM01('living-1-quarto', 'Living do apartamento de 1 quarto'), fotoIM01('suite-2-quartos', 'Suíte do apartamento de 2 quartos'), fotoIM01('living-2-quartos', 'Living do apartamento de 2 quartos')]
+      }
+    ],
+    'Sobha': [
+      {
+        nome: 'Sobha City',
+        cidade: 'Emirados Árabes', bairro: 'Abu Dhabi',
+        resumo: 'Apartamentos e villas · canais e orla',
+        tipo: 'Apartamento e casa (garden villas e estate villas)',
+        status: 'Lançamento',
+        entrega: 'Previsão de entrega: dezembro de 2029',
+        texto: 'O Sobha City é a primeira comunidade da Sobha Realty em Abu Dhabi: uma cidade planejada de canais, paisagens abertas e áreas verdes, vizinha da Yas Island e do Aeroporto Internacional Zayed. Tem marina, orla com calçadão, restaurantes, parques e trilhas, prédios de apartamentos de frente para a água e bairros de casas entre jardins. As Garden Villas têm 3 e 4 quartos com majlis, a sala de receber árabe; as Estate Villas, de 4 a 6 quartos, ficam em lotes de 418 a 609 m². Como em todo projeto da Sobha, o projeto, a engenharia, a fabricação e a construção são da própria empresa. Pagamento 60/40: 60% durante a obra e 40% na entrega.',
+        area: ['Apartamentos de 1 quarto: 52,6 a 56,5 m²', 'Apartamentos de 2 quartos: 94,1 a 112,6 m²', 'Garden Villas de 3 quartos + majlis: 239,5 a 320,8 m² (lote de 184,7 a 289,6 m²)', 'Garden Villas de 4 quartos + majlis: 389,7 a 420,3 m² (lote de 314,7 a 360,8 m²)', 'Estate Villas de 4 quartos: 400,4 a 419,5 m² (lote de 418,6 a 543,4 m²)', 'Estate Villas de 5 quartos: 494,0 a 503,4 m² (lote de 510,0 a 609,1 m²)', 'Estate Villas de 6 quartos: 593,0 m² (lote de 603,0 m²)', 'Áreas vendáveis da apresentação, convertidas de pés quadrados'],
+        tipologia: 'Apartamentos de 1 e 2 quartos, Garden Villas de 3 e 4 quartos com majlis e Estate Villas de 4, 5 e 6 quartos',
+        valores: ['A partir de AED 1,31 milhão: apartamentos de 1 quarto', 'Apartamentos de 2 quartos: a partir de AED 2,40 milhões', 'Garden Villas de 3 quartos + majlis: a partir de AED 4,96 milhões', 'Garden Villas de 4 quartos + majlis: a partir de AED 8,07 milhões', 'Estate Villas de 4 quartos: a partir de AED 9,05 milhões', 'Estate Villas de 5 quartos: a partir de AED 11,16 milhões', 'Estate Villas de 6 quartos: a partir de AED 13,4 milhões', 'Pagamento: 20% no ato, oito parcelas de 5% em 36 meses e 40% na entrega', 'Valores em dirhams dos Emirados (AED), da apresentação da Sobha; sujeitos a termos e condições'],
+        endereco: 'Sobha City, ao lado da Yas Island · Abu Dhabi, Emirados Árabes Unidos',
+        infra: { piscina: 'Piscinas nos prédios e nas villas', academia: '', festas: '', gourmet: 'Restaurantes na orla', kids: '', quadra: '', portaria: '', coworking: '' },
+        lazerGrupos: [['Água', ['Canais e marina', 'Orla com calçadão', 'Prédios de frente para a água com piscinas']], ['Natureza', ['Parques e jardins', 'Trilhas e alamedas arborizadas', 'Paisagens abertas e áreas verdes']], ['Convivência', ['Restaurantes e cafés na orla', 'Bairros de casas com ruas tranquilas']]],
+        diferenciais: ['Primeira comunidade da Sobha em Abu Dhabi', 'Vizinha da Yas Island e do Aeroporto Internacional Zayed', 'Canais, marina e orla com calçadão', 'Projeto, engenharia, fabricação e construção da própria Sobha', 'Pagamento 60/40, com 40% na entrega'],
+        creditos: [['Incorporação e construção', 'Sobha Realty']],
+        implantacao: [{ src: SB01 + 'implantacao.webp', nome: 'Implantação', meta: 'Um dos bairros de villas' }],
+        legal: NOTA_SOBHA,
+        torre: SB01 + 'vista-aerea.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_SB01,
+        fotos: [fotoSB01('vista-aerea', 'Vista aérea'), fotoSB01('masterplan', 'Os canais e os bairros'), fotoSB01('marina', 'Marina'), fotoSB01('orla', 'Orla e piscinas'), fotoSB01('localizacao', 'Ao lado da Yas Island'), fotoSB01('apartamentos-lagoa', 'Prédios de frente para a água'), fotoSB01('apartamentos', 'Apartamentos'), fotoSB01('apartamentos-rua', 'Rua dos prédios'), fotoSB01('apartamentos-lagoa-2', 'Prédios e a orla ao entardecer'), fotoSB01('restaurante', 'Restaurante na orla'), fotoSB01('orla-noite', 'Orla à noite'), fotoSB01('calcadao', 'Calçadão'), fotoSB01('passeio', 'Passeio na orla'), fotoSB01('villa-terraco', 'Villa: terraço'), fotoSB01('villa-piscina', 'Villa com piscina'), fotoSB01('jardim', 'Jardim da villa'), fotoSB01('villa-pet', 'Villa e jardim'), fotoSB01('bairro', 'Bairro de villas'), fotoSB01('jardins', 'Jardins'), fotoSB01('alameda', 'Alameda'), fotoSB01('garagem', 'Villa e garagem'), fotoSB01('trilha', 'Trilha'), fotoSB01('estate-villa', 'Estate Villa'), fotoSB01('estate-villa-2', 'Estate Villa'), fotoSB01('estate-villa-3', 'Estate Villa'), fotoSB01('garden-villas', 'Garden Villas'), fotoSB01('garden-villa', 'Garden Villa')]
+      }
+    ],
+    'Zoya': [
+      {
+        nome: 'Mirari Lagoon by Zoya',
+        cidade: 'Emirados Árabes', bairro: 'Dubai Industrial City, Dubai',
+        resumo: 'Studios a 2 quartos · mobiliados, com lagoa',
+        tipo: 'Apartamento',
+        texto: 'O Mirari Lagoon, da Zoya, em Dubai Industrial City, é uma comunidade residencial em volta de uma lagoa, onde água, espaços abertos e moradia contemporânea convivem. Os apartamentos, de studio a 2 quartos, são entregues mobiliados, com acabamentos de qualidade e eletrodomésticos escolhidos, prontos para morar ou alugar. Os moradores têm acesso privativo à lagoa, piscinas, academia, pista de corrida, piscina de borda infinita no rooftop, jardins e espaços que aceitam animais de estimação, com ligação direta à Sheikh Mohammed Bin Zayed Road.',
+        tipologia: 'Studios e apartamentos de 1 e 2 quartos, mobiliados',
+        valores: 'Sob consulta',
+        endereco: 'Dubai Industrial City · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Acesso privativo à lagoa, piscinas e piscina de borda infinita no rooftop', academia: 'Academia e pista de corrida', festas: '', gourmet: '', kids: 'Áreas para a família', quadra: '', portaria: 'Lobby', coworking: '' },
+        lazerGrupos: [['Água', ['Acesso privativo à lagoa', 'Piscinas com cabanas', 'Piscina de borda infinita no rooftop']], ['Bem-estar', ['Academia', 'Pista de corrida', 'Jardins']], ['Convivência', ['Lobby', 'Espaços para animais de estimação', 'Áreas para a família']]],
+        diferenciais: ['Apartamentos entregues mobiliados', 'Acesso privativo à lagoa', 'Piscina de borda infinita no rooftop', 'Aceita animais de estimação', 'A 10 minutos do Aeroporto Al Maktoum e da Expo City Dubai'],
+        creditos: [['Incorporação', 'Zoya Developments']],
+        legal: NOTA_ZOYA,
+        torre: ZY01 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_ZY01,
+        fotos: [fotoZY01('fachada', 'Fachada e jardins'), fotoZY01('fachada-avenida', 'Fachada na avenida'), fotoZY01('fachada-rua', 'Fachada'), fotoZY01('fachada-2', 'O prédio'), fotoZY01('vista-aerea', 'Vista aérea da lagoa'), fotoZY01('lagoa', 'A lagoa'), fotoZY01('lagoa-aerea', 'A lagoa vista do alto', true), fotoZY01('lagoa-2', 'Lagoa', true), fotoZY01('cabanas', 'Cabanas na piscina'), fotoZY01('piscina', 'Piscina'), fotoZY01('piscinas', 'Piscinas'), fotoZY01('jardins', 'Jardins'), fotoZY01('piscina-infinita', 'Piscina de borda infinita'), fotoZY01('rooftop', 'Rooftop', true), fotoZY01('regiao', 'Dubai Industrial City'), fotoZY01('lobby', 'Lobby'), fotoZY01('lobby-2', 'Lobby'), fotoZY01('academia', 'Academia'), fotoZY01('pista', 'Pista de corrida'), fotoZY01('living', 'Living'), fotoZY01('lounge', 'Lounge'), fotoZY01('studio', 'Studio'), fotoZY01('living-2', 'Living e jantar'), fotoZY01('suite', 'Suíte'), fotoZY01('banheiro', 'Banheiro', true)]
+      }
+    ],
     'Prescott': [
       {
         nome: 'The Caden',
@@ -19025,7 +19289,14 @@
     'Fraiha': { src: 'fotos/parcerias/fraiha.png', w: 560, h: 269 },
     // (30/11/2026) logos da BEYOND (palavra em grafite) e da Prescott (no verde-petroleo dela), do vetor das brochuras
     'BEYOND': { src: 'fotos/parcerias/beyond.png', w: 560, h: 82 },
-    'Prescott': { src: 'fotos/parcerias/prescott.png', w: 560, h: 83 }
+    'Prescott': { src: 'fotos/parcerias/prescott.png', w: 560, h: 83 },
+    // (30/11/2026) lote d2: logos tirados das brochuras (d2-logos.cjs)
+    'Binghatti': { src: 'fotos/parcerias/binghatti.png', w: 560, h: 109 },
+    'DAMAC': { src: 'fotos/parcerias/damac.png', w: 560, h: 79 },
+    'Emaar': { src: 'fotos/parcerias/emaar.png', w: 560, h: 116 },
+    'Imtiaz': { src: 'fotos/parcerias/imtiaz.png', w: 560, h: 117 },
+    'Sobha': { src: 'fotos/parcerias/sobha.png', w: 560, h: 202 },
+    'Zoya': { src: 'fotos/parcerias/zoya.png', w: 560, h: 263 }
   };
 
   /* (06/11/2026) Por enquanto so aparece a parceria que ja tem material de verdade. Pedidos dela:
@@ -19045,7 +19316,7 @@
   // (19/11/2026) Meta entra (posta no fim da lista da capital)
   // (26/11/2026) Fraiha entra (posta no fim da lista da capital)
   // (30/11/2026) BEYOND e Prescott entram (Emirados Arabes)
-  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'BEYOND', 'Prescott'];
+  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'BEYOND', 'Prescott', 'Binghatti', 'DAMAC', 'Emaar', 'Imtiaz', 'Sobha', 'Zoya'];
   var filtrado = NO_AR.length > 0;
   // (13/11/2026) parceria no ar so em algumas cidades: a Cyrela tambem esta nas listas de Porto Alegre e do Rio,
   // mas os empreendimentos dela que temos sao todos da capital; nas outras cidades ela continua guardada
@@ -19388,7 +19659,14 @@
     'Fraiha': { nome: 'Fraiha Incorporadora', fundacao: 1972, sede: 'SP', ufs: ['SP'], fonte: 'portfólio Oportunidades nov/2026 e books da Fraiha', texto: 'A Fraiha Incorporadora desenvolve e constrói empreendimentos de alto padrão nos melhores endereços de São Paulo desde 1972. São mais de 40 empreendimentos entregues e mais de 500 mil m² construídos, em bairros como Moema, Pinheiros, Alto de Pinheiros e Ibirapuera, com vendas pela própria Fraiha Vendas, na Avenida Moema.' },
     // (30/11/2026) Emirados: so o que as brochuras dizem (sem ano de fundacao nem sede confirmados)
     'BEYOND': { nome: 'BEYOND', fonte: 'brochuras do BELLA by PASSO e do SHIONE', texto: 'A BEYOND é uma incorporadora de Dubai dedicada a residências de alto padrão à beira-mar, com arquitetura autoral e lazer de resort. Assina o PASSO, na Palm Jumeirah, e o SHIONE e o HADO, no masterplan Siora, nas Dubai Islands, com o compromisso de entregar no prazo casas pensadas para o bem-estar e a qualidade de vida dos moradores.' },
-    'Prescott': { nome: 'Prescott', fonte: 'brochura do The Caden', texto: 'Há quase duas décadas a Prescott ajuda a formar alguns dos bairros mais procurados de Dubai, com empreendimentos marcados por qualidade, inovação e integridade. Foi premiada no Arabian Property Awards 2024–2025 pelo Legado by Prescott (Apartment Development of the Year) e pelo Serene Gardens II (Mixed-Use Development of the Year).' }
+    'Prescott': { nome: 'Prescott', fonte: 'brochura do The Caden', texto: 'Há quase duas décadas a Prescott ajuda a formar alguns dos bairros mais procurados de Dubai, com empreendimentos marcados por qualidade, inovação e integridade. Foi premiada no Arabian Property Awards 2024–2025 pelo Legado by Prescott (Apartment Development of the Year) e pelo Serene Gardens II (Mixed-Use Development of the Year).' },
+    // (30/11/2026) lote d2, so o que as brochuras dizem
+    'Binghatti': { nome: 'Binghatti', fundacao: 2008, fonte: 'brochuras do Binghatti Starfall e da Vision Iconic Tower', texto: 'Fundada em 2008, a Binghatti nasceu como construtora antes de virar incorporadora, e faz em casa o projeto, a incorporação, a obra e a entrega. É uma das incorporadoras privadas mais ousadas de Dubai, do segmento econômico às residências de marca, com mais de 100 projetos que somam quase AED 100 bilhões, mais de 50 entregues e parcerias como a Mercedes-Benz Places.' },
+    'DAMAC': { nome: 'DAMAC Properties', fundacao: 2002, fonte: 'brochuras do DAMAC Islands 2 (dados do 2º tri de 2025), do Safa Two e do Chelsea Residences', texto: 'Desde 2002 a DAMAC Properties está na frente do mercado de luxo do Oriente Médio, com residências, escritórios e lazer premiados nos Emirados, na Arábia Saudita, no Catar e em outros países. São mais de 49 mil unidades entregues, mais de 54 mil em andamento e sete comunidades planejadas, com parcerias com marcas como Versace, Cavalli, de GRISOGONO, Trump Organization e o Chelsea F.C.' },
+    'Emaar': { nome: 'Emaar', fonte: 'brochura do Valia (dados de 31/12/2025)', texto: 'Líder no mercado imobiliário mundial, a Emaar é a maior incorporadora fora da China, presente em mais de 10 mercados, com mais de 200 mil unidades residenciais entregues no mundo e mais de 53 mil em obra. Em 2025 teve receita de AED 49,6 bilhões e lucro de AED 25,6 bilhões.' },
+    'Imtiaz': { nome: 'Imtiaz', fonte: 'brochura do KORE', texto: 'A Imtiaz é uma incorporadora de Dubai que traz para o KORE, em Dubailand, a ideia de um prédio construído em torno do bem-estar, com parceiros como a Technogym, a One Hype Wellness e a Heveya.' },
+    'Sobha': { nome: 'Sobha Realty', fonte: 'apresentação do Sobha City', texto: 'A Sobha Realty soma cinco décadas de construção e trabalha com integração vertical: projeto, engenharia, fabricação e construção feitos pela própria empresa, com um só padrão em todos os mercados onde atua. O Sobha City é a sua chegada a Abu Dhabi.' },
+    'Zoya': { nome: 'Zoya Developments', fonte: 'brochura do Mirari Lagoon', texto: 'A Zoya Developments é uma incorporadora de Dubai que aposta nos novos eixos de crescimento da cidade, com comunidades residenciais de apartamentos mobiliados e lazer de resort, como o Mirari Lagoon, em Dubai Industrial City.' }
   };
   var SIGLAS = { ac: 'AC', al: 'AL', ap: 'AP', am: 'AM', ba: 'BA', ce: 'CE', df: 'DF', es: 'ES', go: 'GO', ma: 'MA', mt: 'MT', ms: 'MS', mg: 'MG', pa: 'PA', pb: 'PB', pr: 'PR', pe: 'PE', pi: 'PI', rj: 'RJ', rn: 'RN', rs: 'RS', ro: 'RO', rr: 'RR', sc: 'SC', sp: 'SP', se: 'SE', to: 'TO' };
   function sobreDe(parceira, lista) {
