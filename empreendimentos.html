@@ -718,7 +718,13 @@
       { uf: 'PT', nome: 'Lisboa', foto: 'fotos/lugares/portugal.webp', cidades: [{ nome: 'Lisboa', construtoras: [] }, { nome: 'Cascais', construtoras: [] }] }
     ] },
     { id: 'emirados', nome: 'Emirados Árabes Unidos', foto: 'fotos/lugares/emirados.webp', estados: [
-      { uf: 'AE', nome: 'Emirados Árabes', foto: 'fotos/lugares/emirados.webp', cidades: [{ nome: 'Emirados Árabes', construtoras: [] }] }
+      { uf: 'AE', nome: 'Emirados Árabes', foto: 'fotos/lugares/emirados.webp', cidades: [
+      // (30/11/2026) BEYOND e Prescott entram com as brochuras; o nome segue 'Emirados Árabes' (pedido dela de 28/10/2026)
+      { nome: 'Emirados Árabes', texto: [
+        'Dubai é o principal mercado imobiliário dos Emirados Árabes Unidos: um centro global de negócios, com políticas que atraem moradores e investidores do mundo todo, educação, saúde e infraestrutura de primeiro nível e vantagens fiscais, como a ausência de imposto sobre a renda.',
+        'Os lançamentos se concentram na orla, como a Palm Jumeirah e as Dubai Islands, e em comunidades planejadas perto de Downtown Dubai, com lazer de resort, praia ou lagoa e procura constante de compradores estrangeiros, para morar e para alugar.'
+      ], construtoras: ['BEYOND', 'Prescott'] }
+    ] }
     ] }
   ];
 
@@ -988,6 +994,12 @@
   var FR05 = FR + 'san-paolo/', fotoFR05 = fotoEm(FR05);
   var FR06 = FR + 'park-avenue-studios/', fotoFR06 = fotoEm(FR06);
   var FR07 = FR + 'expand/', fotoFR07 = fotoEm(FR07);
+  // (30/11/2026) Emirados Arabes: Prescott (The Caden) e BEYOND (BELLA by PASSO, SHIONE)
+  var PR = 'fotos/parcerias/prescott/', BY = 'fotos/parcerias/beyond/';
+  var PR01 = PR + 'the-caden/', fotoPR01 = fotoEm(PR01);
+  var BY01 = BY + 'bella/', fotoBY01 = fotoEm(BY01);
+  var BY02 = BY + 'shione/', fotoBY02 = fotoEm(BY02);
+  var NOTA_BEYOND = 'Material da BEYOND (beyonddevelopments.ae). Imagens ilustrativas e não vinculantes; móveis soltos, luminárias e revestimentos decorativos não estão incluídos. Prevalece o contrato de compra e venda (SPA). Metragens, valores, prazos e disponibilidade sob consulta com a equipe de vendas.';
   // (19/11/2026) Meta: prefixos MEnn pelo numero do book mNN (scratchpad/pdfs/mt/mapa.txt); MT e da Mitre
   var ME = 'fotos/parcerias/meta/';
   var ME01 = ME + 'the-club/', fotoME01 = fotoEm(ME01);
@@ -3021,6 +3033,28 @@
     numeros: [['Faria Lima', 'o principal eixo de negócios da cidade, ao lado'], ['Linha 4', 'Estação Faria Lima do metrô, no Largo da Batata'], ['Marginal', 'acesso rápido à Marginal Pinheiros'], ['Eldorado', 'Shopping Eldorado na vizinhança']],
     polos: 'Por perto: Marginal Pinheiros, Largo da Batata, Estação Faria Lima do metrô (Linha 4), Avenida Faria Lima, Avenida Eusébio Matoso, Avenida Professor Frederico Hermann Júnior e Shopping Eldorado.',
     fonte: 'Fonte: book do Expand (Fraiha Incorporadora), que cita os polos da região mas não traz distâncias; a descrição do entorno complementa o book com o mapa da cidade.'
+  };
+  // (30/11/2026) Emirados Arabes: regioes do The Caden (Prescott), do BELLA by PASSO e do SHIONE (BEYOND), pelas brochuras
+  var REG_PR01 = {
+    titulo: 'A região · Meydan Horizon',
+    texto: 'Meydan Horizon é uma comunidade planejada da Nakheel dentro de Mohammed Bin Rashid City, pensada em torno de bem-estar e sustentabilidade: uma lagoa cristalina no centro, corredores verdes com pistas de caminhada e ciclismo, bulevares com cafés e lojas, parques e praças. Fica a poucos minutos de Downtown Dubai, do Burj Khalifa e do Dubai Mall, com acesso fácil ao metrô e às principais vias da cidade.',
+    numeros: [['10 min', 'de Downtown Dubai'], ['10 min', 'do Aeroporto Internacional de Dubai (DXB)'], ['15 min', 'de City Walk'], ['20 min', 'da Dubai Marina e do Mall of the Emirates']],
+    polos: 'Por perto: Downtown Dubai, Burj Khalifa, Dubai Mall, Museum of the Future, Dubai Frame, Ras Al Khor, Meydan Racecourse, City Walk, Gold Souk, Burj Al Arab, Global Village e Dubai Safari.',
+    fonte: 'Fonte: brochura do The Caden (Prescott), com os tempos de deslocamento do mapa do material.'
+  };
+  var REG_BY01 = {
+    titulo: 'A região · Palm Jumeirah',
+    texto: 'A Palm Jumeirah é o endereço mais reconhecido de Dubai: a ilha em forma de palmeira, de frente para o Golfo Arábico, com hotéis como o Atlantis The Royal e o Atlantis The Palm e vista para o Burj Al Arab, a Dubai Marina e o Burj Khalifa. O BELLA fica na West Crescent, o anel externo da ilha, com praia privativa.',
+    numeros: [['4 min', 'do Atlantis The Royal'], ['10 min', 'do Nakheel Mall'], ['15 min', 'da Dubai Marina'], ['25 min', 'de Downtown Dubai e do Burj Khalifa']],
+    polos: 'Por perto: Atlantis The Royal, Atlantis The Palm, Nakheel Mall, Jumeirah Beach Hotel, Burj Al Arab, Dubai Marina e Downtown Dubai; os aeroportos DXB e Al Maktoum ficam a cerca de 35 minutos.',
+    fonte: 'Fonte: brochura do BELLA by PASSO (BEYOND), com os tempos de deslocamento informados no material.'
+  };
+  var REG_BY02 = {
+    titulo: 'A região · Dubai Islands',
+    texto: 'As Dubai Islands reúnem residências de frente para o mar, mais de 80 hotéis, parques, campos de golfe e calçadões. O SHIONE fica na orla da Island B, dentro do masterplan Siora: 198.400 m² com residências, hotelaria e varejo, 6 km de praias, 140 mil m² de áreas verdes (70% do masterplan) e mais de 10 km de pistas de corrida e ciclismo, com restaurantes e cafés em volta da praça principal e ao longo da praia.',
+    numeros: [['10 min', 'da estação Gold Souq do metrô'], ['19 min', 'do Aeroporto Internacional de Dubai (DXB)'], ['25 min', 'do DIFC'], ['26 min', 'de Downtown Dubai']],
+    polos: 'Por perto: Gold Souq, Dubai Frame (22 min), DIFC, Downtown Dubai e Business Bay (33 min), com ligação por estrada e por mar.',
+    fonte: 'Fonte: brochura do SHIONE (BEYOND), com os tempos de deslocamento informados no material.'
   };
   var ZS_IPIRANGA_MITRE = {
     titulo: 'A região · Alto do Ipiranga e Vila Gumercindo',
@@ -16447,6 +16481,68 @@
         fotos: [fotoFR01('fachada-torre', 'Fachada das duas torres', true), fotoFR01('fachada', 'Fachada'), fotoFR01('embasamento', 'Embasamento na esquina'), fotoFR01('lobby', 'Lobby social'), fotoFR01('performance-pool', 'Performance Pool de 20 m'), fotoFR01('piscina', 'Aqua Pavilion: piscina adulto e prainha'), fotoFR01('sauna', 'Sauna finlandesa'), fotoFR01('recovery-lounge', 'Recovery Lounge com Infrared Sauna'), fotoFR01('fitness', 'Amplo fitness'), fotoFR01('lounge-espelho-dagua', 'Lounge com espelho d\'água'), fotoFR01('praca-do-fogo', 'Praça do Fogo'), fotoFR01('private-gourmet-house', 'Private Gourmet House'), fotoFR01('salao-de-festas', 'Salão de festas'), fotoFR01('brinquedoteca', 'Brinquedoteca'), fotoFR01('playground', 'Playground'), fotoFR01('living-166', 'Living do apartamento de 166 m²'), fotoFR01('suite-master-166', 'Suíte master do apartamento de 166 m²')]
       }
     ],
+    // (30/11/2026) Emirados Arabes, pelas brochuras: BEYOND (BELLA by PASSO, SHIONE) e Prescott (The Caden)
+    'BEYOND': [
+      {
+        nome: 'BELLA by PASSO',
+        cidade: 'Emirados Árabes', bairro: 'Palm Jumeirah, Dubai',
+        resumo: '2 a 6 quartos · frente para o mar',
+        tipo: 'Apartamento',
+        texto: 'Na West Crescent da Palm Jumeirah, o PASSO é o projeto da BEYOND de arquitetura fluida, inspirada nas marés e no vento. Depois do Avita, sua primeira expressão, o BELLA é a continuação: fachadas curvas, jardins sensoriais e vista para o mar, a Palm e o skyline de Dubai. São 268 residências, 3 coberturas e 3 beach mansions, de 2 a 6 quartos, em cinco coleções. The Residences tem apartamentos de 2, 3 e 4 quartos; a Wellness Collection, duplex de 2 e 3 quartos com jardim privativo e plunge pool, com acesso direto ao pódio e à praia; a Elite Collection, unidades de 2 e 3 quartos com as melhores vistas. As 3 coberturas, de 4 e 5 quartos, ocupam os andares mais altos, com vaga fechada, lobby e elevador privativos. As Beach Mansions são casas independentes de 6 quartos inspiradas em iates, com garagem para 3 carros, elevador privativo, jardim e deck com plunge pool de frente para a praia. O lazer tem 250 m de praia privativa de areia branca, piscinas em cascata, Wellness Pavilion de 260 m², Kids Pavilion inspirado em Montessori, spa no rooftop, sky pool, cinema ao ar livre, Piano Café, Working Lounge e Executive Library.',
+        tipologia: 'Apartamentos de 2 a 4 quartos, duplex de 2 e 3 quartos, coberturas de 4 e 5 quartos e beach mansions de 6 quartos',
+        unidades: '268 residências, 3 coberturas e 3 beach mansions',
+        valores: 'Sob consulta',
+        endereco: 'West Crescent, Palm Jumeirah · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Piscinas em cascata, family pool, kids pool e sky pool', academia: 'Wellness Pavilion de 260 m²', festas: 'Arrival Lounge & Social Club', gourmet: 'Piano Café', kids: 'Kids Pavilion inspirado no método Montessori', quadra: '', portaria: 'Chegada pela Piazza, com pavilhão de vidro', coworking: 'Working Lounge e Executive Library' },
+        lazerGrupos: [['Praia e piscinas', ['Praia privativa com 250 m de areia branca', 'Experience Pool', 'Family Pool', 'Piscina infantil', 'Pool deck', 'Piscinas em cascata com borda infinita, cabanas e lounges submersos', 'Open lawn']], ['Bem-estar', ['Wellness Pool & Spa', 'Wellness Pavilion de 260 m² com decks de yoga', 'Spa no rooftop com sauna infravermelha, sala de vapor e salas de tratamento', 'Sky pool de borda infinita e sky garden']], ['Convivência', ['Arrival Lounge & Library', 'Arrival Lounge & Social Club', 'Kids Pavilion inspirado no método Montessori', 'Terraço social com cinema ao ar livre', 'Piano Café', 'Working Lounge', 'Executive Library']]],
+        diferenciais: ['Na West Crescent da Palm Jumeirah, com 250 m de praia privativa', 'Cinco coleções, de apartamentos a beach mansions de 6 quartos', 'Coberturas com vaga fechada, lobby e elevador privativos', 'Duplex da Wellness Collection com jardim privativo e plunge pool', 'Beach mansions com garagem para 3 carros, elevador privativo e deck inspirado em iates', 'Vista para o mar, a Palm e o skyline de Dubai'],
+        creditos: [['Projeto', 'PASSO by BEYOND'], ['Incorporação', 'BEYOND']],
+        implantacao: [{ src: BY01 + 'implantacao.webp', nome: 'Implantação', meta: 'O lazer do PASSO, com acesso à praia privativa' }],
+        legal: NOTA_BEYOND,
+        torre: BY01 + 'torre.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_BY01,
+        fotos: [fotoBY01('fachada', 'As torres de frente para a praia'), fotoBY01('vista-aerea', 'Vista aérea na Palm Jumeirah'), fotoBY01('torre', 'Fachada curva', true), fotoBY01('fachadas', 'Fachadas'), fotoBY01('orla', 'De frente para a orla'), fotoBY01('torres-mar', 'As torres e o mar'), fotoBY01('chegada', 'Chegada pela Piazza'), fotoBY01('piscinas-praia', 'Piscinas em cascata e praia privativa'), fotoBY01('sky-pool', 'Sky pool'), fotoBY01('spa-deck', 'Spa e deck social no rooftop'), fotoBY01('paisagismo', 'Paisagismo'), fotoBY01('wellness-pavilion', 'Wellness Pavilion'), fotoBY01('kids-pavilion', 'Kids Pavilion'), fotoBY01('biblioteca', 'Executive Library', true), fotoBY01('living', 'Living'), fotoBY01('cozinha', 'Cozinha'), fotoBY01('suite', 'Suíte'), fotoBY01('suite-noite', 'Suíte à noite'), fotoBY01('banheiro', 'Banheiro'), fotoBY01('living-duplex', 'Living com pé-direito duplo'), fotoBY01('cobertura', 'Cobertura'), fotoBY01('living-cobertura', 'Living da cobertura'), fotoBY01('beach-mansion-deck', 'Beach Mansion: deck com plunge pool'), fotoBY01('living-beach-mansion', 'Beach Mansion: living')]
+      },
+      {
+        nome: 'SHIONE',
+        cidade: 'Emirados Árabes', bairro: 'Dubai Islands, Dubai',
+        resumo: '1 a 4 quartos · frente para o mar',
+        tipo: 'Apartamento',
+        texto: 'Na orla da Island B, nas Dubai Islands, o SHIONE é o novo marco do masterplan Siora, ao lado do HADO, também da BEYOND. O nome vem de uma expressão japonesa que evoca o som da maré, e a arquitetura segue o movimento da água: dois edifícios, de térreo + 21 e térreo + 20 andares, com pontes horizontais nas fachadas, ligados por um pódio com paisagismo de inspiração japonesa, espelhos d\'água e cascatas. São 603 residências, de apartamentos de 1 quarto a duplex de 4 quartos, incluindo a Signature Collection, com 24 duplex de 3 e 4 quartos e terraços de pé-direito duplo. Unidades selecionadas têm vidro de canto e dupla orientação, com vista para o mar. Os interiores combinam pedra, madeira de carvalho e detalhes em bronze. O condomínio tem acesso direto à praia, dois pavilhões de lojas e restaurantes no térreo, piscina adulto elevada com borda infinita, jacuzzi, academia interna e ao ar livre, jardim zen e gramado de meditação, área kids, cozinha de chef e lounge para moradores.',
+        tipologia: 'Apartamentos de 1 a 4 quartos e 24 duplex de 3 e 4 quartos (Signature Collection)',
+        torres: '2 edifícios (térreo + 21 e térreo + 20 andares)',
+        unidades: '603 residências',
+        valores: 'Sob consulta',
+        endereco: 'Island B, Siora · Dubai Islands, Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Piscina adulto elevada com borda infinita e piscina infantil', academia: 'Academia interna e academia ao ar livre', festas: 'Lounge de moradores', gourmet: 'Cozinha de chef para moradores', kids: 'Área kids com piscina rasa e adventure rock', quadra: '', portaria: 'Chegada com marquise esculpida e lobby', coworking: '' },
+        lazerGrupos: [['Água', ['Piscina adulto elevada com borda infinita e cascata', 'Jacuzzi coberto', 'Decks de sol', 'Piscina infantil rasa', 'Acesso direto à praia']], ['Bem-estar', ['Academia com equipamentos de última geração', 'Academia ao ar livre', 'Gramado de meditação e jardim zen', 'Terraço japonês e jardins em níveis']], ['Convivência', ['Lobby com lustre escultural de papel', 'Cozinha de chef para moradores', 'Lounge de moradores', 'Área kids com adventure rock', 'Praça e dois pavilhões de lojas e restaurantes no térreo']]],
+        diferenciais: ['Acesso direto à praia, dentro do masterplan Siora', 'Pódio com paisagismo de inspiração japonesa, espelhos d\'água e cascatas', 'Signature Collection: 24 duplex com terraços de pé-direito duplo', 'Vidro de canto e dupla orientação em unidades selecionadas', 'Pontes horizontais que marcam as fachadas', 'Dois pavilhões de lojas e restaurantes no térreo'],
+        creditos: [['Masterplan', 'Siora, Dubai Islands'], ['Incorporação', 'BEYOND']],
+        legal: NOTA_BEYOND,
+        torre: BY02 + 'lobby.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_BY02,
+        fotos: [fotoBY02('fachada', 'Os dois edifícios'), fotoBY02('vista-aerea', 'Vista aérea ao entardecer'), fotoBY02('fachada-detalhe', 'Fachadas com pontes horizontais'), fotoBY02('podio', 'Pódio com espelhos d\'água'), fotoBY02('jardins', 'Jardins de inspiração japonesa'), fotoBY02('piscina-adulto', 'Piscina adulto elevada'), fotoBY02('piscina-borda-infinita', 'Piscina de borda infinita'), fotoBY02('chegada', 'Chegada'), fotoBY02('paisagismo', 'Paisagismo'), fotoBY02('lobby', 'Lobby', true), fotoBY02('academia', 'Academia'), fotoBY02('kids', 'Área kids'), fotoBY02('cozinha-do-chef', 'Cozinha de chef para moradores'), fotoBY02('lounge', 'Lounge de moradores'), fotoBY02('living', 'Living'), fotoBY02('living-jantar', 'Living e jantar'), fotoBY02('suite', 'Suíte'), fotoBY02('cozinha', 'Cozinha'), fotoBY02('banheiro', 'Banheiro', true), fotoBY02('duplex-living', 'Signature Collection: living com pé-direito duplo'), fotoBY02('duplex-suite', 'Signature Collection: suíte'), fotoBY02('duplex-cozinha', 'Signature Collection: cozinha'), fotoBY02('siora', 'Masterplan Siora'), fotoBY02('praia', 'A praia de Siora'), fotoBY02('piscinas-siora', 'Piscinas de Siora'), fotoBY02('dubai-islands', 'Dubai Islands')]
+      }
+    ],
+    'Prescott': [
+      {
+        nome: 'The Caden',
+        cidade: 'Emirados Árabes', bairro: 'Meydan Horizon, Dubai',
+        resumo: '1 a 3 quartos, duplex e cobertura',
+        tipo: 'Apartamento',
+        texto: 'Em Meydan Horizon, a comunidade planejada da Nakheel em Mohammed Bin Rashid City, o The Caden é uma torre residencial da Prescott entre a energia de Dubai e a calma da lagoa cristalina. São 221 residências: 145 de 1 quarto, 38 de 2 quartos com escritório, 35 de 3 quartos com escritório, 2 duplex de 4 quartos e 1 cobertura assinada, todas entregues mobiliadas, com acabamentos europeus e automação de iluminação, clima e segurança. Fachadas de vidro trazem luz natural e vista para a lagoa e para o skyline. A chegada é por um lobby de 7 m de pé-direito, com drop-off coberto e lojas boutique; no lazer, piscina de borda infinita no rooftop, spa exclusivo para moradores com sauna, vapor e plunge pools, academia com equipamentos inteligentes, cinema privativo, clubhouse e sky deck. O prédio tem certificações LEED, WiredScore e WELL.',
+        tipologia: '1, 2 e 3 quartos (2 e 3 com escritório), duplex de 4 quartos e cobertura',
+        torres: 'Torre única',
+        unidades: '221 residências: 145 de 1 quarto, 38 de 2 quartos, 35 de 3 quartos, 2 duplex e 1 cobertura',
+        valores: 'Sob consulta',
+        endereco: 'Meydan Horizon, Mohammed Bin Rashid City · Dubai, Emirados Árabes Unidos',
+        infra: { piscina: 'Piscina de borda infinita no rooftop, piscina de raia e piscina infantil', academia: 'Academia com equipamentos inteligentes e área de treino ao ar livre', festas: '', gourmet: 'Terraço com churrasqueira', kids: 'Área kids', quadra: '', portaria: 'Acesso inteligente, segurança por IA e estacionamento seguro', coworking: 'Clubhouse equipado' },
+        lazerGrupos: [['Bem-estar', ['Spa exclusivo para moradores', 'Sauna, vapor e plunge pools', 'Academia com equipamentos inteligentes', 'Área de treino ao ar livre com vista para o canal', 'Jardim de relaxamento']], ['Lazer', ['Piscina de borda infinita no rooftop', 'Piscina de raia e piscina infantil', 'Terraço com churrasqueira', 'Cinema privativo', 'Clubhouse equipado', 'Sky deck', 'Área kids']], ['Chegada', ['Lobby com 7 m de pé-direito', 'Drop-off coberto', 'Lojas boutique no térreo']]],
+        diferenciais: ['Todas as residências entregues mobiliadas, com acabamentos europeus', 'Automação de iluminação, clima e segurança em cada unidade', 'Sistemas com IA para acesso, segurança e automação do prédio', 'Certificações LEED, WiredScore e WELL Building Standard', 'Vista para a lagoa cristalina de Meydan Horizon e para o skyline de Dubai'],
+        creditos: [['Masterplan', 'Meydan Horizon (Nakheel)'], ['Incorporação', 'Prescott']],
+        legal: 'Material da Prescott (prescott.ae). Imagens ilustrativas, sujeitas a alteração. Metragens, valores, prazos e disponibilidade sob consulta com a equipe de vendas.',
+        torre: PR01 + 'torre-noite.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_PR01,
+        fotos: [fotoPR01('fachada', 'A torre e a lagoa cristalina de Meydan Horizon'), fotoPR01('fachada-lagoa', 'Fachada de frente para a lagoa'), fotoPR01('torre-noite', 'A torre à noite', true), fotoPR01('fachada-por-do-sol', 'Fachada ao entardecer'), fotoPR01('varandas', 'Varandas'), fotoPR01('lobby', 'Lobby com 7 m de pé-direito'), fotoPR01('piscina-rooftop', 'Piscina de borda infinita no rooftop'), fotoPR01('piscina', 'Piscina'), fotoPR01('piscina-jardim', 'Piscina e jardins'), fotoPR01('terraco-piscina', 'Terraço com vista para a lagoa'), fotoPR01('spa', 'Spa dos moradores'), fotoPR01('sauna', 'Sauna e plunge pool'), fotoPR01('clubhouse', 'Clubhouse'), fotoPR01('salao-de-jogos', 'Salão de jogos'), fotoPR01('cinema', 'Cinema privativo'), fotoPR01('living-jantar', 'Living e jantar'), fotoPR01('living', 'Living'), fotoPR01('cozinha', 'Cozinha integrada'), fotoPR01('suite', 'Suíte'), fotoPR01('suite-ampla', 'Suíte com vista'), fotoPR01('closet', 'Closet'), fotoPR01('masterplan', 'Masterplan de Meydan Horizon')]
+      }
+    ],
     'Mitre': [
       /* (11/11/2026) os quatro books que ela mandou: Althea (out/2026), Casa Parque Ceramica (so imagem; ficha pela
          corretagem), Raizes Premium Campo Belo (2025) e, no fim da lista, Haus Mitre Campo Belo (abr/2021, entregue 2024) */
@@ -18926,7 +19022,10 @@
     // (19/11/2026) logo da Meta: letras escuras e o A amarelo, sem fundo
     'Meta': { src: 'fotos/parcerias/meta.png', w: 578, h: 263 },
     // (26/11/2026) logo da Fraiha, sem fundo
-    'Fraiha': { src: 'fotos/parcerias/fraiha.png', w: 560, h: 269 }
+    'Fraiha': { src: 'fotos/parcerias/fraiha.png', w: 560, h: 269 },
+    // (30/11/2026) logos da BEYOND (palavra em grafite) e da Prescott (no verde-petroleo dela), do vetor das brochuras
+    'BEYOND': { src: 'fotos/parcerias/beyond.png', w: 560, h: 82 },
+    'Prescott': { src: 'fotos/parcerias/prescott.png', w: 560, h: 83 }
   };
 
   /* (06/11/2026) Por enquanto so aparece a parceria que ja tem material de verdade. Pedidos dela:
@@ -18945,7 +19044,8 @@
   // (18/11/2026) Kallas entra (posta no fim da lista da capital)
   // (19/11/2026) Meta entra (posta no fim da lista da capital)
   // (26/11/2026) Fraiha entra (posta no fim da lista da capital)
-  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha'];
+  // (30/11/2026) BEYOND e Prescott entram (Emirados Arabes)
+  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'BEYOND', 'Prescott'];
   var filtrado = NO_AR.length > 0;
   // (13/11/2026) parceria no ar so em algumas cidades: a Cyrela tambem esta nas listas de Porto Alegre e do Rio,
   // mas os empreendimentos dela que temos sao todos da capital; nas outras cidades ela continua guardada
@@ -19149,7 +19249,8 @@
         +     '<button type="button" class="faixa-seta prox" data-faixa="1" aria-label="Próximas construtoras"><svg viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4"/></svg></button>'
         +   '</div>'
         + '</div>'
-        + '<section class="busca" id="busca" aria-label="Encontre pelo valor e pela região">' + buscaMiolo(e) + '</section>'
+        // (30/11/2026) a busca por valor e regiao so no Brasil: as faixas sao em reais e as regioes sao as de Sao Paulo
+        + (p.id === 'brasil' ? '<section class="busca" id="busca" aria-label="Encontre pelo valor e pela região">' + buscaMiolo(e) + '</section>' : '')
         + semParceria.map(function (c) { return '<div class="cidade"><div class="cidade-nome"><h3 class="notranslate">' + esc(c.nome) + '</h3><span>em breve</span></div><p class="em-breve">As parcerias de ' + esc(c.nome) + ' serão anunciadas em breve.</p></div>'; }).join('')
         + '</div>';
     }
@@ -19284,7 +19385,10 @@
     'Kallas': { fundacao: 1983, sede: 'SP', ufs: ['SP'], fonte: 'sites do Grupo Kallas e da Kazzas', texto: 'O Grupo Kallas atua em incorporação e construção no estado de São Paulo há mais de 40 anos, a partir de uma operação iniciada em 1983. A marca Kallas atende a média e a alta renda; a Kazzas, com a linha KZ, o segmento econômico, na capital, na Grande São Paulo e no litoral.' },
     // (19/11/2026) Meta: fundacao pela Bloomberg Linea (2009, Alexandre Souza Lima); o resto pelos books
     'Meta': { nome: 'Meta Incorporadora', fundacao: 2009, sede: 'SP', ufs: ['SP'], fonte: 'books da Meta e Bloomberg Línea', texto: 'A Meta Incorporadora é uma incorporadora boutique de São Paulo, fundada em 2009, dedicada a empreendimentos residenciais e comerciais de alto padrão, com arquitetura assinada e atenção ao design. As obras ficam a cargo da Souza Lima Construtora, do mesmo grupo, com mais de 25 anos de experiência em obras de altíssimo padrão na cidade.' },
-    'Fraiha': { nome: 'Fraiha Incorporadora', fundacao: 1972, sede: 'SP', ufs: ['SP'], fonte: 'portfólio Oportunidades nov/2026 e books da Fraiha', texto: 'A Fraiha Incorporadora desenvolve e constrói empreendimentos de alto padrão nos melhores endereços de São Paulo desde 1972. São mais de 40 empreendimentos entregues e mais de 500 mil m² construídos, em bairros como Moema, Pinheiros, Alto de Pinheiros e Ibirapuera, com vendas pela própria Fraiha Vendas, na Avenida Moema.' }
+    'Fraiha': { nome: 'Fraiha Incorporadora', fundacao: 1972, sede: 'SP', ufs: ['SP'], fonte: 'portfólio Oportunidades nov/2026 e books da Fraiha', texto: 'A Fraiha Incorporadora desenvolve e constrói empreendimentos de alto padrão nos melhores endereços de São Paulo desde 1972. São mais de 40 empreendimentos entregues e mais de 500 mil m² construídos, em bairros como Moema, Pinheiros, Alto de Pinheiros e Ibirapuera, com vendas pela própria Fraiha Vendas, na Avenida Moema.' },
+    // (30/11/2026) Emirados: so o que as brochuras dizem (sem ano de fundacao nem sede confirmados)
+    'BEYOND': { nome: 'BEYOND', fonte: 'brochuras do BELLA by PASSO e do SHIONE', texto: 'A BEYOND é uma incorporadora de Dubai dedicada a residências de alto padrão à beira-mar, com arquitetura autoral e lazer de resort. Assina o PASSO, na Palm Jumeirah, e o SHIONE e o HADO, no masterplan Siora, nas Dubai Islands, com o compromisso de entregar no prazo casas pensadas para o bem-estar e a qualidade de vida dos moradores.' },
+    'Prescott': { nome: 'Prescott', fonte: 'brochura do The Caden', texto: 'Há quase duas décadas a Prescott ajuda a formar alguns dos bairros mais procurados de Dubai, com empreendimentos marcados por qualidade, inovação e integridade. Foi premiada no Arabian Property Awards 2024–2025 pelo Legado by Prescott (Apartment Development of the Year) e pelo Serene Gardens II (Mixed-Use Development of the Year).' }
   };
   var SIGLAS = { ac: 'AC', al: 'AL', ap: 'AP', am: 'AM', ba: 'BA', ce: 'CE', df: 'DF', es: 'ES', go: 'GO', ma: 'MA', mt: 'MT', ms: 'MS', mg: 'MG', pa: 'PA', pb: 'PB', pr: 'PR', pe: 'PE', pi: 'PI', rj: 'RJ', rn: 'RN', rs: 'RS', ro: 'RO', rr: 'RR', sc: 'SC', sp: 'SP', se: 'SE', to: 'TO' };
   function sobreDe(parceira, lista) {
