@@ -591,6 +591,8 @@
 <script src="idioma.js" defer></script>
 <!-- (18/11/2026) contorno dos estados para o mapa de atuacao de cada construtora (window.MAPA_BRASIL) -->
 <script src="mapa-brasil.js"></script>
+<!-- (30/11/2026) empreendimentos da Florida, em arquivo a parte (gerado por nsf-integrar.cjs) -->
+<script src="empreendimentos-eua.js"></script>
 </head>
 <body>
 
@@ -712,7 +714,7 @@
   var PAISES = [
     { id: 'brasil', nome: 'Brasil', foto: 'fotos/lugares/brasil.webp', estados: BRASIL },
     { id: 'eua', nome: 'Estados Unidos', foto: 'fotos/lugares/eua.webp', estados: [
-      { uf: 'FL', nome: 'Flórida', foto: 'fotos/lugares/eua.webp', cidades: [{ nome: 'Miami', construtoras: [] }, { nome: 'Orlando', construtoras: [] }] }
+      { uf: 'FL', nome: 'Flórida', foto: 'fotos/lugares/eua.webp', cidades: (window.EMP_EUA ? window.EMP_EUA.cidades : []).concat([{ nome: 'Orlando', construtoras: [] }]) }
     ] },
     { id: 'portugal', nome: 'Portugal', foto: 'fotos/lugares/portugal.webp', estados: [
       { uf: 'PT', nome: 'Lisboa', foto: 'fotos/lugares/portugal.webp', cidades: [{ nome: 'Lisboa', construtoras: [] }, { nome: 'Cascais', construtoras: [] }] }
@@ -19316,7 +19318,9 @@
   // (19/11/2026) Meta entra (posta no fim da lista da capital)
   // (26/11/2026) Fraiha entra (posta no fim da lista da capital)
   // (30/11/2026) BEYOND e Prescott entram (Emirados Arabes)
-  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'BEYOND', 'Prescott', 'Binghatti', 'DAMAC', 'Emaar', 'Imtiaz', 'Sobha', 'Zoya'];
+  // (30/11/2026) Florida: os empreendimentos do empreendimentos-eua.js entram em EMPREENDIMENTOS (a DAMAC soma aos dos Emirados)
+  if (window.EMP_EUA) Object.keys(window.EMP_EUA.empreendimentos).forEach(function (k) { EMPREENDIMENTOS[k] = (EMPREENDIMENTOS[k] || []).concat(window.EMP_EUA.empreendimentos[k]); });
+  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'BEYOND', 'Prescott', 'Binghatti', 'DAMAC', 'Emaar', 'Imtiaz', 'Sobha', 'Zoya'].concat(window.EMP_EUA ? Object.keys(window.EMP_EUA.empreendimentos) : []);
   var filtrado = NO_AR.length > 0;
   // (13/11/2026) parceria no ar so em algumas cidades: a Cyrela tambem esta nas listas de Porto Alegre e do Rio,
   // mas os empreendimentos dela que temos sao todos da capital; nas outras cidades ela continua guardada
@@ -19391,7 +19395,10 @@
   // campo `cidade` de cada empreendimento so serve para dizer, no cartao do estado, em que cidades
   // a construtora esta (cidadesDaParceira)
   function empreendimentosDe(parceira, cidade) {
-    return EMPREENDIMENTOS[parceira] || empreendimentosExemplo(parceira, cidade);
+    var l = EMPREENDIMENTOS[parceira];
+    // (30/11/2026) construtora em dois paises (DAMAC: Emirados e Florida): so os do pais da cidade
+    if (l && cidade && l.some(function (em) { return em.eua; }) && l.some(function (em) { return !em.eua; })) l = l.filter(function (em) { return !!em.eua === !!cidade.eua; });
+    return l || empreendimentosExemplo(parceira, cidade);
   }
   // as cidades do estado em que a parceira aparece (no ar), na ordem das cidades
   function cidadesDaParceira(e, nome) {
@@ -19840,10 +19847,11 @@
   }
   function regiao(r) {
     return bloco('<span class="notranslate">' + esc(r.titulo) + '</span>',
-      '<p class="regiao-texto">' + esc(r.texto) + '</p>'
-      + '<ul class="regiao-numeros">' + r.numeros.map(function (n) { return '<li><b>' + esc(n[0]) + '</b><span>' + esc(n[1]) + '</span></li>'; }).join('') + '</ul>'
-      + '<p class="regiao-polos">' + esc(r.polos) + '</p>'
-      + '<small class="regiao-fonte">' + esc(r.fonte) + '</small>');
+      // (30/11/2026) numeros, polos e fonte so quando existem (Emirados e Florida sem tempos de deslocamento)
+      (r.texto ? '<p class="regiao-texto">' + esc(r.texto) + '</p>' : '')
+      + (r.numeros && r.numeros.length ? '<ul class="regiao-numeros">' + r.numeros.map(function (n) { return '<li><b>' + esc(n[0]) + '</b><span>' + esc(n[1]) + '</span></li>'; }).join('') + '</ul>' : '')
+      + (r.polos ? '<p class="regiao-polos">' + esc(r.polos) + '</p>' : '')
+      + (r.fonte ? '<small class="regiao-fonte">' + esc(r.fonte) + '</small>' : ''));
   }
   // o que fica por perto, em grupos (mobilidade, educacao, saude, lazer), com o tempo de cada um
   function perto(p) {
