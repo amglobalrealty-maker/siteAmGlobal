@@ -1055,6 +1055,13 @@
   var K31 = KL + 'zyz-centro/', fotoK31 = fotoEm(K31);
   var K32 = KL + 'kz-santos/', fotoK32 = fotoEm(K32);
   var K33 = KL + 'enseada-360/', fotoK33 = fotoEm(K33);
+  var K01 = KL + 'alves-pinheiros/', fotoK01 = fotoEm(K01);
+  var K06 = KL + 'soft-vila-clementino/', fotoK06 = fotoEm(K06);
+  var K13 = KL + 'moma-moema/', fotoK13 = fotoEm(K13);
+  var K23 = KL + 'villa-pio/', fotoK23 = fotoEm(K23);
+  var K34 = KL + 'kazzas-park-nova-atlantica/', fotoK34 = fotoEm(K34);
+  var K35 = KL + 'kazzas-vila-dos-remedios/', fotoK35 = fotoEm(K35);
+  var K36 = KL + 'kz-carapicuiba-fase-2/', fotoK36 = fotoEm(K36);
   var W01 = WD + 'aurum-residence/', fotoW01 = fotoEm(W01);
   var W02 = WD + 'essencia-perdizes/', fotoW02 = fotoEm(W02);
   var W03 = WD + 'wstay-perdizes/', fotoW03 = fotoEm(W03);
@@ -2991,6 +2998,55 @@
     numeros: [['2', 'torres'], ['271', 'apartamentos'], ['4.416 m²', 'de terreno'], ['47 e 55 m²', 'de área privativa']],
     polos: 'Por perto: Praia da Enseada, comércio e serviços do bairro da Enseada e o acesso pelas avenidas Odilon da Silva Rodrigues e Salim Farah Maluf.',
     fonte: 'Fonte: book do Enseada 360 (Grupo Kallas). O book não traz tempos de deslocamento; os números são da ficha técnica.'
+  };
+  var REG_K01 = {
+    titulo: 'A região · Pinheiros',
+    texto: 'A Rua Alves Guimarães cruza a Rua Teodoro Sampaio no trecho de Pinheiros entre a Rua Oscar Freire e o complexo do Hospital das Clínicas. A Estação Oscar Freire da Linha 4 Amarela do metrô fica a 800 m e a Avenida Paulista a 2 km, com o comércio, os bares e a gastronomia da Teodoro Sampaio e da Oscar Freire a poucos passos.',
+    numeros: [['800 m', 'da Estação Oscar Freire do metrô'], ['300 m', 'da Rua Oscar Freire'], ['950 m', 'do Hospital das Clínicas'], ['2 km', 'da Avenida Paulista']],
+    polos: 'Por perto: Estação Oscar Freire (Linha 4 Amarela), Rua Oscar Freire, Hospital das Clínicas, Faculdade de Medicina da USP (900 m), Avenida Paulista e Shopping Eldorado (3,5 km).',
+    fonte: 'Fonte: book do Alves Pinheiros (Kallas), com distâncias do Google Maps citadas no próprio material.'
+  };
+  var REG_K06 = {
+    titulo: 'A região · Vila Clementino',
+    texto: 'A Rua Marselhesa fica na Vila Clementino, entre a Rua Sena Madureira e a Avenida Domingos de Morais, a 950 m da Estação Santa Cruz do metrô (Linhas 1 Azul e 5 Lilás). Ao redor estão o Shopping Santa Cruz, a Universidade Federal de São Paulo e o Hospital São Paulo, com acesso rápido ao Parque Ibirapuera, à Avenida Paulista e ao Aeroporto de Congonhas.',
+    numeros: [['950 m', 'da Estação Santa Cruz do metrô'], ['23º andar', 'rooftop com vista para o Ibirapuera'], ['440', 'apartamentos'], ['1.613 m²', 'de terreno']],
+    polos: 'Por perto: Estação Santa Cruz do metrô, Shopping Santa Cruz, Universidade Federal de São Paulo, Hospital São Paulo, Avenida Domingos de Morais, Rua Sena Madureira, Parque Ibirapuera, Avenida Paulista e Aeroporto de Congonhas.',
+    fonte: 'Fonte: book do Soft Vila Clementino (Kallas).'
+  };
+  var REG_K13 = {
+    titulo: 'A região · Moema',
+    texto: 'A esquina da Avenida Macuco com a Avenida Ibirapuera fica em Moema, um dos bairros mais procurados da Zona Sul, perto do Parque Ibirapuera, do MAM e do Pavilhão Japonês, da Estação Eucaliptos da Linha 5 Lilás do metrô e dos cafés, restaurantes e lojas do bairro. As avenidas dos Bandeirantes, Santo Amaro e República do Líbano ligam o endereço à Vila Olímpia, ao Itaim e à Marginal Pinheiros.',
+    numeros: [['97 m', 'de altura no rooftop'], ['25 m', 'de raia na piscina coberta'], ['147 a 385 m²', 'de área privativa'], ['2', 'torres']],
+    polos: 'Por perto: Parque Ibirapuera, MAM, Pavilhão Japonês, Estação Eucaliptos do metrô (Linha 5 Lilás), Avenida Ibirapuera, Avenida dos Bandeirantes, Vila Olímpia e Itaim Bibi.',
+    fonte: 'Fonte: book do Moma Moema (Kallas).'
+  };
+  var REG_K23 = {
+    titulo: 'A região · Alto da Lapa',
+    texto: 'A Rua Piraí fica no Alto da Lapa, bairro residencial arborizado da Zona Oeste, perto da Avenida Pio XI e da Avenida Cerro Corá. Padarias, restaurantes e supermercados ficam a poucos minutos, e a Rua Heitor Penteado e a Marginal Pinheiros ligam o endereço ao restante da cidade, com o Parque Villa-Lobos e a Praça Panamericana por perto.',
+    numeros: [['1 km', 'do Pão de Açúcar da Cerro Corá'], ['1,6 km', 'da Avenida Cerro Corá'], ['3,3 km', 'do Parque Villa-Lobos'], ['3,3 km', 'do acesso à Marginal Pinheiros']],
+    polos: 'Por perto: Avenida Pio XI, Avenida Cerro Corá, Pão de Açúcar, Petz, Praça Waldir Azevedo, Praça Panamericana, Parque Villa-Lobos, FMU, Rua Heitor Penteado e Marginal Pinheiros.',
+    fonte: 'Fonte: book do Villa Pio (Kallas), com as distâncias citadas no próprio material.'
+  };
+  var REG_K34 = {
+    titulo: 'A região · Socorro',
+    texto: 'A Rua Nelson Romão fica no Socorro, na Zona Sul, entre a Avenida Atlântica e a Avenida Guarapiranga, perto da Represa Guarapiranga e de Santo Amaro. A Estação Socorro da Linha 9 Esmeralda da CPTM fica a 6 minutos, e o Shopping SP Market, o Centro Universitário Senac e o Colégio Humboldt ficam a poucos minutos.',
+    numeros: [['2 min', 'da Avenida Atlântica'], ['4 min', 'da Avenida Guarapiranga'], ['6 min', 'da Estação Socorro da CPTM'], ['7 min', 'do Shopping SP Market']],
+    polos: 'Por perto: Avenida Atlântica, Avenida Guarapiranga, Parque da Represa Guarapiranga, Estação Socorro e Estação Jurubatuba (CPTM), Shopping SP Market, Tenda Atacado, Colégio Humboldt e Centro Universitário Senac Santo Amaro.',
+    fonte: 'Fonte: book do Kazzas Park Nova Atlântica, com tempos citados no próprio material.'
+  };
+  var REG_K35 = {
+    titulo: 'A região · Vila dos Remédios',
+    texto: 'A Avenida dos Remédios fica na Vila dos Remédios, na Zona Oeste, perto da divisa com Osasco e da Marginal Tietê. O Extra Vila dos Remédios fica a 70 m, a Paróquia Nossa Senhora dos Remédios a 350 m e o Parque Vila dos Remédios a 700 m; a Estação Imperatriz Leopoldina da CPTM fica a 2 km e o Parque Villa-Lobos a 4 km.',
+    numeros: [['70 m', 'do Extra Vila dos Remédios'], ['700 m', 'do Parque Vila dos Remédios'], ['2 km', 'da Estação Imperatriz Leopoldina da CPTM'], ['4 km', 'do Parque Villa-Lobos']],
+    polos: 'Por perto: Extra Vila dos Remédios, Paróquia Nossa Senhora dos Remédios, Parque Vila dos Remédios, Ponte dos Remédios (850 m), Estação Imperatriz Leopoldina (CPTM) e Parque Villa-Lobos.',
+    fonte: 'Fonte: book do Kazzas Vila dos Remédios, com as distâncias citadas no próprio material.'
+  };
+  var REG_K36 = {
+    titulo: 'A região · Carapicuíba',
+    texto: 'A Estrada do Copiúva fica em Carapicuíba, na Grande São Paulo, a 2 minutos do Rodoanel Mário Covas. O Shopping Carapicuíba e o Mercado Extra ficam a 5 minutos, o Parque Planalto a 6 minutos e a Estação General Miguel Costa da CPTM a 9 minutos de carro.',
+    numeros: [['2 min', 'do Rodoanel Mário Covas'], ['5 min', 'do Shopping Carapicuíba'], ['6 min', 'do Parque Planalto'], ['9 min', 'da Estação General Miguel Costa da CPTM']],
+    polos: 'Por perto: Rodoanel Mário Covas, Shopping Carapicuíba, Mercado Extra Carapicuíba, Parque Planalto e Estação General Miguel Costa (CPTM, Linha 8 Diamante).',
+    fonte: 'Fonte: folheto do KZ Carapicuíba Fase II (Kazzas), com tempos de carro do Google Maps citados no próprio material.'
   };
   var REG_ME01 = {
     titulo: 'A região · Jardim Guedala',
@@ -15450,7 +15506,7 @@
         valores: [
           'A partir de R$ 1.215.000',
           '73 m², 2 suítes, 1 vaga (promoção, unidade 2505): R$ 1.215.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
         ],
         endereco: 'Rua Barão do Triunfo, 2.081 · Campo Belo, São Paulo',
         infra: { piscina: 'Piscina com solarium', academia: 'Fitness', festas: 'Salão de festas', gourmet: 'Espaço gourmet', kids: 'Brinquedoteca', quadra: '', portaria: 'Portaria', coworking: 'Coworking' },
@@ -15478,8 +15534,8 @@
           'A partir de R$ 279.000',
           '38 m², 2 dorm., sem vaga ou vaga de moto (HIS2/R2V, promoção): R$ 279.000',
           '42 m², 2 dorm., 1 vaga (HIS2, promoção): R$ 350.000',
-          '42 m², 2 dorm., 1 vaga (R2V): R$ 415.907',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          '42 m², 2 dorm., 1 vaga (R2V): R$ 417.446',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Avenida José Pinheiro Borges, 390 · Itaquera, São Paulo',
@@ -15508,7 +15564,7 @@
           'A partir de R$ 289.000',
           '38 m², 2 dorm. (HIS2, promoção): R$ 289.000',
           '38 m², 2 dorm., 1 vaga (R2V, promoção): R$ 350.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Avenida Giovanni Giusti, 980 · Itaquera, São Paulo',
@@ -15534,14 +15590,14 @@
         torres: '2 torres: subsolo, térreo, 1º e 2º pavimentos de lojas e unidades, 3º pavimento de lazer e 4º ao 24º pavimento tipo',
         unidades: '739 apartamentos e 3 lojas',
         valores: [
-          'A partir de R$ 236.302',
-          '24 a 25 m², 1 dorm. (HIS): R$ 236.302',
+          'A partir de R$ 237.176',
+          '24 a 25 m², 1 dorm. (HIS): R$ 237.176',
           '34 a 35 m², 2 dorm. (HIS, promoção): R$ 259.000',
-          '36 m², 2 dorm., 1 vaga (R2V): R$ 391.085',
-          '38 m², 2 dorm., 1 vaga (R2V): R$ 411.723',
+          '36 m², 2 dorm., 1 vaga (R2V): R$ 392.532',
+          '38 m², 2 dorm., 1 vaga (R2V): R$ 413.246',
           'Loja de 479 m²: R$ 2.395.000',
           'Loja de 636 m²: R$ 3.180.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Engenheiro Sidney Aparecido Moraes, 481 · Itaquera, São Paulo',
@@ -15568,10 +15624,10 @@
         unidades: '799 apartamentos (639 HIS 2 e 160 HMP)',
         valores: [
           'A partir de R$ 245.000',
-          '33 a 34 m², 2 dorm. (HIS2, promoção: de R$ 264.000 por R$ 245.000)',
-          '33 a 34 m², 2 dorm. (HMP, promoção: de R$ 289.000 por R$ 265.000)',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
-          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda.'
+          '33 a 34 m², 2 dorm. (HIS2, promoção: de R$ 264.000 por): R$ 245.000',
+          '33 a 34 m², 2 dorm. (HMP, promoção: de R$ 289.000 por): R$ 265.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Engenheiro Sidney Aparecido Moraes, 453 · Itaquera, São Paulo',
         infra: { piscina: 'Piscina com solário', academia: 'Fitness e funcional externo', festas: 'Salão de festas e apoio festas', gourmet: 'Churrasqueira e luau', kids: 'Brinquedoteca e playground', quadra: 'Quadra', portaria: 'Portaria com hall e delivery', coworking: 'Coworking, com wi-fi nas áreas comuns' },
@@ -15600,7 +15656,7 @@
           '24 a 25 m², 1 dorm. (HIS2, promoção): R$ 383.000',
           '24 a 25 m², 1 dorm. (HMP, promoção): R$ 399.000',
           '29 m², 1 dorm. (R2V, promoção): R$ 499.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Mário Amaral, 267 · Paraíso, São Paulo',
@@ -15631,8 +15687,8 @@
           '33 a 34 m², 2 dorm. (HIS/HMP): R$ 219.000',
           '35 m², 2 dorm. (HIS/HMP): R$ 264.000',
           '33 a 35 m², 2 dorm., torre 4 (HIS/HMP): R$ 275.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
-          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda.'
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Um do Loteamento Gran Kazzas Leste (Rua Raimundo Mattiuzzo, 433 e 443, e Rua Manuel Leiroz, 625) · Cangaíba, São Paulo',
         infra: { piscina: 'Piscina com deck molhado e solário', academia: 'Fitness, funcional externo e yoga', festas: 'Salão de festas', gourmet: 'Espaço gourmet e churrasqueiras', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria com delivery e rua privativa', coworking: 'Coworking e open work' },
@@ -15657,9 +15713,9 @@
         torres: 'Torre única: 2 subsolos, térreo, lazer no 1º pavimento, tipo do 2º ao 18º e cobertura no 19º',
         unidades: '105 apartamentos (100% R2V), 6 por andar',
         valores: [
-          'A partir de R$ 794.351',
-          '50 m², 2 dorm. (1 suíte), 1 vaga: R$ 794.351',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+          'A partir de R$ 797.290',
+          '50 m², 2 dorm. (1 suíte), 1 vaga: R$ 797.290',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
         ],
         endereco: 'Rua Gaspar Lourenço, 301 · Vila Mariana, São Paulo',
         infra: { piscina: 'Piscina adulto com deck molhado e solarium', academia: 'Academia', festas: 'Salão de festas, lounge e terraço festas', gourmet: 'Churrasqueira', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria e delivery', coworking: 'Coworking no térreo' },
@@ -15688,9 +15744,10 @@
           '47 m², 1 quarto, 1 vaga (finais ímpares): R$ 369.000',
           '47 m², 1 quarto, 1 vaga (finais pares): R$ 389.000',
           '55 m², 2 quartos, 2 vagas: R$ 550.000',
-          'Fase 2 (entrega nov/2026): 47 m² finais pares: R$ 429.000',
+          'Fase 2 (entrega dez/2026): 47 m², finais ímpares: R$ 369.000',
+          'Fase 2: 47 m², finais pares: R$ 429.000',
           'Fase 2: 55 m², 2 quartos, 2 vagas: R$ 599.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
         ],
         endereco: 'Rua I, entre a Avenida Odilon da Silva Rodrigues e a Avenida Salim Farah Maluf · Enseada, Guarujá',
         infra: { piscina: 'Piscina no rooftop, com vista para o mar', academia: 'Espaço fitness, espaço funcional e fitness externo', festas: 'Salão de festas', gourmet: 'Espaço gourmet, praça gourmet e churrasqueiras', kids: 'Brinquedoteca e playground', quadra: 'Quadra de beach sports e teqball', portaria: 'Portaria com hall social e delivery', coworking: 'Coworking no 1º pavimento, com wi-fi nas áreas comuns' },
@@ -15715,10 +15772,10 @@
         torres: '4 torres: torres 1 e 2 com térreo e 24 pavimentos, torres 3 e 4 com térreo e 19 pavimentos',
         unidades: '799 apartamentos',
         valores: [
-          'A partir de R$ 383.637',
-          '38 a 39 m², 2 dorm. (HIS2): R$ 383.637',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
-          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda.'
+          'A partir de R$ 331.221',
+          '38 a 39 m², 2 dorm. (HIS2): R$ 331.221',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Caiará, 91 · Santo Amaro, São Paulo',
         infra: { piscina: 'Piscina com raia de 25 m', academia: 'Fitness e fitness externo', festas: 'Salão de festas', gourmet: 'Espaço gourmet e churrasqueira', kids: 'Brinquedoteca e playground', quadra: 'Quadra esportiva e beach sports', portaria: 'Portaria e hall social', coworking: 'Coworking e open work' },
@@ -15743,10 +15800,12 @@
         torres: '3 torres: 1 subsolo, térreo e até 26 pavimentos, com 8 elevadores em cada torre',
         unidades: '779 apartamentos',
         valores: [
-          'A partir de R$ 499.000',
+          'A partir de R$ 350.000',
+          '37 m², 2 dorm., 1 vaga (HIS2): R$ 350.000',
           '60 m², 3 dorm. (1 suíte), 1 vaga (R2V, promoção): R$ 499.000',
-          'Loja de 217 m², 1 vaga (promoção): R$ 1.000.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+          'Loja de 217 m², 1 vaga: R$ 1.510.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Célio de Castro Ferreira, 100 · Vila Vermelha, São Paulo',
         infra: { piscina: 'Piscina adulto e infantil com solário', academia: 'Fitness e fitness externo', festas: 'Salão de festas', gourmet: 'Churrasqueira', kids: 'Brinquedoteca e playground', quadra: 'Quadra', portaria: 'Portaria com hall social e delivery', coworking: 'Coworking, open work e espaço Wi-Fi' },
@@ -15777,7 +15836,7 @@
           '49 a 50 m², 2 dorm. (1 suíte), 1 vaga (HMP, promoção): R$ 399.000',
           '60 m², 3 dorm. (1 suíte), 1 vaga (R2V, promoção): R$ 499.000',
           'Loja de 163 m², 3 vagas: R$ 1.585.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Avenida Deputado Rubens Granja (complexo Gran Kazzas) · Sacomã, São Paulo',
@@ -15807,7 +15866,7 @@
           '37 a 38 m², 2 dorm. (HIS, promoção): R$ 280.000',
           '37 a 38 m², 2 dorm., 1 vaga (HIS, promoção): R$ 383.000',
           '41 e 43 m², 2 dorm., 1 vaga (R2V, promoção): R$ 415.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Matilde Diez, 164 · Campo Grande, São Paulo',
@@ -15833,11 +15892,11 @@
         torres: 'Torre única',
         unidades: '282 studios (pela corretagem)',
         valores: [
-          'A partir de R$ 383.637',
-          '24 m², 1 dorm. (HIS2): R$ 383.637',
+          'A partir de R$ 383.636',
+          '24 m², 1 dorm. (HIS2): R$ 383.636',
           '24 m², 1 dorm. (HMP, promoção): R$ 408.000',
-          '29 m², 1 dorm. (R2V, promoção): R$ 549.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          '29 m², 1 dorm. (R2V, promoção, exceto finais 1 e 2): R$ 549.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Joaquim Antunes, 630 · Pinheiros, São Paulo (número pela corretagem)',
@@ -15864,13 +15923,13 @@
         unidades: '385 unidades residenciais (93 R2V, 121 HIS-1 e 171 HIS-2)',
         valores: [
           'A partir de R$ 215.000',
-          '24 m², 1 dorm., com varanda (HIS1): R$ 215.000',
-          '28 a 29 m², 1 dorm., com varanda (HIS1): R$ 235.000',
-          '28 a 29 m², 1 dorm., com varanda (HIS2): R$ 275.000',
-          '33 m², 2 dorm., com varanda (HIS2): R$ 305.000',
-          '28 a 29 m², 1 dorm., com varanda (R2V): R$ 330.000',
-          '33 m², 2 dorm., com varanda (R2V): R$ 350.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          '24 m², 1 dorm., com varanda (HIS1, promoção): R$ 215.000',
+          '28 a 29 m², 1 dorm., com varanda (HIS1, promoção): R$ 235.000',
+          '28 a 29 m², 1 dorm., com varanda (HIS2, promoção): R$ 275.000',
+          '33 m², 2 dorm., com varanda (HIS2, promoção): R$ 305.000',
+          '28 a 29 m², 1 dorm., com varanda (R2V, promoção): R$ 330.000',
+          '33 m², 2 dorm., com varanda (R2V, promoção): R$ 350.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Isabel Schmidt, 267, esquina com a Rua São Benedito · Santo Amaro, São Paulo',
@@ -15896,12 +15955,16 @@
         torres: 'Torre única: térreo, 23 pavimentos tipo e barrilete',
         unidades: '401 unidades residenciais (250 R2V, 46 HMP e 105 HIS-2)',
         valores: [
-          'A partir de R$ 240.000',
-          '24 m², 1 dorm. (HIS2): R$ 240.000',
-          '33 a 37 m², 2 dorm. (HIS2): R$ 275.000',
-          '33 a 37 m², 2 dorm. (HMP): R$ 285.000',
-          '33 a 37 m², 2 dorm. (R2V): R$ 321.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'A partir de R$ 215.000',
+          '24 m², 1 dorm. (HIS2, promoção): R$ 215.000',
+          '33 a 34 m², 2 dorm. (HIS2, promoção): R$ 270.000',
+          '37 m², 2 dorm. (HIS2, promoção): R$ 295.000',
+          '33 a 34 m², 2 dorm. (HMP, promoção): R$ 285.000',
+          '37 m², 2 dorm. (HMP, promoção): R$ 320.000',
+          '33 m², 2 dorm. (R2V, promoção): R$ 299.000',
+          '34 m², 2 dorm. (R2V, promoção): R$ 330.000',
+          '37 m², 2 dorm. (R2V, promoção): R$ 350.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Gaspar de Lemos, 48 · Vila Nova Manchester (Vila Carrão), São Paulo',
@@ -15930,10 +15993,8 @@
           'A partir de R$ 235.000',
           '31 a 32 m², 2 dorm., sem varanda (HIS2, promoção): R$ 235.000',
           '33 a 34 m², 2 dorm., com varanda (HMP, promoção): R$ 275.000',
-          '33 a 34 m², 2 dorm., com varanda (HIS2): R$ 290.775',
           '37 a 38 m², 2 dorm., com varanda (R2V, promoção): R$ 299.000',
-          '37 a 38 m², 2 dorm., com varanda (HMP): R$ 312.662',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Dom Vilares, 1.712 · Vila das Mercês, São Paulo',
@@ -15959,10 +16020,10 @@
         torres: 'Torre única: térreo e 23 pavimentos; 3 elevadores residenciais e 1 não residencial',
         unidades: '226 unidades (196 residenciais e 30 não residenciais) e 1 loja',
         valores: [
-          'A partir de R$ 249.000',
-          '27 m², studio (HIS2, promoção): R$ 249.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
-          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda.'
+          'A partir de R$ 235.000',
+          '27 m², studio (HIS2, promoção): R$ 235.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Coronel Albino Bairão, 344 · Mooca, São Paulo',
         infra: { piscina: 'Piscina adulto de 17 x 3,43 m com solário', academia: 'Fitness e funcional externo', festas: 'Salão de festas', gourmet: 'Espaço gourmet e churrasqueira', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria e delivery', coworking: 'Coworking' },
@@ -15987,10 +16048,10 @@
         torres: 'Duas torres: torre 1 com subsolo, térreo e 18 pavimentos; torre 2 com subsolo, térreo e 21 pavimentos; 4 elevadores nas torres e 1 na portaria',
         unidades: '362 apartamentos, 3 lojas e 3 salas comerciais',
         valores: [
-          'A partir de R$ 357.704',
-          '37 m², 2 dorm., 1 vaga (HIS2): R$ 357.704',
-          '41 m², 2 dorm., 1 vaga (R2V, promoção): R$ 380.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'A partir de R$ 330.000',
+          '37 m², 2 dorm., 1 vaga (HIS2): R$ 359.027',
+          '41 m², 2 dorm., 1 vaga (R2V, promoção, unidade 1203, torre 1): R$ 330.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Conception Arenal, 447 · Vila Mira, São Paulo (pela corretagem)',
@@ -16017,9 +16078,9 @@
         unidades: '830 apartamentos (torres A e B com 149, C e D com 179 e E com 174)',
         valores: [
           'A partir de R$ 350.000',
-          '42 m², 2 dorm., 1 vaga (HIS): R$ 350.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
-          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda.'
+          '43 m², 2 dorm., 1 vaga (HIS): R$ 350.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Avenida Rangel Pestana, 380 · Jabaquara, Santos',
         infra: { piscina: 'Piscina adulto e infantil com solário', academia: 'Fitness e fitness externo', festas: 'Salão de festas', gourmet: 'Espaço gourmet e churrasqueira', kids: 'Brinquedoteca e playground', quadra: 'Quadra poliesportiva', portaria: 'Portaria com hall', coworking: 'Coworking' },
@@ -16045,9 +16106,9 @@
         unidades: '395 apartamentos',
         valores: [
           'A partir de R$ 380.000',
-          '42 m², 2 dorm., 1 vaga (HIS2): R$ 380.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
-          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda.'
+          '42 m², 2 dorm., 1 vaga (HIS2, promoção, unidade 0402): R$ 380.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Barnabé Coutinho, 457 · Freguesia do Ó, São Paulo',
         infra: { piscina: 'Piscina adulto de 17,5 x 4 m com solário', academia: 'Fitness e funcional externo', festas: 'Salão de festas', gourmet: 'Churrasqueira e praça', kids: 'Brinquedoteca e playground', quadra: 'Quadra de 7 x 11 m', portaria: 'Portaria com hall social e delivery', coworking: 'Coworking' },
@@ -16072,10 +16133,10 @@
         torres: 'Torre única: térreo e 22 pavimentos, 13 apartamentos por andar do 3º ao 21º, 4 elevadores; edifício-garagem à parte',
         unidades: '277 apartamentos (227 HIS 2 e 50 HMP)',
         valores: [
-          'A partir de R$ 299.000',
-          '37 a 38 m², 2 dorm. (HIS2): R$ 299.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
-          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda.'
+          'A partir de R$ 320.000',
+          '37 a 38 m², 2 dorm. (HIS2, promoção): R$ 320.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Tenente Landi, 394 · Lapa de Baixo, São Paulo',
         infra: { piscina: 'Piscina adulto com solário', academia: 'Fitness e funcional externo', festas: 'Salão de festas', gourmet: 'Espaço gourmet e churrasqueira', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria e delivery', coworking: 'Coworking e coworking externo' },
@@ -16101,10 +16162,10 @@
         unidades: '201 apartamentos',
         valores: [
           'A partir de R$ 520.000',
-          '52 m², 2 dorm. (HMP): R$ 520.000',
-          '46 m², 2 dorm., 1 vaga (HMP): R$ 537.673',
-          '52 m², 2 dorm. (1 suíte), 1 vaga (R2V): R$ 651.430',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          '45 a 46 m², 2 dorm., 1 vaga (HMP): R$ 537.672',
+          '52 m², 2 dorm. (1 suíte), sem vaga (HMP, final 10): R$ 520.000',
+          '52 m², 2 dorm. (1 suíte), 1 vaga (R2V): R$ 653.840',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Américo Ribeiro, esquina com a Avenida do Cursino · Alto do Ipiranga, São Paulo',
@@ -16132,9 +16193,9 @@
         valores: [
           'A partir de R$ 383.637',
           '24 m², studio (HIS2): R$ 383.637',
+          '29 m², 1 dorm. (NR): R$ 599.000',
           '29 m², 1 dorm. (R2V): R$ 599.000',
-          '29 m², 1 dorm. (não residencial): R$ 599.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua dos Pinheiros, 1.518 · Pinheiros, São Paulo (número pela corretagem)',
@@ -16162,8 +16223,8 @@
         valores: [
           'A partir de R$ 620.000',
           '57 m², 2 dorm. (1 suíte), 1 vaga: R$ 620.000',
-          '74 m², 3 dorm. (1 suíte), 1 vaga: R$ 699.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+          '74 m², 3 dorm. (1 suíte), 1 vaga (promoção, unidade 25): R$ 650.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
         ],
         endereco: 'Avenida Mascote, esquina com a Avenida Santa Catarina · Vila Mascote, São Paulo',
         infra: { piscina: 'Piscina coberta e solarium', academia: 'Fitness', festas: 'Salão de festas com terraço', gourmet: 'Espaço gourmet', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria com pilotis de acesso e lobby', coworking: '' },
@@ -16189,14 +16250,14 @@
         unidades: '795 unidades residenciais (601 HIS-2, 47 HIS-1 e 147 R2V), 95 studios NR e 3 lojas',
         valores: [
           'A partir de R$ 275.000',
-          '24 m², 1 dorm. (HIS1, promoção): R$ 275.000',
-          '24 m², 1 dorm. (HIS2, promoção): R$ 299.000',
-          '33 m², 2 dorm. (HIS2, promoção): R$ 383.600',
+          '24 m², 1 dorm. (HIS-1, promoção): R$ 275.000',
+          '24 m², 1 dorm. (HIS-2, promoção): R$ 299.000',
           '29 m², 1 dorm. (R2V, promoção): R$ 449.000',
+          '33 m², 2 dorm. (HIS-2, promoção): R$ 383.600',
           'Loja de 185 m²: R$ 2.459.057',
           'Loja de 259 m²: R$ 3.428.084',
           'Loja de 302 m²: R$ 3.688.585',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Casa do Ator, 545 (lojas na Rua Gomes de Carvalho, 570, 580 e 596) · Vila Olímpia, São Paulo',
@@ -16222,12 +16283,12 @@
         torres: 'Torre única: 4 subsolos, térreo, 29 pavimentos',
         unidades: '38 unidades residenciais (R2V) e 45 ateliês não residenciais',
         valores: [
-          'A partir de R$ 20.118.417',
+          'A partir de R$ 219.166',
           '373 m² + ateliê + depósito, 4 suítes, 5 vagas: R$ 20.118.417',
           '453 m² + ateliê + depósito, 4 suítes, 5 vagas: R$ 24.378.387',
           'Cobertura de 1.185 m² + ateliê + depósito, 5 suítes, 10 vagas: R$ 86.327.005',
           'Vaga extra: R$ 219.166',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
         ],
         endereco: 'Avenida República do Líbano x Alameda Jauaperi x Alameda dos Jaúnas (acesso pela Alameda Jauaperi, 54) · Ibirapuera, São Paulo',
         infra: { piscina: 'Piscina coberta aquecida com raia de 25 m e piscina infantil', academia: 'Fitness de 164 m² com equipamentos de primeira linha', festas: 'Salão de festas com terraço', gourmet: '', kids: 'Brinquedoteca e playground', quadra: 'Quadra de tênis elevada', portaria: 'Lobby com porte-cochère e acesso por reconhecimento facial', coworking: '' },
@@ -16254,9 +16315,9 @@
         valores: [
           'A partir de R$ 383.000',
           '24 m², studio (HIS2): R$ 383.000',
-          '28 a 29 m², 1 dorm. (não residencial): R$ 508.108',
-          '28 a 29 m², 1 dorm. (R2V): R$ 559.909',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          '28 a 29 m², 1 dorm. (NR): R$ 511.110',
+          '28 a 29 m², 1 dorm. (R2V): R$ 563.217',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
           'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
         ],
         endereco: 'Rua Gilberto Sabino, 135, esquina com a Rua Eugênio de Medeiros · Pinheiros, São Paulo (número pela corretagem)',
@@ -16282,9 +16343,9 @@
         torres: 'Torre única de subsolo, térreo e 21 pavimentos, com 2 elevadores e 10 a 14 studios por andar',
         unidades: '230 studios',
         valores: [
-          'A partir de R$ 305.000',
-          '23 m², studio: R$ 305.000',
-          'Tabela de novembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+          'A partir de R$ 306.833',
+          '23 m², studio (mínimo de 40% de ato): R$ 306.833',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
         ],
         endereco: 'Rua Florêncio de Abreu, 804 · Centro, São Paulo',
         infra: { piscina: 'Piscina descoberta com solarium', academia: 'Fitness ao ar livre', festas: 'Salão de festas com coworking e salão de festas com jogos', gourmet: 'Espaço gourmet com terraço', kids: '', quadra: '', portaria: 'Portaria e lobby', coworking: 'Salão de festas e coworking no térreo' },
@@ -16296,6 +16357,211 @@
         legal: 'Incorporação e construção: Kallas Arkhes, empresa do grupo Kallas. Terreno de 991,05 m². O book não traz o número na rua nem a data de entrega; pela corretagem, o endereço é Rua Florêncio de Abreu, 804, e o empreendimento está pronto para morar. Perspectivas artísticas, sujeitas a alteração. Disponibilidade sob consulta.',
         torre: K31 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_K31,
         fotos: [fotoK31('fachada', 'Fachada', true), fotoK31('portaria', 'Portaria'), fotoK31('lobby', 'Lobby'), fotoK31('salao-de-festas-coworking', 'Salão de festas e coworking'), fotoK31('fitness-ao-ar-livre', 'Fitness ao ar livre'), fotoK31('lavanderia', 'Lavanderia'), fotoK31('salao-de-festas-jogos', 'Salão de festas e jogos'), fotoK31('espaco-gourmet', 'Espaço gourmet'), fotoK31('terraco-espaco-gourmet', 'Terraço do espaço gourmet'), fotoK31('piscina-solarium', 'Piscina e solarium'), fotoK31('rooftop', 'Rooftop'), fotoK31('regiao-estacao-da-luz', 'A Estação da Luz, vizinha do prédio')]
+      },
+      {
+        nome: 'Alves Pinheiros',
+        cidade: 'São Paulo, capital', bairro: 'Pinheiros',
+        resumo: 'Studios, 1 e 2 dormitórios com terraço · 24 a 38 m²',
+        tipo: 'Apartamento', status: 'Lançamento',
+        texto: 'Na esquina da Rua Alves Guimarães com a Rua Teodoro Sampaio, em Pinheiros, a 800 m da Estação Oscar Freire do metrô e a 300 m da Rua Oscar Freire: torre única com 445 apartamentos com terraço, entre studios, 1 e 2 dormitórios de 24 a 38 m², e 6 lojas no térreo. O lazer ocupa três níveis: no térreo, portaria, delivery, lobby com coworking, salão de festas, mini mercado, pet place, bicicletário e os lounges conecta, festas e lareira; no 2º pavimento, piscina adulto com deck molhado e solarium, sala de yoga, fitness, pool bar, sala de massagem, sauna seca e lavanderia coletiva; no 27º pavimento, espaço grill com wine lounge, rooftop e sky lounge com mirante. Todas as unidades são entregues com fechadura smart, hub de automação Zigbee e assistente virtual Alexa. Pela tabela de dezembro de 2026, entrega prevista para agosto de 2029.',
+        area: ['Studio: aprox. 24 e 25 m² com terraço', '1 dormitório: aprox. 24, 25, 26 e 30 m² com terraço', '2 dormitórios: aprox. 38 m² com terraço'],
+        tipologia: 'Studios e apartamentos de 1 e 2 dormitórios com terraço',
+        vagas: 'Sob consulta',
+        torres: 'Torre única, com lazer no térreo, no 2º e no 27º pavimento',
+        unidades: '445 unidades residenciais (252 R2V, 48 HMP e 145 HIS-2) e 6 lojas',
+        valores: [
+          'A partir de R$ 349.000',
+          '24 a 26 m², 1 dorm. (HIS, promoção): R$ 349.000',
+          '24 a 25 m², studio ou 1 dorm. (HMP, promoção): R$ 390.000',
+          '24 a 26 m², studio ou 1 dorm. (R2V, promoção): R$ 475.200',
+          '38 m², 2 dorm. (R2V, promoção): R$ 654.500',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
+        ],
+        endereco: 'Rua Alves Guimarães, 538, esquina com a Rua Teodoro Sampaio · Pinheiros, São Paulo',
+        infra: { piscina: 'Piscina adulto com deck molhado e solarium', academia: 'Fitness e sala de yoga', festas: 'Salão de festas e lounge festas', gourmet: 'Espaço grill com wine lounge no 27º pavimento', kids: '', quadra: '', portaria: 'Portaria com delivery', coworking: 'Lobby com coworking' },
+        lazerGrupos: [['Térreo', ['Acesso às lojas', 'Portaria', 'Delivery', 'Lobby e coworking', 'Salão de festas', 'Mini mercado', 'Pet place', 'Bicicletário', 'Lounge conecta', 'Lounge festas', 'Lounge lareira']], ['2º pavimento', ['Piscina adulto', 'Deck molhado e solarium', 'Sala de yoga', 'Fitness', 'Pool bar', 'Sala de massagem', 'Sauna seca', 'Lavanderia coletiva']], ['27º pavimento', ['Espaço grill e wine lounge', 'Rooftop', 'Sky lounge com mirante']]],
+        diferenciais: ['A 800 m da Estação Oscar Freire do metrô', 'Fechadura smart, hub Zigbee e Alexa em todas as unidades', 'Rooftop e sky lounge com mirante no 27º pavimento', 'Lazer distribuído em três níveis'],
+        creditos: [['Incorporação', 'Kallas']],
+        plantas: [{ src: K01 + 'planta-studio-24-25.webp', nome: 'Studio · 24 e 25 m²', meta: 'Com terraço' }, { src: K01 + 'planta-24.webp', nome: '24 m² · 1 dormitório', meta: 'Com terraço' }, { src: K01 + 'planta-25-26.webp', nome: '25 e 26 m² · 1 dormitório', meta: 'Com terraço' }, { src: K01 + 'planta-30.webp', nome: '30 m² · 1 dormitório', meta: 'Com terraço' }, { src: K01 + 'planta-38.webp', nome: '38 m² · 2 dormitórios', meta: 'Com terraço' }],
+        implantacao: [{ src: K01 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Lojas, acessos e lazer interno' }, { src: K01 + 'implantacao-2-pav.webp', nome: '2º pavimento', meta: 'Piscina, fitness e bem-estar' }, { src: K01 + 'implantacao-27-pav.webp', nome: '27º pavimento', meta: 'Espaço grill, rooftop e sky lounge' }],
+        legal: 'Incorporação: Kallas. Terreno de 1.353,32 m², com 252 unidades R2V, 48 HMP e 145 HIS-2 (estas destinadas a famílias com a renda prevista na legislação municipal) e 6 lojas NR1-3. Pela tabela de dezembro de 2026, entrega prevista para agosto de 2029. Perspectivas e plantas ilustrativas. Disponibilidade sob consulta.',
+        torre: K01 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_K01,
+        fotos: [fotoK01('fachada', 'Fachada'), fotoK01('acesso-lojas', 'Acesso às lojas'), fotoK01('portaria', 'Acesso e portaria'), fotoK01('lobby-coworking', 'Lobby e coworking'), fotoK01('salao-de-festas', 'Salão de festas'), fotoK01('pet-place', 'Pet place'), fotoK01('lounge-conecta', 'Lounge conecta'), fotoK01('lounge-lareira', 'Lounge lareira'), fotoK01('piscina', 'Piscina adulto, deck molhado e solarium'), fotoK01('yoga', 'Sala de yoga'), fotoK01('fitness', 'Fitness'), fotoK01('pool-bar', 'Pool bar'), fotoK01('sauna', 'Sauna seca'), fotoK01('lavanderia', 'Lavanderia coletiva'), fotoK01('grill-wine-lounge', 'Espaço grill e wine lounge'), fotoK01('rooftop', 'Rooftop'), fotoK01('sky-lounge', 'Sky lounge com mirante'), fotoK01('studio-25', 'Studio de 25 m²'), fotoK01('1-dorm-24', 'Apartamento de 1 dormitório, 24 m²')]
+      },
+      {
+        nome: 'Soft Vila Clementino',
+        cidade: 'São Paulo, capital', bairro: 'Vila Clementino',
+        resumo: '1 e 2 dormitórios com terraço · 24 a 55 m²',
+        tipo: 'Apartamento', status: 'Lançamento',
+        texto: 'Na Rua Marselhesa, 249, na Vila Clementino, perto da Estação Santa Cruz do metrô: torre única de térreo, 22 pavimentos tipo e rooftop no 23º, com 440 apartamentos com terraço, de 1 dormitório (24 e 25 m²) e 2 dormitórios (55 m²). No térreo, portaria, hall social, delivery, coworking, fitness, lavanderia, mini market, salão de festas com apoio e estar externo, bicicletário, pet place, playground, churrasqueira, horta, solário, piscina e funcional externo; no 23º pavimento, rooftop com vista para o Parque Ibirapuera. Arquitetura da Agres, interiores de Chris Silveira e paisagismo da Faisal. Pela tabela de dezembro de 2026, entrega prevista para março de 2029.',
+        area: ['1 dormitório: aprox. 24 m² com terraço (198 unidades)', '1 dormitório: aprox. 25 m² com terraço (220 unidades)', '2 dormitórios: aprox. 55 m² com terraço (22 unidades, final 09)'],
+        tipologia: 'Apartamentos de 1 e 2 dormitórios com terraço',
+        vagas: '22 vagas de automóvel, 1 PcD e 2 de moto',
+        torres: 'Torre única: térreo, 1º ao 22º pavimento tipo (20 unidades por andar) e rooftop no 23º',
+        unidades: '440 apartamentos (242 R2V, 46 HMP e 152 HIS-2)',
+        valores: [
+          'A partir de R$ 290.000',
+          '24 a 25 m², 1 dorm. (HIS2, promoção): R$ 290.000',
+          '24 a 25 m², 1 dorm. (HMP, promoção): R$ 348.000',
+          '24 a 25 m², 1 dorm. (R2V, promoção): R$ 350.000',
+          '55 m², 2 dorm. (1 suíte) (R2V, promoção): R$ 700.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
+        ],
+        endereco: 'Rua Marselhesa, 249 · Vila Clementino, São Paulo',
+        infra: { piscina: 'Piscina com solário', academia: 'Fitness e funcional externo', festas: 'Salão de festas com apoio e estar externo', gourmet: 'Churrasqueira', kids: 'Playground', quadra: '', portaria: 'Portaria com hall social e delivery', coworking: 'Coworking' },
+        lazerGrupos: [['Térreo', ['Portaria', 'Hall social', 'Delivery', 'Coworking', 'Fitness', 'Lavanderia', 'Mini market', 'Salão de festas', 'Apoio festas', 'Estar externo', 'Bicicletário', 'Pet place', 'Playground', 'Churrasqueira', 'Horta', 'Solário', 'Piscina', 'Funcional externo']], ['23º pavimento', ['Rooftop com vista para o Parque Ibirapuera']]],
+        diferenciais: ['Perto da Estação Santa Cruz do metrô e do Shopping Santa Cruz', 'Rooftop com vista para o Parque Ibirapuera', 'Placas solares e usina fotovoltaica', '4 bikes elétricas e Wi-Fi nas áreas comuns', 'Ar-condicionado no fitness, no salão de festas e na portaria', 'Aproveitamento de águas pluviais e medidores individuais de água'],
+        creditos: [['Arquitetura', 'Agres Projetos e Arquitetura'], ['Interiores', 'Chris Silveira e Arquitetos'], ['Paisagismo', 'Faisal Arquitetos'], ['Incorporação', 'Kallas']],
+        plantas: [{ src: K06 + 'planta-55.webp', nome: '55 m² · 2 dormitórios', meta: 'Tipo A, final 09, com terraço' }, { src: K06 + 'planta-55-living.webp', nome: '55 m² · 1 suíte com living ampliado', meta: 'Opção do tipo A' }, { src: K06 + 'planta-25.webp', nome: '25 m² · 1 dormitório', meta: 'Tipo C, com terraço' }, { src: K06 + 'planta-25-studio.webp', nome: '25 m² · studio', meta: 'Opção living ampliado do tipo C' }, { src: K06 + 'planta-24.webp', nome: '24 m² · 1 dormitório', meta: 'Tipo B, com terraço' }, { src: K06 + 'planta-24-studio.webp', nome: '24 m² · studio', meta: 'Opção living ampliado do tipo B' }],
+        implantacao: [{ src: K06 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Acessos, lazer e estacionamento' }, { src: K06 + 'implantacao-rooftop.webp', nome: '23º pavimento', meta: 'Rooftop com vista para o Parque Ibirapuera' }],
+        legal: 'Incorporação: Kallas. Terreno de 1.613,75 m², com 242 unidades R2V, 46 HMP e 152 HIS-2, estas destinadas a famílias com a renda prevista na legislação municipal. Stand de vendas na Rua Sena Madureira, 570. Pela tabela de dezembro de 2026, entrega prevista para março de 2029. Perspectivas e plantas ilustrativas. Disponibilidade sob consulta.',
+        torre: K06 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_K06,
+        fotos: [fotoK06('fachada', 'Fachada', true), fotoK06('portaria', 'Portaria'), fotoK06('hall-social', 'Hall social'), fotoK06('delivery', 'Espaço delivery'), fotoK06('mini-mercado', 'Mini market'), fotoK06('fitness', 'Fitness'), fotoK06('salao-de-festas', 'Salão de festas'), fotoK06('estar-externo', 'Estar externo'), fotoK06('coworking', 'Coworking'), fotoK06('bicicletario', 'Bicicletário'), fotoK06('pet-place', 'Espaço pet'), fotoK06('playground', 'Playground'), fotoK06('piscina', 'Piscina e solário'), fotoK06('churrasqueira', 'Churrasqueira e horta'), fotoK06('rooftop', 'Rooftop')]
+      },
+      {
+        nome: 'Moma Moema',
+        cidade: 'São Paulo, capital', bairro: 'Moema',
+        resumo: '3 e 4 dormitórios · 147 a 385 m²',
+        tipo: 'Apartamento', status: 'Em obras',
+        texto: 'Na esquina da Avenida Macuco com a Avenida Ibirapuera, em Moema: duas torres de alto padrão, com apartamentos de 147 m² (3 suítes, 2 vagas) e de 194 m² (4 dormitórios com 2 suítes ou 3 suítes, 3 vagas), todos com hall privativo, e coberturas duplex de 385 m² com 4 vagas. As varandas recebem jardins, os high gardens. O lazer fica no térreo (churrasqueira, salão de festas e quadra), no 7º pavimento (brinquedoteca, playground, piscina coberta com raia de 25 m, piscina descoberta com solarium, praça externa, fitness, sala multiuso, sala de massagem e sauna) e no rooftop do 28º pavimento, com piscina e skybar a 97 m de altura. Arquitetura de Aflalo Gasperini, decoração do Studio RO+CA e paisagismo de Rodrigo Oliveira. Pela tabela de dezembro de 2026, entrega prevista para agosto de 2027.',
+        area: ['3 suítes: aprox. 147 m², 2 vagas (8º ao 27º pavimento)', '4 dormitórios (2 suítes) ou 3 suítes: aprox. 194 m², 3 vagas', 'Coberturas duplex: aprox. 385 m², 4 vagas (26º e 27º pavimentos)', 'Studios de 24 a 26 m² (tabela de dezembro/2026)'],
+        tipologia: 'Apartamentos de 3 e 4 dormitórios, coberturas duplex e studios',
+        vagas: '2 vagas (147 m²), 3 vagas (194 m²) e 4 vagas (coberturas)',
+        torres: '2 torres, com acesso pelo 1º subsolo e lazer no térreo da Avenida Macuco, no 7º e no 28º pavimento',
+        unidades: 'Sob consulta',
+        valores: [
+          'A partir de R$ 657.160',
+          '24 a 26 m², studio: R$ 657.160',
+          '147 m², 3 suítes, 2 vagas: R$ 4.271.540',
+          '194 m², 4 dorm. (2 suítes), 3 vagas (unidades 101A e 201A): R$ 3.505.500',
+          '194 m², 3 suítes, 3 vagas (unidade 301A): R$ 3.895.000',
+          'Cobertura de 384 m², 4 suítes, 4 vagas: R$ 10.952.666',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Avenida Macuco, esquina com a Avenida Ibirapuera · Moema, São Paulo',
+        infra: { piscina: 'Piscina coberta com raia de 25 m, piscina descoberta e piscina no rooftop', academia: 'Fitness e sala multiuso', festas: 'Salão de festas', gourmet: 'Churrasqueira e skybar no rooftop', kids: 'Brinquedoteca e playground', quadra: 'Quadra', portaria: 'Hall de acesso com delivery', coworking: '' },
+        lazerGrupos: [['1º subsolo', ['Hall de acesso', 'Delivery', 'Bicicletário']], ['Térreo', ['Churrasqueira', 'Salão de festas', 'Quadra']], ['7º pavimento', ['Brinquedoteca', 'Playground', 'Piscina coberta com raia de 25 m', 'Piscina descoberta com solarium', 'Praça externa', 'Fitness', 'Sala multiuso', 'Sala de massagem', 'Sauna']], ['28º pavimento (rooftop)', ['Piscina descoberta com solarium', 'Skybar']]],
+        diferenciais: ['Rooftop com piscina e skybar a 97 m de altura', 'Piscina coberta com raia de 25 m', 'Hall privativo em todos os apartamentos', 'Jardins nas varandas (high gardens)', 'Infraestrutura para ar-condicionado e churrasqueira a carvão'],
+        creditos: [['Arquitetura', 'Aflalo Gasperini'], ['Decoração', 'Studio RO+CA'], ['Paisagismo', 'Rodrigo Oliveira'], ['Incorporação', 'Kallas']],
+        plantas: [{ src: K13 + 'planta-147.webp', nome: '147 m² · 3 suítes', meta: '2 vagas, hall privativo' }, { src: K13 + 'planta-147-sala-ampliada.webp', nome: '147 m² · sala ampliada', meta: '3 suítes, living integrado ao terraço' }, { src: K13 + 'planta-194.webp', nome: '194 m² · 4 dormitórios', meta: '2 suítes, 3 vagas' }, { src: K13 + 'planta-194-decorado.webp', nome: '194 m² · decorado', meta: '3 suítes, cozinha integrada ao living' }],
+        implantacao: [],
+        legal: 'Incorporação: Kallas. Pela tabela de dezembro de 2026, entrega prevista para agosto de 2027; stand na Avenida Ibirapuera, 2.480. O book não traz a ficha técnica com terreno e número de unidades. Perspectivas e plantas ilustrativas. Disponibilidade sob consulta.',
+        torre: K13 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_K13,
+        fotos: [fotoK13('fachada', 'Fachadas', true), fotoK13('fachada-torres', 'As duas torres'), fotoK13('torre-147', 'Torre dos apartamentos de 147 m²', true), fotoK13('high-gardens', 'High gardens nas varandas'), fotoK13('acesso-macuco', 'Acesso pela Avenida Macuco'), fotoK13('hall-social', 'Hall social'), fotoK13('lazer-7-pavimento', 'Lazer do 7º pavimento'), fotoK13('piscina', 'Piscina'), fotoK13('rooftop', 'Rooftop com piscina'), fotoK13('salao-de-festas', 'Salão de festas'), fotoK13('fitness-cardio', 'Fitness cardio'), fotoK13('fitness-musculacao', 'Fitness musculação'), fotoK13('brinquedoteca', 'Brinquedoteca'), fotoK13('living-147', 'Living do apartamento de 147 m²')]
+      },
+      {
+        nome: 'Villa Pio',
+        cidade: 'São Paulo, capital', bairro: 'Alto da Lapa',
+        resumo: '2 e 3 dormitórios · 63 a 123 m²',
+        tipo: 'Apartamento', status: 'Pronto para morar',
+        texto: 'Na Rua Piraí, 27, no Alto da Lapa: condomínio de 145 apartamentos e 3 lojas em duas torres, a Villa Town e a Villa House, num terreno de 6.137 m². São plantas de 2 dormitórios (63 e 82 m²) e de 3 dormitórios (97, 119, 122 e 123 m²), com 1 ou 2 vagas determinadas e opções de living ampliado. O lazer reúne praça central, piscina de 25 m com solarium, espaço família, salão de festas, pub, salão de jogos, brinquedoteca, playground, coworking, fitness e fitness externo, spa com sala de massagem e sauna, pet care, mini market e bicicletário. Arquitetura do GAAZ, interiores de Carlos Rossi e paisagismo de Benedito Abbud. Pela tabela de dezembro de 2026, está pronto.',
+        area: ['2 dormitórios (1 suíte): aprox. 63 m², 1 vaga (34 unidades)', '2 dormitórios (1 suíte): aprox. 82 m², 1 vaga (4 unidades, Villa House)', '3 dormitórios: aprox. 97 m², 2 vagas (54 unidades)', '3 suítes: aprox. 119 m², 2 vagas (33 unidades)', '3 dormitórios: aprox. 122 m², 2 vagas (16 unidades, Villa House)', '3 dormitórios: aprox. 123 m², 2 vagas (4 unidades, Villa House)'],
+        tipologia: 'Apartamentos de 2 e 3 dormitórios',
+        vagas: '252 vagas determinadas, 3 PcD, 1 para carro elétrico, 12 de moto e 146 de bicicleta',
+        torres: 'Torres Villa Town e Villa House: 4 subsolos, térreo, 8 pavimentos tipo e ático',
+        unidades: '145 apartamentos e 3 lojas',
+        valores: [
+          'A partir de R$ 1.067.220',
+          '97 m², 3 dorm. (1 suíte), 2 vagas: R$ 1.067.220',
+          '122 m² (Vila House), 3 dorm. (1 suíte), 2 vagas: R$ 1.223.230',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Piraí, 27 · Alto da Lapa, São Paulo',
+        infra: { piscina: 'Piscina de 25 m com solarium', academia: 'Fitness e fitness externo', festas: 'Salão de festas e espaço família', gourmet: 'Pub e espaço família', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria com hall social', coworking: 'Coworking' },
+        lazerGrupos: [['Térreo e lazer externo', ['Portaria', 'Hall social', 'Praça central', 'Piscina de 25 m', 'Solarium', 'Playground', 'Fitness externo', 'Espaço família', 'Salão de festas', 'Pub', 'Salão de jogos', 'Brinquedoteca', 'Coworking', 'Fitness', 'Spa com sala de massagem e sauna', 'Pet care', 'Mini market', 'Bicicletário']]],
+        diferenciais: ['Piscina de 25 m', 'Plantas de 63 a 123 m² com opções de living ampliado', 'Ponto de recarga para carro elétrico e 2 bicicletas elétricas', 'Ar-condicionado na portaria, no salão de festas e no fitness', 'Lojas com acesso independente'],
+        creditos: [['Arquitetura', 'GAAZ'], ['Interiores', 'Carlos Rossi'], ['Paisagismo', 'Benedito Abbud'], ['Incorporação', 'Kallas']],
+        plantas: [{ src: K23 + 'planta-63.webp', nome: '63 m² · 2 dormitórios', meta: '1 suíte, 1 vaga, Villa Town' }, { src: K23 + 'planta-63-living.webp', nome: '63 m² · living ampliado', meta: '1 suíte, 1 vaga' }, { src: K23 + 'planta-97.webp', nome: '97 m² · 3 dormitórios', meta: '2 suítes (1 canadense), 2 vagas' }, { src: K23 + 'planta-97-living.webp', nome: '97 m² · living ampliado', meta: '2 suítes, 2 vagas' }, { src: K23 + 'planta-119.webp', nome: '119 m² · 3 suítes', meta: '2 vagas' }, { src: K23 + 'planta-119-living.webp', nome: '119 m² · living ampliado', meta: '2 suítes, 2 vagas' }, { src: K23 + 'planta-82.webp', nome: '82 m² · 2 dormitórios', meta: '1 suíte, 1 vaga, Villa House' }, { src: K23 + 'planta-82-living.webp', nome: '82 m² · living ampliado', meta: '1 suíte, 1 vaga' }, { src: K23 + 'planta-122.webp', nome: '122 m² · 3 dormitórios', meta: '2 suítes (1 canadense), 2 vagas, Villa House' }, { src: K23 + 'planta-122-living.webp', nome: '122 m² · living ampliado', meta: '2 suítes, 2 vagas' }, { src: K23 + 'planta-123.webp', nome: '123 m² · 3 dormitórios', meta: '2 suítes (1 canadense), 2 vagas, Villa House' }],
+        implantacao: [{ src: K23 + 'implantacao-terreo.webp', nome: 'Implantação', meta: 'Acessos, lojas e lazer do térreo' }],
+        legal: 'Incorporação: Kallas. Terreno de 6.137,66 m². Stand na Avenida Pio XI, 499. Pela tabela de dezembro de 2026, empreendimento pronto. Perspectivas e plantas ilustrativas (o book marca imagem preliminar). Disponibilidade sob consulta.',
+        torre: K23 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_K23,
+        fotos: [fotoK23('fachada', 'Fachada'), fotoK23('acesso', 'Acesso de pedestres e veículos'), fotoK23('hall-social', 'Hall social'), fotoK23('praca-central', 'Praça central'), fotoK23('piscina', 'Piscina de 25 m'), fotoK23('solarium', 'Solarium'), fotoK23('playground', 'Playground'), fotoK23('espaco-familia', 'Espaço família'), fotoK23('espaco-familia-externo', 'Espaço família com piscina'), fotoK23('salao-de-festas', 'Salão de festas'), fotoK23('pub', 'Pub'), fotoK23('salao-de-jogos', 'Salão de jogos'), fotoK23('brinquedoteca', 'Brinquedoteca'), fotoK23('coworking', 'Coworking'), fotoK23('fitness', 'Fitness'), fotoK23('fitness-externo', 'Fitness externo'), fotoK23('spa', 'Spa'), fotoK23('pet-care', 'Pet care'), fotoK23('mini-market', 'Mini market'), fotoK23('bicicletario', 'Bicicletário'), fotoK23('garagem', 'Garagem da Villa House'), fotoK23('living-97', 'Living ampliado, 97 m²'), fotoK23('terraco-97', 'Terraço, 97 m²'), fotoK23('living-82', 'Living ampliado, 82 m²'), fotoK23('terraco-82', 'Terraço, 82 m²'), fotoK23('suite-82', 'Suíte, 82 m²')]
+      },
+      {
+        nome: 'Kazzas Park Nova Atlântica',
+        cidade: 'São Paulo, capital', bairro: 'Socorro',
+        resumo: '2 dormitórios · 37 a 53 m²',
+        tipo: 'Apartamento', status: 'Em obras',
+        texto: 'Na Rua Nelson Romão, 50, no Socorro, a 2 minutos da Avenida Atlântica e perto da Represa Guarapiranga: torre única com 267 apartamentos de 2 dormitórios, de 37 a 43 m², e 4 unidades garden de 46 a 53 m². No térreo, portaria, hall social, delivery, bicicletário, mini mercado, salão de festas, fitness, brinquedoteca, sport bar, espaço gourmet, espaço luau, horta e pet place; no 1º pavimento, hall com Wi-Fi e coworking; no 2º pavimento, playground, churrasqueira com forno de pizza, solário e piscina com deck molhado. Arquitetura de Paulo Lisboa, interiores do Studio Novak e paisagismo de Roberta Ventura. Pela tabela de dezembro de 2026, entrega prevista para maio de 2027.',
+        area: ['2 dormitórios: aprox. 37 m² (82 unidades)', '2 dormitórios: aprox. 38 m² (80 unidades)', '2 dormitórios: aprox. 41 m² (40 unidades)', '2 dormitórios: aprox. 42 m² (21 unidades)', '2 dormitórios: aprox. 43 m² (40 unidades)', 'Garden: aprox. 46 a 53 m² (4 unidades)'],
+        tipologia: 'Apartamentos de 2 dormitórios com varanda',
+        vagas: '68 vagas de automóvel, 2 PcD, 4 de moto e 47 de bicicleta',
+        torres: 'Torre única: térreo, 1º e 2º pavimentos com lazer e unidades, 3º ao 21º pavimento tipo e barrilete',
+        unidades: '267 apartamentos',
+        valores: [
+          'A partir de R$ 318.966',
+          '37 a 38 m², 2 dorm. (HIS2): R$ 318.966',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.',
+          'HIS e HMP: habitação de interesse social e de mercado popular, sujeitas a enquadramento de renda. R2V: sem restrição de renda.'
+        ],
+        endereco: 'Rua Nelson Romão, 50 · Socorro, São Paulo',
+        infra: { piscina: 'Piscina com deck molhado e solário', academia: 'Fitness', festas: 'Salão de festas', gourmet: 'Espaço gourmet, sport bar e churrasqueira com forno de pizza', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria com hall social e delivery', coworking: 'Coworking no 1º pavimento' },
+        lazerGrupos: [['Térreo', ['Portaria', 'Hall social', 'Delivery', 'Bicicletário', 'Mini mercado', 'Salão de festas', 'Fitness', 'Brinquedoteca', 'Sport bar', 'Espaço gourmet', 'Espaço luau', 'Horta', 'Pet place']], ['1º pavimento', ['Hall Wi-Fi', 'Coworking']], ['2º pavimento', ['Playground', 'Churrasqueira e forno de pizza', 'Solário', 'Piscina com deck molhado']]],
+        diferenciais: ['A 2 minutos da Avenida Atlântica', 'Perto da Represa Guarapiranga', 'Ponto para grill nas unidades com terraço', 'Ar-condicionado no fitness, no salão de festas e na portaria', 'Wi-Fi nas áreas comuns e horta comunitária', 'Piso laminado nos dormitórios'],
+        creditos: [['Arquitetura', 'Paulo Lisboa Arquitetura'], ['Interiores', 'Studio Novak'], ['Paisagismo', 'Roberta Ventura'], ['Incorporação', 'Kazzas (Grupo Kallas)']],
+        plantas: [{ src: K34 + 'planta-37.webp', nome: '37 m² · 2 dormitórios', meta: 'Tipo B, finais 03, 08, 10 e 13' }, { src: K34 + 'planta-38.webp', nome: '38 m² · 2 dormitórios', meta: 'Tipo E, finais 04, 05, 11 e 12' }, { src: K34 + 'planta-41.webp', nome: '41 m² · 2 dormitórios', meta: 'Tipo A, finais 01 e 02' }, { src: K34 + 'planta-42.webp', nome: '42 m² · 2 dormitórios', meta: 'Tipo D, final 09' }, { src: K34 + 'planta-43.webp', nome: '43 m² · 2 dormitórios', meta: 'Tipo C, finais 06 e 07' }],
+        implantacao: [{ src: K34 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Acessos e lazer interno' }, { src: K34 + 'implantacao-2-pavimento.webp', nome: '2º pavimento', meta: 'Playground, churrasqueira, solário e piscina' }],
+        legal: 'Incorporação: Kazzas, do Grupo Kallas. Terreno de 1.942,77 m². Pela tabela de dezembro de 2026, entrega prevista para maio de 2027. Unidades HIS destinadas a famílias com a renda prevista na legislação municipal. Perspectivas e plantas ilustrativas. Disponibilidade sob consulta.',
+        torre: K34 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_K34,
+        fotos: [fotoK34('fachada', 'Fachada', true), fotoK34('portaria', 'Portaria'), fotoK34('hall-social', 'Hall social'), fotoK34('delivery', 'Delivery'), fotoK34('bicicletario', 'Bicicletário'), fotoK34('mini-mercado', 'Mini mercado'), fotoK34('salao-de-festas', 'Salão de festas'), fotoK34('fitness', 'Fitness'), fotoK34('brinquedoteca', 'Brinquedoteca'), fotoK34('espaco-gourmet', 'Espaço gourmet'), fotoK34('horta', 'Horta'), fotoK34('pet-place', 'Pet place'), fotoK34('playground', 'Playground'), fotoK34('churrasqueira', 'Churrasqueira e forno de pizza'), fotoK34('piscina', 'Piscina com deck molhado'), fotoK34('vista-aerea-lazer', 'Vista aérea do lazer'), fotoK34('hall-wifi', 'Hall Wi-Fi no 1º pavimento'), fotoK34('coworking', 'Coworking no 1º pavimento')]
+      },
+      {
+        nome: 'Kazzas Vila dos Remédios',
+        cidade: 'São Paulo, capital', bairro: 'Vila dos Remédios',
+        resumo: '2 dormitórios · 41 a 43 m² · pronto',
+        tipo: 'Apartamento', status: 'Pronto para morar',
+        texto: 'Na Avenida dos Remédios, 844, a 70 m do Extra Vila dos Remédios e a 700 m do Parque Vila dos Remédios: torre única com 423 apartamentos de 2 dormitórios, de 41 a 43 m², com e sem terraço gourmet, num terreno de 7.513 m². O lazer de clube reúne piscina adulto e infantil com solário, quadra, playground e playground baby, horta, estar externo, churrasqueira, salão de festas com bar, espaço gourmet, coworking, brinquedoteca, salão de jogos, lavanderia, sauna e fitness no térreo, e redário e pet place no 1º subsolo. Pela tabela de dezembro de 2026, está pronto.',
+        area: ['2 dormitórios: aprox. 41 m² (tipo B, também na opção 1 dormitório com living ampliado)', '2 dormitórios: aprox. 42 m² (tipo A)', '2 dormitórios: aprox. 43 m² (tipo C, também na opção 1 dormitório com living ampliado)'],
+        tipologia: 'Apartamentos de 2 dormitórios, com e sem terraço gourmet',
+        vagas: 'Unidades sem vaga, com vaga de moto ou com 1 vaga de automóvel',
+        torres: 'Torre única, com térreo de lazer e 2 subsolos',
+        unidades: '423 apartamentos',
+        valores: [
+          'A partir de R$ 299.000',
+          '41 m², 2 dorm., sem vaga (R2V, promoção): R$ 299.000',
+          '41 a 43 m², 2 dorm., vaga de moto (R2V, promoção): R$ 299.000',
+          '41 a 43 m², 2 dorm., 1 vaga (R2V, promoção): R$ 380.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Avenida dos Remédios, 844 · Vila dos Remédios, São Paulo',
+        infra: { piscina: 'Piscina adulto e infantil com solário', academia: 'Fitness', festas: 'Salão de festas com bar', gourmet: 'Espaço gourmet e churrasqueira', kids: 'Brinquedoteca, playground e playground baby', quadra: 'Quadra', portaria: 'Portaria com hall social e delivery', coworking: 'Coworking' },
+        lazerGrupos: [['Térreo', ['Portaria', 'Delivery', 'Quadra', 'Estar externo', 'Solário', 'Piscina adulto', 'Piscina infantil', 'Playground', 'Horta', 'Playground baby', 'Churrasqueira', 'Salão de festas', 'Bar do salão de festas', 'Espaço gourmet', 'Coworking', 'Brinquedoteca', 'Hall social', 'Salão de jogos', 'Lavanderia', 'Sauna', 'Fitness']], ['1º subsolo', ['Redário', 'Pet place', 'Bicicletário']]],
+        diferenciais: ['Pronto para morar', 'A 70 m do Extra Vila dos Remédios', 'A 700 m do Parque Vila dos Remédios', 'Tomada USB nos dormitórios e ponto para grill no terraço'],
+        creditos: [['Incorporação', 'Kazzas (Grupo Kallas)']],
+        plantas: [{ src: K35 + 'planta-42.webp', nome: '42 m² · 2 dormitórios', meta: 'Tipo A, finais 1, 2, 15 e 16' }, { src: K35 + 'planta-41.webp', nome: '41 m² · 2 dormitórios', meta: 'Tipo B, finais 3 a 6 e 11 a 14' }, { src: K35 + 'planta-41-living.webp', nome: '41 m² · 1 dormitório com living ampliado', meta: 'Opção do tipo B' }, { src: K35 + 'planta-43.webp', nome: '43 m² · 2 dormitórios', meta: 'Tipo C, finais 7 a 10' }, { src: K35 + 'planta-43-living.webp', nome: '43 m² · 1 dormitório com living ampliado', meta: 'Opção do tipo C' }],
+        implantacao: [{ src: K35 + 'implantacao-terreo.webp', nome: 'Implantação', meta: 'Térreo e subsolos, terreno de 7.513 m²' }],
+        legal: 'Incorporação: Kazzas, do Grupo Kallas. Terreno de 7.513,14 m². Pela tabela de dezembro de 2026, empreendimento pronto. Perspectivas e plantas ilustrativas. Disponibilidade sob consulta.',
+        torre: K35 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_K35,
+        fotos: [fotoK35('fachada', 'Fachada', true), fotoK35('portaria', 'Portaria'), fotoK35('hall-de-entrada', 'Hall de entrada'), fotoK35('piscina', 'Piscina'), fotoK35('churrasqueira', 'Churrasqueira'), fotoK35('quadra', 'Quadra'), fotoK35('play-kids', 'Playground'), fotoK35('play-baby', 'Playground baby'), fotoK35('pet-place', 'Pet place'), fotoK35('horta', 'Horta'), fotoK35('redario', 'Redário'), fotoK35('salao-de-festas', 'Salão de festas'), fotoK35('bar', 'Bar'), fotoK35('espaco-gourmet', 'Espaço gourmet'), fotoK35('salao-de-jogos', 'Salão de jogos'), fotoK35('fitness', 'Fitness'), fotoK35('sauna', 'Sauna'), fotoK35('brinquedoteca', 'Brinquedoteca'), fotoK35('coworking', 'Coworking'), fotoK35('lavanderia', 'Lavanderia'), fotoK35('bicicletario', 'Bicicletário'), fotoK35('delivery', 'Espaço delivery')]
+      },
+      {
+        nome: 'KZ Carapicuíba Fase II',
+        cidade: 'Carapicuíba', bairro: 'Copiúva',
+        resumo: '2 dormitórios · 40 m²',
+        tipo: 'Apartamento', status: 'Em obras',
+        texto: 'Na Estrada do Copiúva, 1414, em Carapicuíba, a 2 minutos do Rodoanel: a segunda fase do KZ Carapicuíba, com quatro torres e 700 apartamentos de 2 dormitórios com cerca de 40 m², todos com vaga de garagem e tomadas USB, num terreno de 23.771 m². O lazer de clube tem piscina adulto e infantil com solário, quadra, playground e playground kids, churrasqueira, horta, pet place, redário, fitness e fitness externo, salão de festas, salões de jogos adulto e infantil, cinema, sala de dança, sala de pilates, sala de descanso, biblioteca, brinquedoteca, coworking e bicicletário. Arquitetura de Rubio Luongo, interiores de Marcia Kalil e paisagismo da K+M. Pela tabela de dezembro de 2026, entrega prevista para janeiro de 2028.',
+        area: ['2 dormitórios: aprox. 40,49 m² (tipo A, 296 unidades)', '2 dormitórios: aprox. 40,39 m² (tipo B, 404 unidades)'],
+        tipologia: 'Apartamentos de 2 dormitórios',
+        vagas: '700 vagas de automóvel (1 por unidade), 2 de visitante, 14 PcD e 90 de bicicleta',
+        torres: '4 torres (A a D), de 17 e 18 pavimentos tipo, com edifício garagem',
+        unidades: '700 apartamentos',
+        valores: [
+          'A partir de R$ 275.000',
+          '40 m², 2 dorm., 1 vaga (R2V, promoção): R$ 275.000',
+          'Tabela de dezembro/2026. Valores sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Estrada do Copiúva, 1414 · Carapicuíba',
+        infra: { piscina: 'Piscina adulto e infantil com solário', academia: 'Fitness, fitness externo e sala de pilates', festas: 'Salão de festas', gourmet: 'Churrasqueira', kids: 'Brinquedoteca, playground e salão de jogos infantil', quadra: 'Quadra', portaria: 'Portaria com hall social', coworking: 'Coworking' },
+        lazerGrupos: [['Térreo', ['Portaria', 'Playground', 'Quadra', 'Churrasqueira', 'Salão de festas', 'Bicicletário', 'Piscina adulto', 'Solário', 'Piscina infantil', 'Estar externo', 'Brinquedoteca', 'Salão de jogos infantil', 'Coworking', 'Horta', 'Hall social', 'Vestiário', 'Playground kids']], ['1º subsolo', ['Pet place', 'Fitness externo', 'Redário', 'Biblioteca', 'Salão de jogos adulto', 'Cinema', 'Sala de dança', 'Sala de pilates', 'Fitness', 'Sala de descanso']]],
+        diferenciais: ['Vaga de garagem em todos os apartamentos', 'A 2 minutos do Rodoanel Mário Covas', 'Cinema, sala de dança e sala de pilates', 'Tomadas USB nos dormitórios'],
+        creditos: [['Arquitetura', 'Rubio Luongo Arquitetos'], ['Interiores', 'Marcia Kalil'], ['Paisagismo', 'K+M'], ['Incorporação', 'Kazzas'], ['Construção', 'Grupo Kallas']],
+        plantas: [{ src: K36 + 'planta-a-final-1.webp', nome: '40 m² · 2 dormitórios', meta: 'Tipo A, final 01, torre B' }, { src: K36 + 'planta-a-final-2.webp', nome: '40 m² · 2 dormitórios', meta: 'Tipo A, final 2, torre B' }, { src: K36 + 'planta-b-final-3.webp', nome: '40 m² · 2 dormitórios', meta: 'Tipo B, final 3, torre B' }],
+        implantacao: [{ src: K36 + 'implantacao.webp', nome: 'Implantação', meta: 'Térreo e 1º subsolo, com as quatro torres e o edifício garagem' }],
+        legal: 'Realização: Igarassu Empreendimentos Imobiliários Ltda. (Kazzas); construção: Grupo Kallas. Incorporação registrada sob o R.09 da matrícula 3.735 (11/03/2021). Terreno de 23.771,48 m². Stand na Avenida Inocêncio Seráfico, 3432. Pela tabela de dezembro de 2026, entrega prevista para janeiro de 2028. Imagens ilustrativas. Disponibilidade sob consulta.',
+        torre: K36 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_K36,
+        fotos: [fotoK36('fachada', 'Fachada', true), fotoK36('piscina', 'Piscina'), fotoK36('churrasqueira', 'Churrasqueira'), fotoK36('quadra', 'Quadra'), fotoK36('playground', 'Playground'), fotoK36('horta', 'Horta'), fotoK36('pet-place', 'Pet place'), fotoK36('redario', 'Redário', true), fotoK36('fitness-externo', 'Fitness externo'), fotoK36('salao-de-festas', 'Salão de festas'), fotoK36('fitness', 'Fitness'), fotoK36('salao-de-jogos-adulto', 'Salão de jogos'), fotoK36('salao-de-jogos-infantil', 'Salão de jogos infantil'), fotoK36('sala-de-danca', 'Sala de dança'), fotoK36('cinema', 'Cinema'), fotoK36('sala-de-pilates', 'Sala de pilates'), fotoK36('sala-de-descanso', 'Sala de descanso'), fotoK36('biblioteca', 'Biblioteca'), fotoK36('brinquedoteca', 'Brinquedoteca'), fotoK36('coworking', 'Coworking'), fotoK36('bicicletario', 'Bicicletário')]
       }
     ],
     // (19/11/2026) Meta Incorporadora: books de 19/11 (scratchpad/pdfs/mt/mapa.txt)
