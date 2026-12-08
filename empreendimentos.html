@@ -685,7 +685,7 @@
       { nome: 'São Paulo, capital', curta: 'São Paulo', texto: [
         'São Paulo é a maior cidade da América do Sul, com cerca de 11,5 milhões de habitantes na capital e mais de 20 milhões na região metropolitana, e tem o maior PIB entre os municípios do país. Aqui estão a bolsa de valores, as sedes dos principais bancos e empresas, hospitais e universidades de referência nacional, a maior rede de metrô e trens do Brasil e dois aeroportos, Congonhas e Guarulhos.',
         'No mercado imobiliário, os bairros entre a Avenida Paulista e a Faria Lima lideram a procura: Pinheiros, Jardins, Vila Olímpia, Itaim, Perdizes e Vila Mariana. São ruas arborizadas, com gastronomia, parques, hospitais e estações de metrô, onde os lançamentos compactos, com lazer completo e serviços no prédio, têm alta demanda de moradia e de locação, de executivos, estudantes e profissionais da saúde.'
-      ], construtoras: ['Cyrela', 'Mitre', 'Even', 'EZTEC', 'Capital Concreto', 'Vitacon', 'Trisul', 'Tegra', 'Lavvi', 'Adolpho Lindenberg', 'JHSF', 'Paulo Mauro', 'Planik', 'Nortis', 'AW Realty', 'Munir Abbud', 'Benx', 'R. Yasbek', 'Bianchi Realty', 'Courchevel Incorporadora', 'One', 'Lampur', 'Living', 'WDS', 'Kallas', 'Meta', 'Fraiha'] },
+      ], construtoras: ['Cyrela', 'Mitre', 'Even', 'EZTEC', 'Capital Concreto', 'Vitacon', 'Trisul', 'Tegra', 'Lavvi', 'Adolpho Lindenberg', 'JHSF', 'Paulo Mauro', 'Planik', 'Nortis', 'AW Realty', 'Munir Abbud', 'Benx', 'R. Yasbek', 'Bianchi Realty', 'Courchevel Incorporadora', 'One', 'Lampur', 'Living', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'RFM'] },
       // (10/11/2026) a Living (Grupo Cyrela) entrou com tres empreendimentos no ABC paulista; textos meus, a confirmar
       // (11/11/2026) Sao Caetano entrou com o Casa Parque Ceramica, da Mitre com a Basilar
       { nome: 'Santo André, São Bernardo do Campo e São Caetano do Sul', curta: 'Grande ABC', lista: ['Santo André', 'São Bernardo do Campo', 'São Caetano do Sul'], quantas: 3, texto: [
@@ -991,6 +991,17 @@
   var KL = 'fotos/parcerias/kallas/';
   // (26/11/2026) Fraiha: prefixos FRnn pelo numero da ficha fNN (scratchpad/fr-novos)
   var FR = 'fotos/parcerias/fraiha/';
+  // (07/12/2026) RFM: tabelao 'Parcerias RFM' com as pastas do Drive (books e tabelas de novembro/2026)
+  var RF = 'fotos/parcerias/rfm/';
+  var RF01 = RF + 'canto-sabia/', fotoRF01 = fotoEm(RF01);
+  var RF02 = RF + 'edificio-jardim/', fotoRF02 = fotoEm(RF02);
+  var RF03 = RF + 'franca-1055/', fotoRF03 = fotoEm(RF03);
+  var RF04 = RF + 'helio-454/', fotoRF04 = fotoEm(RF04);
+  var RF05 = RF + 'jano/', fotoRF05 = fotoEm(RF05);
+  var RF06 = RF + 'kina-alto-de-pinheiros/', fotoRF06 = fotoEm(RF06);
+  var RF07 = RF + 'oscar-900/', fotoRF07 = fotoEm(RF07);
+  var RF08 = RF + 'plenitude-melo-alves/', fotoRF08 = fotoEm(RF08);
+  var RF09 = RF + 'vista-park-ibirapuera/', fotoRF09 = fotoEm(RF09);
   var FR01 = FR + 'ybira-jurupis/', fotoFR01 = fotoEm(FR01);
   var FR02 = FR + 'ybira-chibaras/', fotoFR02 = fotoEm(FR02);
   var FR03 = FR + '145-vianna/', fotoFR03 = fotoEm(FR03);
@@ -3047,6 +3058,69 @@
     numeros: [['2 min', 'do Rodoanel Mário Covas'], ['5 min', 'do Shopping Carapicuíba'], ['6 min', 'do Parque Planalto'], ['9 min', 'da Estação General Miguel Costa da CPTM']],
     polos: 'Por perto: Rodoanel Mário Covas, Shopping Carapicuíba, Mercado Extra Carapicuíba, Parque Planalto e Estação General Miguel Costa (CPTM, Linha 8 Diamante).',
     fonte: 'Fonte: folheto do KZ Carapicuíba Fase II (Kazzas), com tempos de carro do Google Maps citados no próprio material.'
+  };
+  var REG_RF01 = {
+    titulo: 'A região · Moema Pássaros',
+    texto: 'A Avenida Sabiá fica em Moema Pássaros, bairro plano de ruas verdes e arborizadas, perto do Parque Ibirapuera e do Parque das Bicicletas. Ao redor estão o Shopping Ibirapuera, as estações Moema e Eucaliptos da Linha 5 Lilás do metrô, o Hospital Santa Paula, o Clube Atlético Monte Líbano e o Esporte Clube Sírio, além dos bares e restaurantes do bairro.',
+    numeros: [],
+    polos: 'Por perto: Parque Ibirapuera, Parque das Bicicletas, Praça Cidade de Milão, Shopping Ibirapuera, Estação Moema e Estação Eucaliptos do metrô, Hospital Santa Paula, Clube Atlético Monte Líbano, Esporte Clube Sírio, St. Marche e Avenida dos Bandeirantes.',
+    fonte: 'Fonte: book do Canto Sabiá (RFM e JLJ).'
+  };
+  var REG_RF02 = {
+    titulo: 'A região · Jardim América',
+    texto: 'A Alameda Tietê fica na parte plana do Jardim América, no melhor quadrilátero dos Jardins, a duas quadras da Rua Oscar Freire. A poucos minutos estão restaurantes como o Gero, o Rodeio, o Ristorantino, A Figueira Rubaiyat, o Lvtetia de Erick Jacquin e o Les Présidents, os hotéis Emiliano e Fasano e o Shopping Cidade Jardim (CJ Shops).',
+    numeros: [['1 min', 'da Lellis Trattoria'], ['3 min', 'do Spa L’Occitane'], ['5 min', 'do Rodeio e do Les Présidents'], ['7 min', 'do Hotel Fasano']],
+    polos: 'Por perto: Rua Oscar Freire, Lellis Trattoria, Spa L’Occitane, Bodytech Jardins, Rodeio, Les Présidents, Lvtetia, Gero, Hotel Fasano, CJ Shops, Ristorantino, A Figueira Rubaiyat e Hotel Emiliano.',
+    fonte: 'Fonte: book do Edifício Jardim (RFM e J–VM), com tempos do Google Maps (jul/2024) citados no próprio material.'
+  };
+  var REG_RF03 = {
+    titulo: 'A região · Jardim Paulista',
+    texto: 'A Alameda Franca fica no Jardim Paulista, entre a Avenida Paulista e a Rua Oscar Freire, e o terreno do Franca 1055 se estende até a Rua Augusta. É um dos trechos mais desejados dos Jardins, com lojas, cafés, restaurantes, hotéis e serviços a poucos passos.',
+    numeros: [],
+    polos: 'Por perto: Rua Oscar Freire, Rua Augusta, Rua Haddock Lobo, Alameda Lorena, Avenida Paulista e o comércio e a gastronomia dos Jardins.',
+    fonte: 'Fonte: ficha técnica do Franca 1055 (RFM).'
+  };
+  var REG_RF04 = {
+    titulo: 'A região · Vila Nova Conceição',
+    texto: 'A Avenida Hélio Pellegrino fica na Vila Nova Conceição, um dos bairros mais valorizados de São Paulo, vizinho ao Parque Ibirapuera, ao Itaim Bibi e a Moema, com ruas arborizadas, restaurantes, cafés e acesso rápido à Avenida Brigadeiro Faria Lima e à Avenida Juscelino Kubitschek.',
+    numeros: [],
+    polos: 'Por perto: Parque Ibirapuera, Praça Pereira Coutinho, Itaim Bibi, Moema, Avenida Brigadeiro Faria Lima e Avenida Juscelino Kubitschek.',
+    fonte: 'Fonte: ficha técnica do Hélio 454 (RFM).'
+  };
+  var REG_RF05 = {
+    titulo: 'A região · Itaim Bibi',
+    texto: 'A esquina da Rua Bandeira Paulista com a Rua Joaquim Floriano fica no coração do Itaim Bibi, entre a Avenida Brigadeiro Faria Lima e a Avenida Juscelino Kubitschek, um dos principais polos de negócios, restaurantes e vida noturna de São Paulo, perto do Parque do Povo e da Vila Nova Conceição.',
+    numeros: [],
+    polos: 'Por perto: Rua Joaquim Floriano, Avenida Brigadeiro Faria Lima, Avenida Juscelino Kubitschek, Parque do Povo, Vila Nova Conceição e os restaurantes do Itaim.',
+    fonte: 'Fonte: apresentação do Janô (RFM).'
+  };
+  var REG_RF06 = {
+    titulo: 'A região · Alto de Pinheiros',
+    texto: 'A Rua Orobó fica no Alto de Pinheiros, bairro residencial arborizado no entorno do Parque Villa-Lobos, com escolas tradicionais, clubes e praças. A região reúne restaurantes, cafés e centros culturais, com acesso pela Avenida Professor Fonseca Rodrigues e pela Marginal Pinheiros.',
+    numeros: [],
+    polos: 'Por perto: Parque Villa-Lobos, Shopping Villa Lobos, Praça Panamericana, Praça Pôr do Sol, Beacon School, Colégio Santa Cruz, Escola Vera Cruz, Colégio Rainha da Paz, Clube Alto de Pinheiros, St. Marche e Cobasi.',
+    fonte: 'Fonte: brochura do Kiná Alto de Pinheiros (RFM).'
+  };
+  var REG_RF07 = {
+    titulo: 'A região · Jardins',
+    texto: 'A esquina da Rua Oscar Freire com a Rua Bela Cintra é o marco zero dos Jardins, cercada pelas lojas da Oscar Freire, pelos hotéis Fasano e Emiliano, pelo Shopping Cidade Jardim (CJ Shops) e por restaurantes como D.O.M, Gero, Rodeio, Casa Santa Luzia, A Figueira Rubaiyat, Les Présidents e Lellis Trattoria.',
+    numeros: [['100 m', 'do Spa L’Occitane'], ['230 m', 'do Hotel Fasano'], ['230 m', 'do CJ Shops'], ['600 m', 'do restaurante D.O.M']],
+    polos: 'Por perto: D.O.M, Gero, Hotel Emiliano, Rodeio, Casa Santa Luzia, A Figueira Rubaiyat, Les Présidents, Hotel Fasano, CJ Shops, Lellis Trattoria e Spa L’Occitane.',
+    fonte: 'Fonte: book para investidores e ficha técnica do Oscar 900 (RFM), com as distâncias citadas no próprio material.'
+  };
+  var REG_RF08 = {
+    titulo: 'A região · Jardins',
+    texto: 'A Rua Doutor Melo Alves fica nos Jardins, entre a Alameda Lorena e a Rua Oscar Freire, perto da Avenida Paulista e da Rua Haddock Lobo. É um endereço de lojas, galerias, restaurantes e hotéis de alto padrão, com o verde do Jardim Paulista e do Jardim América à volta.',
+    numeros: [],
+    polos: 'Por perto: Rua Oscar Freire, Alameda Lorena, Rua Haddock Lobo, Avenida Paulista, Jardim América e os restaurantes e hotéis dos Jardins.',
+    fonte: 'Fonte: ficha técnica e book do Plenitude Melo Alves (Living, RFM e Kopstein).'
+  };
+  var REG_RF09 = {
+    titulo: 'A região · Vila Clementino e Ibirapuera',
+    texto: 'A Rua Doutora Neyde Apparecida Sollitto fica na Vila Clementino, bairro residencial vizinho a Moema e ao Parque Ibirapuera, com ruas tranquilas, comércio de bairro, hospitais e universidades por perto e acesso rápido à Avenida Ibirapuera e à Avenida 23 de Maio.',
+    numeros: [],
+    polos: 'Por perto: Parque Ibirapuera, Moema, Avenida Ibirapuera, Avenida 23 de Maio e o comércio da Vila Clementino.',
+    fonte: 'Fonte: book e ficha técnica do Vista Park Ibirapuera (RFM e 2BS).'
   };
   var REG_ME01 = {
     titulo: 'A região · Jardim Guedala',
@@ -16637,6 +16711,266 @@
       }
     ],
     // (26/11/2026) Fraiha Incorporadora: portfolio Oportunidades nov/2026 + books dos Linktrees (scratchpad/pdfs/fr)
+    // (07/12/2026) RFM: 9 empreendimentos do tabelao 'Parcerias RFM' (o Lorena 1724 ficou fora: a pasta nao tem imagem do predio)
+    'RFM': [
+      {
+        nome: 'Canto Sabiá',
+        cidade: 'São Paulo, capital', bairro: 'Moema',
+        resumo: '1 e 2 suítes, gardens e coberturas · 48 a 135 m²',
+        tipo: 'Apartamento', status: 'Pronto para morar',
+        texto: 'Na Avenida Sabiá, 685, em Moema Pássaros, num bairro plano e arborizado perto do Parque Ibirapuera: apartamentos de 2 suítes com lavabo e 1 vaga (66 a 68 m², com opção de varanda integrada e home office), gardens de 1 suíte sem vaga (48 a 55 m²) e de 2 suítes com 1 vaga (84 a 135 m²), e coberturas duplex de 131 m² com piscina, com 1 ou 2 vagas. O lazer reúne piscinas adulto e infantil com solarium, fitness, salão de festas, brinquedoteca, coworking, espaço delivery e bicicletário. Os apartamentos têm fechadura biométrica, infraestrutura para ar-condicionado na sala e nas suítes, tomadas USB e previsão para automação. Arquitetura de Vicente Montano, interiores de Consuelo Jorge e paisagismo de Rodrigo Oliveira. Pela tabela da RFM de novembro de 2026, está pronto.',
+        area: ['Tipo: 2 suítes com lavabo e 1 vaga, aprox. 66 a 68 m²', 'Garden: 1 suíte com lavabo, sem vaga, aprox. 48 a 55 m²', 'Garden: 2 suítes com lavabo e 1 vaga, aprox. 84 a 135 m²', 'Cobertura duplex: 2 suítes, 1 ou 2 vagas, aprox. 131 m²'],
+        tipologia: 'Apartamentos de 1 e 2 suítes, gardens e coberturas duplex',
+        vagas: '1 vaga nos tipos e nos gardens de 2 suítes; 1 ou 2 vagas nas coberturas; gardens de 1 suíte sem vaga',
+        torres: 'Torre única, com térreo, subsolo de garagem, tipos do 3º ao 10º pavimento e coberturas duplex no 11º e 12º',
+        unidades: 'Sob consulta',
+        valores: [
+          'A partir de R$ 1.714.043',
+          '68 m², 2 suítes e 1 vaga (tipo): de R$ 1.714.043 a R$ 2.164.235',
+          'Garden de 135,6 m², 2 suítes e 1 vaga: R$ 3.075.511',
+          'Valores da tabela de vendas da RFM de novembro/2026 (atualizada em 05/11/2026), só das unidades disponíveis. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Avenida Sabiá, 685 · Moema, São Paulo',
+        infra: { piscina: 'Piscinas adulto e infantil com solarium', academia: 'Fitness', festas: 'Salão de festas', gourmet: '', kids: 'Brinquedoteca', quadra: '', portaria: 'Guarita blindada, eclusa social e espaço delivery', coworking: 'Coworking com dois ambientes' },
+        lazerGrupos: [['Térreo', ['Guarita blindada', 'Eclusa social', 'Hall social', 'Espaço delivery', 'Coworking 1 e 2']], ['Lazer', ['Piscina adulto', 'Piscina infantil', 'Solarium', 'Fitness', 'Salão de festas', 'Brinquedoteca']], ['Subsolo', ['Bicicletário', 'Garagem']]],
+        diferenciais: ['Pronto para morar', 'Em Moema Pássaros, perto do Parque Ibirapuera', 'Fechadura biométrica nos apartamentos', 'Infraestrutura para ar-condicionado na sala e nas suítes', 'Tomadas USB e previsão de automação', 'Coberturas duplex com piscina', 'Wi-Fi nas áreas sociais e gerador de conforto'],
+        creditos: [['Arquitetura', 'Vicente Montano'], ['Interiores', 'Consuelo Jorge Arquitetos'], ['Paisagismo', 'Rodrigo Oliveira'], ['Incorporação', 'RFM e JLJ Empreendimentos']],
+        plantas: [{ src: RF01 + 'planta-tipo.webp', nome: '68 m² · 2 suítes', meta: 'Tipo, finais 03 e 04, 3º ao 10º pavimento, 1 vaga' }, { src: RF01 + 'planta-tipo-integrado.webp', nome: '68 m² · 2 suítes', meta: 'Opção com varanda integrada' }, { src: RF01 + 'planta-garden-1-suite.webp', nome: 'Garden de 48 m² · 1 suíte', meta: '1º pavimento, finais 03 e 08, sem vaga' }, { src: RF01 + 'planta-garden-2-suites.webp', nome: 'Garden de 118 m² · 2 suítes', meta: '2º pavimento, finais 03 e 04, 1 vaga' }, { src: RF01 + 'planta-cobertura-inferior.webp', nome: 'Cobertura duplex de 131 m²', meta: 'Pavimento inferior (11º)' }, { src: RF01 + 'planta-cobertura-superior.webp', nome: 'Cobertura duplex de 131 m²', meta: 'Pavimento superior (12º), com piscina' }],
+        implantacao: [{ src: RF01 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Acessos, hall, coworking e delivery' }, { src: RF01 + 'implantacao-subsolo.webp', nome: 'Subsolo', meta: 'Garagem e bicicletário' }],
+        legal: 'Incorporação: RFM & AMP - JLJ - Sabiá Empreendimento Imobiliário Ltda. Projeto aprovado sob o nº 2660-21-SP-ALV; memorial de incorporação registrado sob o R-4 da matrícula 237.786 do 14º Oficial de Registro de Imóveis de São Paulo. Pela tabela da RFM de novembro de 2026, empreendimento pronto. Perspectivas e plantas ilustrativas. Disponibilidade sob consulta.',
+        torre: RF01 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_RF01,
+        fotos: [fotoRF01('fachada', 'Fachada'), fotoRF01('voo-de-passaro', 'Vista aérea'), fotoRF01('embasamento', 'Embasamento'), fotoRF01('hall-social', 'Hall social'), fotoRF01('delivery', 'Espaço delivery'), fotoRF01('coworking', 'Coworking'), fotoRF01('bicicletario', 'Bicicletário'), fotoRF01('salao-de-festas', 'Salão de festas'), fotoRF01('brinquedoteca', 'Brinquedoteca'), fotoRF01('fitness', 'Fitness'), fotoRF01('piscina', 'Piscina'), fotoRF01('living', 'Living do apartamento tipo'), fotoRF01('suite', 'Suíte master'), fotoRF01('living-garden', 'Living do garden'), fotoRF01('terraco-garden', 'Terraço do garden'), fotoRF01('garden', 'Garden'), fotoRF01('cobertura', 'Cobertura duplex'), fotoRF01('cobertura-terraco', 'Terraço da cobertura')]
+      },
+      {
+        nome: 'Edifício Jardim',
+        cidade: 'São Paulo, capital', bairro: 'Jardim América',
+        resumo: '3 e 4 suítes · 289 a 484 m²',
+        tipo: 'Apartamento', status: 'Em obras',
+        texto: 'Na Alameda Tietê, 459, na parte plana do Jardim América, a duas quadras da Rua Oscar Freire: torre única 100% residencial de altíssimo padrão, recuada da rua com amplo jardim, com apartamentos de 3 e 4 suítes e 3 a 4 vagas em três plantas (Tietê, com 4 suítes e 3 vagas; Lorena, com 3 suítes e 3 vagas; e Jardins, com 4 suítes e 4 vagas, do 13º ao 23º pavimento), penthouse no 12º andar e cobertura no 24º, 25º e 26º. No térreo, clausura e hall social, piscina coberta com raia, spa, sauna, sala de massagem, lounge, brinquedoteca e salão de festas; no 1º pavimento, piscina descoberta com solarium e fitness. Arquitetura de Vicente Montano (J–VM), interiores de Nildo José (NJ+), paisagismo de Renata Tilli e curadoria de arte da Luciana Brito Galeria. Pela tabela de novembro de 2026, a conclusão das obras está prevista para 30 de setembro de 2027.',
+        area: ['Planta Tietê: 4 suítes e 3 vagas (2º ao 10º pavimento, pares)', 'Planta Lorena: 3 suítes e 3 vagas (3º ao 11º pavimento, ímpares)', 'Planta Jardins: 4 suítes e 4 vagas, aprox. 289 m² (13º ao 23º pavimento)', 'Penthouse no 12º andar: 4 suítes e 4 vagas, aprox. 484 m²', 'Cobertura no 24º, 25º e 26º pavimentos (vendida)'],
+        tipologia: 'Apartamentos de 3 e 4 suítes, penthouse e cobertura',
+        vagas: '3 ou 4 vagas por apartamento e 5 na cobertura',
+        torres: 'Torre única 100% residencial, com térreo e 1º pavimento de lazer',
+        unidades: 'Sob consulta',
+        valores: [
+          'A partir de R$ 15.677.286',
+          'Planta Jardins, 289 m², 4 suítes e 4 vagas (20º e 21º): R$ 15.677.286 e R$ 15.990.830',
+          'Penthouse do 12º andar, 484 m², 4 suítes e 4 vagas: R$ 16.000.000',
+          'Valores da tabela de vendas da RFM de novembro/2026 (atualizada em 05/11/2026), só das unidades disponíveis. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Alameda Tietê, 459 · Jardim América, São Paulo',
+        infra: { piscina: 'Piscina coberta com raia e piscina descoberta com solarium', academia: 'Fitness', festas: 'Salão de festas e lounge', gourmet: '', kids: 'Brinquedoteca', quadra: '', portaria: 'Portaria, clausura social, central delivery e sala de motorista', coworking: '' },
+        lazerGrupos: [['Térreo', ['Clausura social', 'Hall social', 'Piscina coberta com raia', 'Spa', 'Sauna', 'Sala de massagem', 'Brinquedoteca', 'Lounge', 'Salão de festas', 'Central delivery', 'Sala de motorista']], ['1º pavimento', ['Piscina descoberta', 'Solarium', 'Fitness']]],
+        diferenciais: ['Torre única 100% residencial, recuada com amplo jardim', 'A duas quadras da Rua Oscar Freire', 'Laje plana, sem vigas, na sala e nos terraços', 'Jardineiras privativas com irrigação automática', 'Elevadores sociais com biometria ou senha', 'Gerador full para o prédio e as unidades', 'Curadoria de arte da Luciana Brito Galeria', 'Possibilidade de personalização dos apartamentos'],
+        creditos: [['Arquitetura', 'Vicente Montano, J–VM Arquitetura'], ['Interiores', 'Nildo José, NJ+ Arquitetura'], ['Paisagismo', 'Renata Tilli Paisagismo'], ['Curadoria de arte', 'Luciana Brito Galeria'], ['Luminotécnica', 'Foco Luz & Desenho'], ['Incorporação e construção', 'RFM'], ['Incorporação e arquitetura', 'J–VM']],
+        plantas: [{ src: RF02 + 'planta-tiete.webp', nome: 'Planta Tietê · 4 suítes', meta: '3 vagas, opção com living ampliado, 2º ao 10º pavimento (pares)' }, { src: RF02 + 'planta-lorena.webp', nome: 'Planta Lorena · 3 suítes', meta: '3 vagas, opção com living ampliado, 3º ao 11º pavimento (ímpares)' }, { src: RF02 + 'planta-jardins.webp', nome: 'Planta Jardins · 4 suítes', meta: '4 vagas, opção com living ampliado, 13º ao 23º pavimento' }],
+        implantacao: [{ src: RF02 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Piscina coberta, spa, salão de festas e acessos' }, { src: RF02 + 'implantacao-1-pavimento.webp', nome: '1º pavimento', meta: 'Piscina descoberta, solarium e fitness' }],
+        legal: 'Incorporação: RFM-E & J-VM Tietê Empreendimento Imobiliário Ltda. Projeto aprovado sob o nº 26152-23-SP-ALV; memorial de incorporação registrado sob o R-24 da matrícula 19.970 do 13º Oficial de Registro de Imóveis de São Paulo. Pela tabela de novembro de 2026, conclusão das obras prevista para 30/09/2027. Imagens preliminares, sujeitas a alteração. Disponibilidade sob consulta.',
+        torre: RF02 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_RF02,
+        fotos: [fotoRF02('fachada', 'Fachada', true), fotoRF02('fachada-noite', 'Fachada ao anoitecer', true), fotoRF02('fachada-detalhe', 'Detalhe da fachada', true), fotoRF02('acesso', 'Acesso'), fotoRF02('embasamento', 'Embasamento'), fotoRF02('clausura-social', 'Clausura social', true), fotoRF02('hall-social', 'Hall social', true), fotoRF02('lounge', 'Lounge', true), fotoRF02('salao-de-festas', 'Salão de festas'), fotoRF02('brinquedoteca', 'Brinquedoteca', true), fotoRF02('piscina-coberta', 'Piscina coberta com raia', true), fotoRF02('spa', 'Spa'), fotoRF02('sauna', 'Sauna'), fotoRF02('sala-de-massagem', 'Sala de massagem'), fotoRF02('piscina-descoberta', 'Piscina descoberta'), fotoRF02('fitness', 'Fitness'), fotoRF02('living-1', 'Living'), fotoRF02('cozinha-1', 'Cozinha'), fotoRF02('suite-1', 'Suíte master'), fotoRF02('living-2', 'Living de outra planta'), fotoRF02('suite-2', 'Suíte master de outra planta'), fotoRF02('living-3', 'Living da planta Jardins')]
+      },
+      {
+        nome: 'Franca 1055',
+        cidade: 'São Paulo, capital', bairro: 'Jardim Paulista',
+        resumo: '4 e 5 suítes · 423 a 1.012 m²',
+        tipo: 'Apartamento', status: 'Em obras',
+        texto: 'Na Alameda Franca, 1055, no Jardim Paulista, num terreno único de mais de 3.500 m²: duas torres de um apartamento por andar, assinadas por Arthur Casas na arquitetura e nos interiores. A Torre Jacarandá tem 21 unidades de 425 m² com 4 suítes e 4 vagas e cobertura duplex de 820 m² com 6 vagas; a Torre Ipê, voltada para a Rua Augusta, tem 25 unidades de 522 m² com 5 suítes e 5 vagas e cobertura duplex de 1.010 m² com 7 vagas. Todos os apartamentos têm office e depósito exclusivos. O lazer tem quadra de tênis de saibro coberta em padrão oficial, piscinas coberta (com raia de 25 m, aquecida), descoberta e infantil, spa de padrão internacional da Waterdesign (sauna seca e úmida, hidromassagem, tanque de flutuação, caldário e frigidário), mais de 300 m² de fitness com sala de pilates, salão de festas, brinquedoteca, playground e pet place, com 2.300 m² de paisagismo de Cardim e Rodrigo Oliveira. Obras iniciadas em julho de 2025; pela tabela de novembro de 2026, conclusão prevista para dezembro de 2028.',
+        area: ['Torre Jacarandá: aprox. 423 a 427 m², 4 suítes, 4 vagas', 'Torre Jacarandá: cobertura duplex de aprox. 821 m², 6 vagas (vendida)', 'Torre Ipê: aprox. 519 a 526 m², 5 suítes, 5 vagas', 'Torre Ipê: cobertura duplex de aprox. 1.012 m², 7 vagas (vendida)', 'Office exclusivo de 12 a 17 m² incluído na área de cada unidade'],
+        tipologia: 'Apartamentos de 4 e 5 suítes, um por andar, e coberturas duplex',
+        vagas: '4 vagas (Jacarandá) e 5 vagas (Ipê) determinadas; 6 e 7 nas coberturas; 10 vagas de visitante',
+        torres: '2 torres (Jacarandá e Ipê), com 2 elevadores sociais e 1 de serviço cada',
+        unidades: '46 apartamentos (21 na Torre Jacarandá e 25 na Torre Ipê)',
+        valores: [
+          'A partir de R$ 18.339.320',
+          'Torre Jacarandá, 423 a 427 m², 4 suítes e 4 vagas: de R$ 18.339.320 a R$ 23.092.854',
+          'Torre Ipê, 519 a 526 m², 5 suítes e 5 vagas: de R$ 21.264.114 a R$ 34.918.857',
+          'Valores da tabela de vendas da RFM de novembro/2026 (atualizada em 05/11/2026), só das unidades disponíveis. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Alameda Franca, 1055 · Jardim Paulista, São Paulo',
+        infra: { piscina: 'Piscina coberta aquecida com raia de 25 m, piscina descoberta e piscina infantil', academia: 'Mais de 300 m² de fitness (Technogym), sala de pilates e sala de yoga', festas: 'Salão de festas de 158 m²', gourmet: '', kids: 'Brinquedoteca e playground', quadra: 'Quadra de tênis de saibro coberta, padrão oficial', portaria: 'Portaria blindada, clausura, concierge, central delivery e sala para motoristas', coworking: '' },
+        lazerGrupos: [['Térreo', ['Lobby e concierge', 'Spa', 'Saunas seca e úmida', 'Sala de massagem', 'Salão de festas', 'Brinquedoteca', 'Playground', 'Pet place', 'Central delivery']], ['Pavimentos de lazer', ['Fitness', 'Sala de pilates', 'Sala de yoga', 'Piscina coberta com raia de 25 m', 'Piscina descoberta', 'Piscina infantil', 'Solarium']], ['4º subsolo', ['Quadra de tênis de saibro coberta', 'Lounge da quadra', 'Vestiários']]],
+        diferenciais: ['Um apartamento por andar', 'Quadra de tênis de saibro coberta, em padrão oficial', 'Spa de padrão internacional da Waterdesign', 'Office e depósito exclusivos em cada apartamento', '2.300 m² de paisagismo', 'Arquitetura e interiores de Arthur Casas', '1 ponto de recarga para carro elétrico por apartamento'],
+        creditos: [['Arquitetura e interiores', 'Studio Arthur Casas'], ['Paisagismo', 'Cardim e Rodrigo Oliveira'], ['Spa', 'Waterdesign'], ['Incorporação e construção', 'RFM']],
+        plantas: [{ src: RF03 + 'planta-jacaranda.webp', nome: '425 m² · 4 suítes', meta: 'Torre Jacarandá, 4 vagas, office e depósito exclusivos' }, { src: RF03 + 'planta-ipe.webp', nome: '523 m² · 5 suítes', meta: 'Torre Ipê, 5 vagas, office e depósito exclusivos' }],
+        implantacao: [{ src: RF03 + 'implantacao-1.webp', nome: 'Térreo', meta: 'Lobby, concierge, spa e acessos' }, { src: RF03 + 'implantacao-2.webp', nome: '1º pavimento', meta: 'Fitness' }, { src: RF03 + 'implantacao-3.webp', nome: '2º pavimento', meta: 'Fitness e lazer' }, { src: RF03 + 'implantacao-4.webp', nome: '3º pavimento', meta: 'Piscina descoberta' }],
+        legal: 'Incorporação e construção: RFM. Terreno de 3.526,10 m². Obras iniciadas em julho de 2025; pela tabela de novembro de 2026, conclusão prevista para dezembro de 2028. As áreas de jardineiras, hall social, office e depósito estão contempladas na área privativa. Imagens preliminares, sujeitas a alteração. Disponibilidade sob consulta.',
+        torre: RF03 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_RF03,
+        fotos: [fotoRF03('fachada', 'Fachada', true), fotoRF03('embasamento', 'Embasamento, projeto do Studio Arthur Casas'), fotoRF03('paisagismo', '2.300 m² de paisagismo'), fotoRF03('lobby', 'Lobby'), fotoRF03('hall-social', 'Hall do subsolo'), fotoRF03('spa', 'Spa da Waterdesign'), fotoRF03('piscina-coberta', 'Piscina coberta'), fotoRF03('piscina-descoberta', 'Piscina descoberta'), fotoRF03('piscina-infantil', 'Piscina infantil'), fotoRF03('academia', 'Fitness'), fotoRF03('sala-de-pilates', 'Sala de pilates'), fotoRF03('quadra-de-tenis', 'Quadra de tênis de saibro coberta'), fotoRF03('lounge-quadra', 'Lounge da quadra de tênis'), fotoRF03('salao-de-festas', 'Salão de festas'), fotoRF03('brinquedoteca', 'Brinquedoteca'), fotoRF03('living-jacaranda', 'Living, Torre Jacarandá'), fotoRF03('cozinha-jacaranda', 'Cozinha, Torre Jacarandá'), fotoRF03('suite-jacaranda', 'Suíte master'), fotoRF03('office', 'Office exclusivo'), fotoRF03('living-ipe', 'Living, Torre Ipê'), fotoRF03('cozinha-ipe', 'Cozinha, Torre Ipê', true), fotoRF03('rooftop-cobertura', 'Rooftop da cobertura duplex')]
+      },
+      {
+        nome: 'Hélio 454',
+        cidade: 'São Paulo, capital', bairro: 'Vila Nova Conceição',
+        resumo: 'Um por andar · 256 e 491 m²',
+        tipo: 'Apartamento', status: 'Em obras',
+        texto: 'Na Avenida Hélio Pellegrino, 454, na Vila Nova Conceição: torre única de altíssimo padrão com apenas 8 unidades, uma por andar, de 256 a 258 m² e duplex de 491 m². O projeto de arquitetura é do Architecture Office (antigo Triptyque), os interiores de João Armentano e o paisagismo de Cardim. São 12 pavimentos: subsolo, térreo, um pavimento de lazer e lofts, 8 residenciais e um técnico. O lazer tem lobby, salão de festas, brinquedoteca, fitness, piscina, sauna e sala de massagem, e cada apartamento tem office e box para bicicleta no subsolo. Incorporação da RFM com Koema e Canvas e construção da RFM. Pelo tabelão da RFM, entrega prevista para novembro de 2026.',
+        area: ['Apartamentos de aprox. 256 a 258 m², 3 vagas', 'Duplex de aprox. 491 m², 4 vagas'],
+        tipologia: 'Apartamentos de um por andar e duplex',
+        vagas: '3 vagas (apartamentos) e 4 vagas (duplex)',
+        torres: 'Torre única: subsolo, térreo, pavimento de lazer e lofts, 8 pavimentos residenciais e pavimento técnico',
+        unidades: '8 unidades, uma por andar',
+        valores: [
+          'A partir de R$ 9.569.547',
+          '256 a 258 m², 3 vagas: de R$ 9.569.547 a R$ 10.202.060',
+          'Duplex de 491 m², 4 vagas: R$ 22.308.379',
+          'Valores da tabela de vendas da RFM de novembro/2026 (atualizada em 05/11/2026), só das unidades disponíveis. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Avenida Hélio Pellegrino, 454 · Vila Nova Conceição, São Paulo',
+        infra: { piscina: 'Piscina', academia: 'Fitness', festas: 'Salão de festas', gourmet: '', kids: 'Brinquedoteca', quadra: '', portaria: 'Lobby', coworking: '' },
+        lazerGrupos: [['Térreo e lazer', ['Lobby', 'Salão de festas', 'Brinquedoteca', 'Fitness', 'Piscina', 'Sauna', 'Sala de massagem']], ['Subsolo', ['Garagem', 'Box para bicicleta de cada unidade']]],
+        diferenciais: ['Apenas 8 unidades, uma por andar', 'Office privativo incluído na unidade', 'Duplex com terraço gourmet', 'Arquitetura do Architecture Office (antigo Triptyque)', 'Interiores de João Armentano e paisagismo de Cardim'],
+        creditos: [['Arquitetura', 'Architecture Office (antigo Triptyque)'], ['Interiores', 'João Armentano'], ['Paisagismo', 'Cardim'], ['Incorporação', 'RFM Incorporadora, Koema e Canvas'], ['Construção', 'RFM']],
+        plantas: [{ src: RF04 + 'planta-tipo-ampliado.webp', nome: 'Apartamento tipo', meta: 'Opção com living ampliado' }, { src: RF04 + 'planta-duplex-inferior.webp', nome: 'Duplex de 491 m²', meta: 'Pavimento inferior' }, { src: RF04 + 'planta-loft-inferior.webp', nome: 'Loft', meta: 'Pavimento inferior' }, { src: RF04 + 'planta-loft-superior.webp', nome: 'Loft', meta: 'Pavimento superior' }],
+        implantacao: [],
+        legal: 'Incorporação: RFM Incorporadora, Koema e Canvas; construção: RFM. Memorial de incorporação registrado sob o R.18 (05/04/2024) da matrícula 52.250 do 14º Cartório de Registro de Imóveis de São Paulo. A área do office e a do box para bicicleta no subsolo estão incluídas na área privativa. Pelo tabelão da RFM, entrega prevista para novembro de 2026. Perspectivas ilustrativas. Disponibilidade sob consulta.',
+        torre: RF04 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_RF04,
+        fotos: [fotoRF04('fachada', 'Fachada'), fotoRF04('fachada-lateral', 'Fachada lateral'), fotoRF04('fachada-aereo', 'Vista aérea'), fotoRF04('embasamento', 'Embasamento'), fotoRF04('lobby', 'Lobby'), fotoRF04('salao-de-festas', 'Salão de festas'), fotoRF04('brinquedoteca', 'Brinquedoteca'), fotoRF04('academia', 'Fitness'), fotoRF04('piscina', 'Piscina'), fotoRF04('sauna', 'Sauna'), fotoRF04('sala-de-massagem', 'Sala de massagem'), fotoRF04('office', 'Office'), fotoRF04('living-ampliado', 'Living ampliado'), fotoRF04('cozinha-integrada', 'Cozinha integrada ao living'), fotoRF04('suite-master', 'Suíte master'), fotoRF04('living-duplex', 'Living do duplex'), fotoRF04('terraco-gourmet-duplex', 'Terraço gourmet do duplex'), fotoRF04('garden', 'Área externa do garden'), fotoRF04('subsolo', 'Subsolo')]
+      },
+      {
+        nome: 'Janô',
+        cidade: 'São Paulo, capital', bairro: 'Itaim Bibi',
+        resumo: '2 suítes · 143 a 253 m²',
+        tipo: 'Apartamento', status: 'Lançamento',
+        texto: 'Na Rua Bandeira Paulista, 669, esquina com a Rua Joaquim Floriano, no Itaim Bibi: torre de quatro apartamentos por andar, todos com 2 suítes, office e depósito exclusivos. São apartamentos tipo de cerca de 150 m² com 2 vagas, gardens de 191 e 242 m² com 2 ou 3 vagas, duplex de 185 m² com pé-direito duplo no living e coberturas duplex de 234 e 246 m² com 3 vagas. O lazer, com parte no 12º pavimento, tem piscina de 25 m, spa completo (saunas úmida e seca, sala de massagem, banheira de água fria, hidromassagem e área de descanso), academia com studio de pilates e sala de yoga, salão de festas com terraço gourmet, brinquedoteca e playground, pet place, espaço beauty e espaço delivery. Arquitetura da Zien, interiores de Dado Castello Branco e paisagismo de Roberto Riscala. Pela tabela de novembro de 2026, a conclusão das obras está prevista para novembro de 2029.',
+        area: ['Tipo (simplex): aprox. 143 a 156 m², 2 suítes, 2 vagas', 'Garden simplex: aprox. 200 a 253 m², 2 suítes, 2 ou 3 vagas', 'Duplex com pé-direito duplo no living: aprox. 183 a 195 m², 2 suítes, 2 vagas', 'Garden duplex e cobertura duplex: aprox. 234 a 253 m², 2 suítes, 3 vagas'],
+        tipologia: 'Apartamentos de 2 suítes, simplex, duplex e gardens',
+        vagas: '2 vagas (tipo e duplex) e 2 ou 3 vagas (gardens e coberturas)',
+        torres: 'Torre única com 4 subsolos de garagem, 4 apartamentos por andar e lazer no térreo e no 12º pavimento',
+        unidades: 'Sob consulta',
+        valores: [
+          'A partir de R$ 4.988.055',
+          'Simplex de 143 a 156 m², 2 suítes e 2 vagas: de R$ 4.988.055 a R$ 6.054.787',
+          'Garden simplex de 202 a 253 m², 2 suítes, 2 ou 3 vagas: de R$ 6.384.296 a R$ 7.854.723',
+          'Duplex de 183 a 195 m², 2 suítes e 2 vagas: de R$ 7.154.667 a R$ 8.499.735',
+          'Garden duplex de 244 e 253 m², 2 suítes e 3 vagas: R$ 9.741.826 e R$ 10.150.983',
+          'Valores da tabela de vendas da RFM de novembro/2026 (atualizada em 05/11/2026), só das unidades disponíveis. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Bandeira Paulista, 669 · Itaim Bibi, São Paulo',
+        infra: { piscina: 'Piscina de 25 m', academia: 'Academia completa com studio de pilates e sala de yoga', festas: 'Salão de festas', gourmet: 'Terraço gourmet com churrasqueira junto ao salão de festas', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria blindada, clausura social e espaço delivery com armários', coworking: '' },
+        lazerGrupos: [['Térreo', ['Portaria', 'Clausura social', 'Espaço delivery', 'Lobby residencial', 'Salão de festas', 'Terraço do salão com churrasqueira', 'Brinquedoteca', 'Playground', 'Pet place', 'Academia', 'Terraço da academia']], ['12º pavimento', ['Piscina com raia de 25 m', 'Wellness', 'Sauna seca', 'Sauna úmida', 'Sala de yoga', 'Studio de pilates']]],
+        diferenciais: ['Office e depósito exclusivos', 'Duplex e coberturas com pé-direito duplo no living', 'Spa completo com banheira de água fria e hidromassagem', 'Piscina de 25 m', '2 elevadores sociais e 1 de serviço', 'Infraestrutura para carros elétricos', 'Áreas comuns com curadoria de mobiliário de Dado Castello Branco'],
+        creditos: [['Arquitetura', 'Zien Arquitetura'], ['Interiores', 'Dado Castello Branco'], ['Paisagismo', 'Roberto Riscala'], ['Realização', 'RFM']],
+        plantas: [{ src: RF05 + 'planta-tipo-1.webp', nome: 'Tipo · 2 suítes', meta: 'Aprox. 150 m², 2 vagas' }, { src: RF05 + 'planta-tipo-2.webp', nome: 'Tipo · 2 suítes', meta: 'Opção de planta' }, { src: RF05 + 'planta-duplex-1.webp', nome: 'Duplex · pavimento inferior', meta: 'Pé-direito duplo no living' }, { src: RF05 + 'planta-duplex-2.webp', nome: 'Duplex · pavimento superior', meta: '2 suítes' }, { src: RF05 + 'planta-duplex-3.webp', nome: 'Duplex · pavimento inferior', meta: 'Opção de planta' }, { src: RF05 + 'planta-duplex-4.webp', nome: 'Duplex · pavimento superior', meta: 'Opção de planta' }],
+        implantacao: [{ src: RF05 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Acessos, salão de festas, brinquedoteca e academia' }, { src: RF05 + 'implantacao-office.webp', nome: 'Offices', meta: 'Pavimento dos offices' }, { src: RF05 + 'implantacao-lazer.webp', nome: '12º pavimento', meta: 'Piscina, wellness, saunas, yoga e pilates' }],
+        legal: 'Realização: RFM. Pela tabela de novembro de 2026, conclusão das obras prevista para novembro de 2029, com chaves em dezembro de 2029. As áreas de jardineiras, hall social, office e depósitos estão contempladas na área privativa. Perspectivas artísticas, sujeitas a alteração. Disponibilidade sob consulta.',
+        torre: RF05 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_RF05,
+        fotos: [fotoRF05('fachada', 'Fachada', true), fotoRF05('fachada-noite', 'Fachada ao entardecer'), fotoRF05('embasamento', 'Embasamento'), fotoRF05('lobby', 'Lobby'), fotoRF05('academia', 'Academia'), fotoRF05('salao-de-festas', 'Salão de festas'), fotoRF05('salao-de-festas-2', 'Salão de festas'), fotoRF05('brinquedoteca', 'Brinquedoteca'), fotoRF05('office', 'Office'), fotoRF05('piscina', 'Piscina de 25 m'), fotoRF05('wellness', 'Wellness'), fotoRF05('living-duplex', 'Living do duplex'), fotoRF05('living-duplex-2', 'Living e jantar do duplex'), fotoRF05('living-duplex-3', 'Duplex visto do mezanino'), fotoRF05('suite', 'Suíte'), fotoRF05('vista', 'Vista do Itaim')]
+      },
+      {
+        nome: 'Kiná Alto de Pinheiros',
+        cidade: 'São Paulo, capital', bairro: 'Alto de Pinheiros',
+        resumo: '8 casas · 4 suítes · 569 a 978 m²',
+        tipo: 'Casa', status: 'Pronto para morar',
+        texto: 'Na Rua Orobó, 700, esquina com a Avenida São Gualter, no Alto de Pinheiros: condomínio fechado de alto padrão com apenas 8 casas de 569 a 978 m², com 4 suítes e 4 vagas, amplo jardim com piscina privativa, depósito e elevador com acesso até a cobertura, onde fica um rooftop. As plantas são flexíveis: a cozinha pode ser integrada às salas e à área externa, e a área íntima pode ter 3 ou 4 suítes, com sala e copa íntimas. Arquitetura do Perkins&Will, interiores do Triplex e paisagismo de Rodrigo Oliveira, com árvores nativas e frutíferas. Incorporação e construção da RFM. Pela tabela de novembro de 2026, está pronto.',
+        area: ['Casas de aprox. 569 a 978 m², 4 suítes, 4 vagas', 'Casa 02 disponível: aprox. 803 m², 4 vagas (tabela de novembro/2026)'],
+        tipologia: 'Casas em condomínio fechado, com jardim, piscina privativa e rooftop',
+        vagas: '4 vagas por casa e vaga para visitante',
+        torres: '8 casas em condomínio fechado, com subsolo de garagem',
+        unidades: '8 casas',
+        valores: [
+          'A partir de R$ 17.313.004',
+          'Casa 02, 803 m² e 4 vagas: R$ 17.313.004',
+          'Valores da tabela de vendas da RFM de novembro/2026 (atualizada em 05/11/2026), só das unidades disponíveis. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Orobó, 700 · Alto de Pinheiros, São Paulo',
+        infra: { piscina: 'Piscina privativa em cada casa', academia: '', festas: '', gourmet: 'Rooftop em cada casa', kids: '', quadra: '', portaria: 'Clausura de pedestres e pulmão de segurança nos acessos de veículos', coworking: '' },
+        lazerGrupos: [['Em cada casa', ['Amplo jardim com piscina privativa', 'Rooftop', 'Elevador até a cobertura', 'Depósito']]],
+        diferenciais: ['Apenas 8 casas em condomínio fechado', 'Piscina privativa e amplo jardim', 'Casas entregues com elevador até a cobertura', 'Tratamento acústico nas instalações hidráulicas', 'Infraestrutura para ar-condicionado e para carros elétricos', 'Gerador full para todo o condomínio e CFTV', 'Possibilidade de personalização'],
+        creditos: [['Arquitetura', 'Perkins&Will'], ['Interiores', 'Triplex'], ['Paisagismo', 'Rodrigo Oliveira'], ['Incorporação e construção', 'RFM']],
+        plantas: [{ src: RF06 + 'planta-casa-2-terreo.webp', nome: 'Casa 2 · térreo', meta: 'Salas, cozinha, jardim e piscina' }, { src: RF06 + 'planta-casa-2-1-pavimento.webp', nome: 'Casa 2 · 1º pavimento', meta: 'Área íntima' }, { src: RF06 + 'planta-casa-2-2-pavimento.webp', nome: 'Casa 2 · 2º pavimento', meta: 'Rooftop' }, { src: RF06 + 'planta-casa-2-subsolo.webp', nome: 'Casa 2 · subsolo', meta: 'Garagem' }, { src: RF06 + 'planta-casa-6-1-pavimento.webp', nome: 'Casa 6 · 1º pavimento', meta: 'Área íntima' }, { src: RF06 + 'planta-casa-6-2-pavimento.webp', nome: 'Casa 6 · 2º pavimento', meta: 'Rooftop' }],
+        implantacao: [{ src: RF06 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'As 8 casas e os jardins' }, { src: RF06 + 'implantacao-subsolo.webp', nome: 'Subsolo', meta: 'Garagem' }, { src: RF06 + 'implantacao-1-pavimento.webp', nome: '1º pavimento', meta: 'Áreas íntimas' }, { src: RF06 + 'implantacao-2-pavimento.webp', nome: '2º pavimento', meta: 'Rooftops' }],
+        legal: 'Incorporadora responsável: RFM I 01 Empreendimento Imobiliário Ltda. Alvará de aprovação e execução nº 15033-22-SP-ALV (24/12/2022). Pela tabela de novembro de 2026, empreendimento pronto. Imagens preliminares, sujeitas a mudanças. Disponibilidade sob consulta.',
+        torre: RF06 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_RF06,
+        fotos: [fotoRF06('fachada', 'Fachada'), fotoRF06('voo-de-passaro', 'Vista aérea'), fotoRF06('fachada-detalhe', 'Detalhe da fachada'), fotoRF06('piscina-e-jardim', 'Piscina e jardim'), fotoRF06('piscina-casa', 'Piscina da casa 5'), fotoRF06('living', 'Living'), fotoRF06('living-casa', 'Living da casa 5'), fotoRF06('living-detalhe', 'Living e jardim'), fotoRF06('cozinha', 'Cozinha da casa 7'), fotoRF06('suite-master', 'Suíte master'), fotoRF06('suite', 'Suíte'), fotoRF06('rooftop', 'Rooftop da casa 7'), fotoRF06('subsolo', 'Subsolo')]
+      },
+      {
+        nome: 'Oscar 900',
+        cidade: 'São Paulo, capital', bairro: 'Jardim Paulista',
+        resumo: '3 suítes, duplex e smarts · 25 a 503 m²',
+        tipo: 'Apartamento', status: 'Em obras',
+        texto: 'Na esquina da Rua Oscar Freire com a Rua Bela Cintra, no Jardim Paulista, o marco zero dos Jardins: torre de altíssimo padrão com 3 subsolos, 26 pavimentos e ático, com 13 apartamentos tipo de 237 m² com 3 suítes e 3 vagas, 1 duplex de 383 m² e 1 cobertura triplex com 4 suítes e 4 vagas, além de 40 studios (smarts) do 4º ao 7º pavimento, com acesso independente pela Rua Bela Cintra. O lazer, no 8º pavimento, tem salão de festas, gourmet, brinquedoteca, academia e piscina descoberta. As áreas comuns são entregues equipadas e decoradas, com obras da artista Julia Kater nos halls. Arquitetura de AMZ com Ricardo Hering e Gabriela Coelho, interiores de Anastassiadis Arquitetos e paisagismo de Orsini. Pela tabela de novembro de 2026, conclusão das obras prevista para 28 de fevereiro de 2027.',
+        area: ['Tipo: aprox. 237 m², 3 suítes, 3 vagas', 'Duplex (22º e 23º pavimentos): aprox. 383 m², 4 vagas', 'Cobertura triplex: aprox. 503 a 514 m², 4 suítes, 4 vagas', 'Smarts (studios): aprox. 25 a 39 m², sem vaga'],
+        tipologia: 'Apartamentos de 3 suítes, duplex, triplex e smarts',
+        vagas: '3 vagas determinadas no tipo e 4 no duplex e na cobertura',
+        torres: 'Torre única: 3 subsolos, 26 pavimentos e ático',
+        unidades: '13 apartamentos tipo, 1 duplex, 1 triplex e 40 studios',
+        valores: [
+          'A partir de R$ 1.127.825',
+          'Smarts de 28 a 31 m² (4º ao 7º pavimento): de R$ 1.127.825 a R$ 1.343.360',
+          'Tipo de 237 m², 3 suítes e 3 vagas (9º e 16º): R$ 11.601.367 e R$ 12.610.182',
+          'Duplex de 383 m² (22º e 23º), 4 vagas: R$ 21.689.512',
+          'Valores da tabela de vendas da RFM de novembro/2026 (atualizada em 05/11/2026), só das unidades disponíveis. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Oscar Freire, 916 (residencial) e Rua Bela Cintra, 2108 (studios) · Jardim Paulista, São Paulo',
+        infra: { piscina: 'Piscina descoberta', academia: 'Academia equipada (Life Fitness)', festas: 'Salão de festas', gourmet: 'Gourmet', kids: 'Brinquedoteca', quadra: '', portaria: 'Portaria blindada, clausura e espaço delivery', coworking: '' },
+        lazerGrupos: [['Térreo', ['Entrada residencial', 'Hall social', 'Entrada dos studios', 'Academia e área social dos studios']], ['8º pavimento', ['Salão de festas', 'Gourmet', 'Brinquedoteca', 'Academia', 'Piscina descoberta']]],
+        diferenciais: ['Na esquina da Oscar Freire com a Bela Cintra', 'Acesso dos studios independente do residencial', 'Gerador full para as unidades residenciais', '1 ponto de recarga para carro elétrico por apartamento', 'Venezianas automatizadas nas suítes', 'Obras de Julia Kater nos halls', 'Possibilidade de personalização'],
+        creditos: [['Arquitetura', 'AMZ Arquitetos, Ricardo Hering e Gabriela Coelho'], ['Interiores', 'Anastassiadis Arquitetos'], ['Paisagismo', 'Orsini Paisagismo'], ['Incorporação', 'RFM Incorporadora e Canvas (RKG)'], ['Construção', 'RFM Construtora']],
+        plantas: [{ src: RF07 + 'planta-tipo.webp', nome: '237 m² · 3 suítes', meta: 'Planta tipo, 3 vagas' }, { src: RF07 + 'planta-tipo-ampliada.webp', nome: '237 m² · 3 suítes', meta: 'Planta tipo ampliada' }, { src: RF07 + 'planta-triplex-inferior.webp', nome: 'Triplex · pavimento inferior', meta: '4 suítes, 4 vagas' }, { src: RF07 + 'planta-triplex-superior.webp', nome: 'Triplex · pavimento superior', meta: '4 suítes, 4 vagas' }, { src: RF07 + 'planta-triplex-rooftop.webp', nome: 'Triplex · rooftop', meta: 'Com piscina' }],
+        implantacao: [{ src: RF07 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Entradas do residencial e dos studios' }, { src: RF07 + 'implantacao-studios.webp', nome: '4º ao 7º pavimento', meta: 'Studios' }, { src: RF07 + 'implantacao-8-pavimento.webp', nome: '8º pavimento', meta: 'Salão de festas, gourmet, brinquedoteca, academia e piscina' }],
+        legal: 'Incorporação: RFM & Canvas - OF900 Empreendimento Imobiliário Ltda. Projeto aprovado sob o nº 21185-22-SP-ALV; memorial de incorporação registrado sob o R-4 da matrícula 111.873 do 13º Oficial de Registro de Imóveis de São Paulo. Pela tabela de novembro de 2026, conclusão das obras prevista para 28/02/2027. Imagens preliminares, meramente ilustrativas. Disponibilidade sob consulta.',
+        torre: RF07 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_RF07,
+        fotos: [fotoRF07('fachada', 'Fachada', true), fotoRF07('embasamento', 'Embasamento'), fotoRF07('lobby', 'Lobby'), fotoRF07('salao-de-festas', 'Salão de festas'), fotoRF07('brinquedoteca', 'Brinquedoteca'), fotoRF07('academia', 'Academia'), fotoRF07('piscina', 'Piscina'), fotoRF07('living-tipo', 'Living do apartamento tipo'), fotoRF07('cozinha-tipo', 'Cozinha do apartamento tipo'), fotoRF07('suite-master-tipo', 'Suíte master do apartamento tipo'), fotoRF07('suite-tipo', 'Suíte', true), fotoRF07('cobertura-living', 'Cobertura triplex'), fotoRF07('cobertura-rooftop', 'Rooftop da cobertura triplex')]
+      },
+      {
+        nome: 'Plenitude Melo Alves',
+        cidade: 'São Paulo, capital', bairro: 'Jardim Paulista',
+        resumo: '4 suítes · 529 a 1.561 m²',
+        tipo: 'Apartamento', status: 'Lançamento',
+        texto: 'Na Rua Doutor Melo Alves, 555, nos Jardins, num terreno de 3.039 m²: torre única de 44 pavimentos com arquitetura e interiores de Marcio Kogan (Studio MK27), paisagismo de Rodrigo Oliveira, spa da Water Design e obra de Jean-Michel Othoniel na curadoria de arte. São 37 residências de 4 e 5 suítes: apartamentos de cerca de 530 m² com sala voltada para a Rua Melo Alves (4º ao 21º pavimento) ou para o Jardim Paulista (23º ao 37º), garden de 510 m² com 970 m² de jardim, 2 duplex de cerca de 1.035 m² e cobertura triplex de cerca de 1.560 m². No térreo ficam o hall social, o salão de festas com show kitchen, salão de beleza, brinquedoteca, playground, piscina coberta e aquecida de 25 m, saunas seca e úmida, tanque de flutuação, tanque de água fria, hidromassagem e sala de massagem; no 22º pavimento, academia, studio de pilates e studio bike. Há ainda 45 offices de 20 a 40 m², com acesso independente. Realização de Living, RFM e Kopstein. Pela tabela de novembro de 2026, conclusão das obras prevista para maio de 2030.',
+        area: ['Tipo A (sala para a Rua Melo Alves): aprox. 529 a 534 m², 4 suítes, 5 vagas', 'Tipo B (sala para o Jardim Paulista): aprox. 529 a 580 m², 4 suítes, 5 vagas', 'Garden: aprox. 1.460 m² com o jardim, 6 vagas (vendido)', 'Duplex: aprox. 1.027 a 1.036 m², 7 vagas', 'Cobertura triplex: aprox. 1.561 m², 8 vagas (vendida)'],
+        tipologia: 'Apartamentos de 4 suítes, garden, duplex e cobertura triplex',
+        vagas: '5 vagas determinadas nos tipos, 7 nos duplex e 8 na cobertura; 18 vagas de visitante',
+        torres: 'Torre única: 4 subsolos, térreo de lazer, 2 pavimentos de offices, garden, tipos, lazer no 22º, duplex e triplex',
+        unidades: '37 residências e 45 offices',
+        valores: [
+          'A partir de R$ 22.846.316',
+          '529 a 535 m², 4 suítes e 5 vagas: de R$ 22.846.316 a R$ 37.611.590',
+          'Duplex de 1.036 m², 4 suítes e 7 vagas: R$ 89.520.667',
+          'Valores da tabela de vendas da RFM de novembro/2026 (atualizada em 05/11/2026), só das unidades disponíveis. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Doutor Melo Alves, 555 · Jardim Paulista, São Paulo',
+        infra: { piscina: 'Piscina coberta e aquecida com raia de 25 m', academia: 'Academia, studio de pilates e studio bike no 22º pavimento', festas: 'Salão de festas com show kitchen, para 85 pessoas', gourmet: 'Área gourmet integrada ao salão', kids: 'Brinquedoteca e playground', quadra: '', portaria: 'Portaria blindada, clausura, sala para motoristas e espaço delivery', coworking: '' },
+        lazerGrupos: [['Térreo', ['Hall social', 'Salão de festas com show kitchen', 'Salão de beleza', 'Brinquedoteca', 'Playground', 'Piscina coberta de 25 m', 'Sauna seca', 'Sauna úmida', 'Tanque de flutuação', 'Tanque de água fria', 'Hidromassagem', 'Sala de massagem', 'Pet place junto ao bosque']], ['22º pavimento', ['Academia', 'Studio de pilates', 'Studio bike']]],
+        diferenciais: ['Arquitetura e interiores de Marcio Kogan (Studio MK27)', 'Obra de Jean-Michel Othoniel na curadoria de arte', 'Spa da Water Design com tanque de flutuação', 'Jardins nas varandas', 'Garden com 970 m² de jardim', 'Gerador full e 1 ponto de recarga por apartamento', 'Offices com acesso independente'],
+        creditos: [['Arquitetura e interiores', 'Marcio Kogan (Studio MK27)'], ['Paisagismo', 'Rodrigo Oliveira'], ['Spa', 'Water Design'], ['Curadoria de arte', 'Obra de Jean-Michel Othoniel'], ['Realização', 'Living, RFM e Kopstein']],
+        plantas: [{ src: RF08 + 'planta-tipo-a.webp', nome: 'Tipo A · 4 suítes', meta: 'Sala para a Rua Melo Alves, 4º ao 21º pavimento' }, { src: RF08 + 'planta-tipo-b.webp', nome: 'Tipo B · 4 suítes', meta: 'Sala para o Jardim Paulista, 23º ao 37º pavimento' }, { src: RF08 + 'planta-duplex-inferior.webp', nome: 'Duplex · pavimento inferior', meta: 'Aprox. 1.035 m²' }, { src: RF08 + 'planta-duplex-superior.webp', nome: 'Duplex · pavimento superior', meta: 'Aprox. 1.035 m²' }, { src: RF08 + 'planta-academia.webp', nome: 'Lazer do 22º pavimento', meta: 'Academia, pilates e studio bike' }],
+        implantacao: [{ src: RF08 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Lazer, spa, piscina e acessos' }],
+        legal: 'Realização: Living, RFM e Kopstein. Terreno de 3.038,92 m². Pela tabela de novembro de 2026, conclusão das obras prevista para maio de 2030. As áreas de jardineiras, hall social, office e depósitos estão contempladas na área privativa. Perspectivas artísticas, sujeitas a alteração. Disponibilidade sob consulta.',
+        torre: RF08 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_RF08,
+        fotos: [fotoRF08('fachada', 'Fachada', true), fotoRF08('fachada-rua', 'A torre vista da rua', true), fotoRF08('fachada-jardim-paulista', 'Fachada voltada para o Jardim Paulista'), fotoRF08('jardins-suspensos', 'Jardins nas varandas'), fotoRF08('embasamento', 'Embasamento'), fotoRF08('hall-social', 'Hall social', true), fotoRF08('lobby', 'Lobby'), fotoRF08('salao-de-festas', 'Salão de festas'), fotoRF08('piscina', 'Piscina coberta de 25 m'), fotoRF08('sala-de-flutuacao', 'Sala de flutuação'), fotoRF08('brinquedoteca', 'Brinquedoteca', true), fotoRF08('academia', 'Academia no 22º pavimento'), fotoRF08('office', 'Office'), fotoRF08('living', 'Living'), fotoRF08('vista', 'Vista dos Jardins')]
+      },
+      {
+        nome: 'Vista Park Ibirapuera',
+        cidade: 'São Paulo, capital', bairro: 'Vila Clementino',
+        resumo: 'Smarts, 2 e 3 dorms. e duplex · 36 a 233 m²',
+        tipo: 'Apartamento', status: 'Pronto para morar',
+        texto: 'Na Rua Doutora Neyde Apparecida Sollitto, 252, na Vila Clementino, perto do Parque Ibirapuera: torre única com 48 residências e 16 smart residences, num terreno de 1.575 m². As residências têm 73 m² (2 dormitórios, 1 suíte, 1 vaga), 88 m² (2 suítes, 1 vaga) e 116 m² (3 suítes, 2 vagas), além de coberturas duplex de 146, 176 e 233 m² com 2 vagas, terraço e espaço para spa; as smart residences, de 36 a 39 m², ficam no 3º e 4º pavimento, com lobby, coworking, fitness e lavanderia próprios. O lazer residencial, no 5º pavimento, tem cerca de 860 m², com piscina com deck molhado e solarium, salão de festas para 40 pessoas, fitness, coworking e brinquedoteca. Arquitetura do Perkins&Will, decoração de Consuelo Jorge e paisagismo de Cardim. Pela tabela de novembro de 2026, está pronto.',
+        area: ['73 m²: 2 dormitórios (1 suíte), 1 vaga', '88 m²: 2 suítes, 1 vaga', '116 m²: 3 suítes, 2 vagas', 'Coberturas duplex de 146, 176 e 233 m², 2 vagas', 'Smart residences de 36 a 39 m², 1 dormitório, sem vaga'],
+        tipologia: 'Apartamentos de 2 e 3 dormitórios, coberturas duplex e smart residences',
+        vagas: '1 vaga (73 e 88 m²) e 2 vagas (116 m² e duplex), de uso comum; smart residences sem vaga',
+        torres: 'Torre única: térreo, sobressolo, smart residences no 3º e 4º, lazer no 5º e residências do 6º ao 22º pavimento',
+        unidades: '64 unidades (48 residências e 16 smart residences) e fachada ativa',
+        valores: [
+          'A partir de R$ 684.230',
+          'Smart residences de 36 a 39 m², sem vaga: de R$ 684.230 a R$ 734.865',
+          '73 m², 2 dormitórios (1 suíte) e 1 vaga: R$ 1.422.499',
+          '88 m², 2 suítes e 1 vaga: de R$ 1.801.693 a R$ 1.822.152',
+          '116 m², 3 suítes e 2 vagas: R$ 2.413.509',
+          'Duplex de 147 m², 2 vagas: R$ 3.216.334',
+          'Valores da tabela de vendas da RFM de novembro/2026 (atualizada em 05/11/2026), só das unidades disponíveis. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Doutora Neyde Apparecida Sollitto, 252 · Vila Clementino, São Paulo',
+        infra: { piscina: 'Piscina com deck molhado e solarium', academia: 'Fitness (e fitness próprio das smart residences)', festas: 'Salão de festas para 40 pessoas', gourmet: '', kids: 'Brinquedoteca', quadra: '', portaria: 'Lobby com espaço delivery e fechadura biométrica', coworking: 'Coworking (e coworking das smart residences)' },
+        lazerGrupos: [['Térreo', ['Lobby', 'Espaço delivery', 'Bicicletário', 'Lobby das smart residences']], ['Smart residences', ['Coworking', 'Fitness', 'Lavanderia']], ['5º pavimento', ['Piscina com deck molhado', 'Solarium', 'Salão de festas', 'Fitness', 'Coworking', 'Brinquedoteca']]],
+        diferenciais: ['Pronto para morar', 'Perto do Parque Ibirapuera', 'Fechadura biométrica nas unidades', 'Coberturas duplex com terraço', 'Lazer de cerca de 860 m²', 'Medição individual de água'],
+        creditos: [['Arquitetura', 'Perkins&Will'], ['Decoração', 'Consuelo Jorge Arquitetos'], ['Paisagismo', 'Cardim Arquitetura Paisagística'], ['Incorporação', 'RFM Incorporadora e 2BS Empreendimentos'], ['Construção', 'RFM Construtora']],
+        plantas: [{ src: RF09 + 'planta-73.webp', nome: '73 m² · 2 dormitórios', meta: '1 suíte, 1 vaga' }, { src: RF09 + 'planta-88.webp', nome: '88 m² · 2 suítes', meta: '1 vaga' }, { src: RF09 + 'planta-116.webp', nome: '116 m² · 3 suítes', meta: '2 vagas' }, { src: RF09 + 'planta-duplex-a.webp', nome: 'Duplex de 146 m²', meta: 'Pavimento inferior, 2 vagas' }, { src: RF09 + 'planta-duplex-a-superior.webp', nome: 'Duplex de 146 m²', meta: 'Pavimento superior' }, { src: RF09 + 'planta-duplex-b.webp', nome: 'Duplex de 176 m²', meta: 'Pavimento inferior, 2 vagas' }, { src: RF09 + 'planta-duplex-b-superior.webp', nome: 'Duplex de 176 m²', meta: 'Pavimento superior' }, { src: RF09 + 'planta-duplex-c.webp', nome: 'Duplex de 233 m²', meta: 'Pavimento inferior, 2 vagas' }, { src: RF09 + 'planta-duplex-c-superior.webp', nome: 'Duplex de 233 m²', meta: 'Pavimento superior' }],
+        implantacao: [{ src: RF09 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Acessos, lobbies e delivery' }, { src: RF09 + 'implantacao-5-pavimento.webp', nome: '5º pavimento', meta: 'Lazer residencial com piscina' }],
+        legal: 'Incorporação: RFM Incorporadora Ltda. e 2BS Empreendimentos e Participações Ltda.; construção: RFM Construtora. Terreno de 1.574,96 m². Pela tabela de novembro de 2026, empreendimento pronto. Perspectivas ilustrativas. Disponibilidade sob consulta.',
+        torre: RF09 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_RF09,
+        fotos: [fotoRF09('fachada', 'Fachada'), fotoRF09('voo-de-passaro', 'Vista aérea'), fotoRF09('embasamento', 'Embasamento'), fotoRF09('lobby', 'Lobby'), fotoRF09('lobby-terreo', 'Lobby do térreo'), fotoRF09('delivery', 'Espaço delivery'), fotoRF09('piscina', 'Piscina'), fotoRF09('salao-de-festas', 'Salão de festas'), fotoRF09('fitness', 'Fitness'), fotoRF09('coworking', 'Coworking'), fotoRF09('brinquedoteca', 'Brinquedoteca'), fotoRF09('bicicletario', 'Bicicletário'), fotoRF09('lavanderia', 'Lavanderia'), fotoRF09('smart-coworking', 'Coworking das smart residences'), fotoRF09('smart-fitness', 'Fitness das smart residences'), fotoRF09('smart-studio', 'Smart residence'), fotoRF09('living-ampliado', 'Living ampliado'), fotoRF09('living-1', 'Living e terraço'), fotoRF09('living-2', 'Living'), fotoRF09('cozinha', 'Cozinha'), fotoRF09('suite-master', 'Suíte master')]
+      }
+    ],
     'Fraiha': [
       {
         nome: '145/Vianna',
@@ -19555,6 +19889,7 @@
     'Meta': { src: 'fotos/parcerias/meta.png', w: 578, h: 263 },
     // (26/11/2026) logo da Fraiha, sem fundo
     'Fraiha': { src: 'fotos/parcerias/fraiha.png', w: 560, h: 269 },
+    'RFM': { src: 'fotos/parcerias/rfm.png', w: 1274, h: 456 },
     // (30/11/2026) logos da BEYOND (palavra em grafite) e da Prescott (no verde-petroleo dela), do vetor das brochuras
     'BEYOND': { src: 'fotos/parcerias/beyond.png', w: 560, h: 82 },
     'Prescott': { src: 'fotos/parcerias/prescott.png', w: 560, h: 83 },
@@ -19586,7 +19921,7 @@
   // (30/11/2026) BEYOND e Prescott entram (Emirados Arabes)
   // (30/11/2026) Florida: os empreendimentos do empreendimentos-eua.js entram em EMPREENDIMENTOS (a DAMAC soma aos dos Emirados)
   if (window.EMP_EUA) Object.keys(window.EMP_EUA.empreendimentos).forEach(function (k) { EMPREENDIMENTOS[k] = (EMPREENDIMENTOS[k] || []).concat(window.EMP_EUA.empreendimentos[k]); });
-  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'BEYOND', 'Prescott', 'Binghatti', 'DAMAC', 'Emaar', 'Imtiaz', 'Sobha', 'Zoya'].concat(window.EMP_EUA ? Object.keys(window.EMP_EUA.empreendimentos) : []);
+  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'RFM', 'BEYOND', 'Prescott', 'Binghatti', 'DAMAC', 'Emaar', 'Imtiaz', 'Sobha', 'Zoya'].concat(window.EMP_EUA ? Object.keys(window.EMP_EUA.empreendimentos) : []);
   var filtrado = NO_AR.length > 0;
   // (13/11/2026) parceria no ar so em algumas cidades: a Cyrela tambem esta nas listas de Porto Alegre e do Rio,
   // mas os empreendimentos dela que temos sao todos da capital; nas outras cidades ela continua guardada
@@ -19930,6 +20265,7 @@
     // (19/11/2026) Meta: fundacao pela Bloomberg Linea (2009, Alexandre Souza Lima); o resto pelos books
     'Meta': { nome: 'Meta Incorporadora', fundacao: 2009, sede: 'SP', ufs: ['SP'], fonte: 'books da Meta e Bloomberg Línea', texto: 'A Meta Incorporadora é uma incorporadora boutique de São Paulo, fundada em 2009, dedicada a empreendimentos residenciais e comerciais de alto padrão, com arquitetura assinada e atenção ao design. As obras ficam a cargo da Souza Lima Construtora, do mesmo grupo, com mais de 25 anos de experiência em obras de altíssimo padrão na cidade.' },
     'Fraiha': { nome: 'Fraiha Incorporadora', fundacao: 1972, sede: 'SP', ufs: ['SP'], fonte: 'portfólio Oportunidades nov/2026 e books da Fraiha', texto: 'A Fraiha Incorporadora desenvolve e constrói empreendimentos de alto padrão nos melhores endereços de São Paulo desde 1972. São mais de 40 empreendimentos entregues e mais de 500 mil m² construídos, em bairros como Moema, Pinheiros, Alto de Pinheiros e Ibirapuera, com vendas pela própria Fraiha Vendas, na Avenida Moema.' },
+    'RFM': { nome: 'RFM Construtora e Incorporadora', sede: 'SP', ufs: ['SP'], fonte: 'books do Edifício Jardim, Canto Sabiá e Oscar 900 (RFM)', texto: 'A RFM constrói e incorpora em São Paulo há mais de 45 anos, com mais de 3,8 milhões de metros quadrados executados e mais de 5 mil unidades comerciais, hoteleiras, residenciais e de serviços entregues. Foi a primeira construtora de São Paulo a receber o certificado ISO 9001, em 1997; tem a certificação PBQP-H desde 2009 e a AQUA desde 2020, e venceu nove vezes o Prêmio Master Imobiliário. Pela RFM Incorporadora, desenvolve residenciais de altíssimo padrão nos Jardins, no Itaim, na Vila Nova Conceição, em Moema e no Alto de Pinheiros, muitas vezes em parceria com outras incorporadoras.' },
     // (30/11/2026) Emirados: so o que as brochuras dizem (sem ano de fundacao nem sede confirmados)
     'BEYOND': { nome: 'BEYOND', fonte: 'brochuras do BELLA by PASSO e do SHIONE', texto: 'A BEYOND é uma incorporadora de Dubai dedicada a residências de alto padrão à beira-mar, com arquitetura autoral e lazer de resort. Assina o PASSO, na Palm Jumeirah, e o SHIONE e o HADO, no masterplan Siora, nas Dubai Islands, com o compromisso de entregar no prazo casas pensadas para o bem-estar e a qualidade de vida dos moradores.' },
     'Prescott': { nome: 'Prescott', fonte: 'brochura do The Caden', texto: 'Há quase duas décadas a Prescott ajuda a formar alguns dos bairros mais procurados de Dubai, com empreendimentos marcados por qualidade, inovação e integridade. Foi premiada no Arabian Property Awards 2024–2025 pelo Legado by Prescott (Apartment Development of the Year) e pelo Serene Gardens II (Mixed-Use Development of the Year).' },
