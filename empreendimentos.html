@@ -659,7 +659,7 @@
       { nome: 'Porto Alegre', texto: [
         'Capital do Rio Grande do Sul, com cerca de 1,3 milhão de habitantes, Porto Alegre fica às margens do Guaíba e reúne bairros tradicionais, como Moinhos de Vento, Bela Vista e Petrópolis, parques como a Redenção e uma orla revitalizada com o pôr do sol mais famoso do Sul.',
         'É um polo de saúde, educação e tecnologia, com universidades e hospitais de referência, e um mercado imobiliário que valoriza o alto padrão, a vista para o rio e a proximidade dos parques.'
-      ], construtoras: ['Melnick', 'Cyrela', 'ABF Developments', 'Uma Incorporadora', 'Ivo Rizzo Incorporadora', 'Wikihaus', 'Roque Chies Empreendimentos', 'Pavei Empreendimentos', 'CFL'] }
+      ], construtoras: ['Melnick', 'Cyrela', 'ABF Developments', 'Uma Incorporadora', 'Ivo Rizzo Incorporadora', 'Wikihaus', 'Roque Chies Empreendimentos', 'Pavei Empreendimentos', 'CFL', 'AMX Property'] }
     ] },
     { uf: 'SC', nome: 'Santa Catarina', foto: 'fotos/lugares/sc.webp', cidades: [
       { nome: 'Florianópolis', texto: [
@@ -1002,6 +1002,11 @@
   var RF07 = RF + 'oscar-900/', fotoRF07 = fotoEm(RF07);
   var RF08 = RF + 'plenitude-melo-alves/', fotoRF08 = fotoEm(RF08);
   var RF09 = RF + 'vista-park-ibirapuera/', fotoRF09 = fotoEm(RF09);
+  // (11/12/2026) AMX Property, Porto Alegre: pecas de novembro/2026 da pasta tab + site oficial
+  var AX = 'fotos/parcerias/amx/';
+  var AX01 = AX + 'artus/', fotoAX01 = fotoEm(AX01);
+  var AX02 = AX + 'brando/', fotoAX02 = fotoEm(AX02);
+  var AX03 = AX + 'roca-815/', fotoAX03 = fotoEm(AX03);
   var FR01 = FR + 'ybira-jurupis/', fotoFR01 = fotoEm(FR01);
   var FR02 = FR + 'ybira-chibaras/', fotoFR02 = fotoEm(FR02);
   var FR03 = FR + '145-vianna/', fotoFR03 = fotoEm(FR03);
@@ -3121,6 +3126,27 @@
     numeros: [],
     polos: 'Por perto: Parque Ibirapuera, Moema, Avenida Ibirapuera, Avenida 23 de Maio e o comércio da Vila Clementino.',
     fonte: 'Fonte: book e ficha técnica do Vista Park Ibirapuera (RFM e 2BS).'
+  };
+  var REG_AX01 = {
+    titulo: 'A região · Passo d\'Areia',
+    texto: 'Vizinho dos bairros Boa Vista e Jardim Europa, o Passo d\'Areia une a calma das ruas residenciais à conveniência de restaurantes, cafés, academias e escolas, com o Parque Germânia e os shoppings Iguatemi, Bourbon Country e Bourbon Wallig a poucos minutos.',
+    numeros: [['93/100', 'de Walk Score: dá para viver o bairro a pé'], ['5 min', 'do Shopping Iguatemi']],
+    polos: 'Por perto: Parque Germânia, Shopping Iguatemi, Country Club, Bourbon Country e Bourbon Wallig.',
+    fonte: 'Fonte: site da AMX Property (amxproperty.com.br).'
+  };
+  var REG_AX02 = {
+    titulo: 'A região · Rio Branco',
+    texto: 'O Rio Branco é um dos bairros mais arborizados e procurados de Porto Alegre, vizinho do Moinhos de Vento: cafés, restaurantes, escolas e serviços ficam a poucos minutos a pé, com o Parcão, a Rua Padre Chagas, o Moinhos Shopping e o Hospital Moinhos de Vento por perto.',
+    numeros: [['99/100', 'de Walk Score: um dos bairros mais caminháveis da cidade']],
+    polos: 'Por perto: Parcão, Rua Padre Chagas, Moinhos Shopping, Hospital Moinhos de Vento, Zaffari e colégios tradicionais.',
+    fonte: 'Fonte: site da AMX Property (amxproperty.com.br).'
+  };
+  var REG_AX03 = {
+    titulo: 'A região · Bela Vista',
+    texto: 'O Bela Vista é um dos bairros mais valorizados e desejados de Porto Alegre: tranquilo, de ruas arborizadas, com restaurantes, padarias, mercados, escolas, parques e serviços a poucos passos e fácil acesso ao resto da cidade.',
+    numeros: [['91/100', 'de Walk Score: dá para viver o bairro a pé']],
+    polos: 'Por perto: restaurantes, padarias e mercados, escolas, parques e serviços do Bela Vista.',
+    fonte: 'Fonte: site da AMX Property (amxproperty.com.br).'
   };
   var REG_ME01 = {
     titulo: 'A região · Jardim Guedala',
@@ -16711,6 +16737,90 @@
       }
     ],
     // (26/11/2026) Fraiha Incorporadora: portfolio Oportunidades nov/2026 + books dos Linktrees (scratchpad/pdfs/fr)
+    // (11/12/2026) AMX Property (Porto Alegre): Artus, Brando e Roca 815; as duas salas de dacao e a campanha de comissao ficaram fora
+    'AMX Property': [
+      {
+        nome: 'Artus',
+        cidade: 'Porto Alegre', bairro: 'Passo d\'Areia',
+        resumo: '3 suítes e gardens · 95 m²',
+        tipo: 'Apartamento', status: 'Pronto para morar',
+        texto: 'Na Rua Artur Fabião Carneiro, 145, uma rua calma do Passo d\'Areia, a cinco minutos do Shopping Iguatemi e perto do Parque Germânia: o Artus está pronto para morar, com apartamento decorado aberto à visitação com agendamento. São só dois apartamentos por andar, de 95 m² privativos, com 3 suítes (ou 2 suítes e living estendido), lavabo, cozinha integrada ao living, esquadrias super amplas e 2 vagas, além de duas unidades garden com área externa privativa. O lazer já foi entregue e equipado: hall decorado, espaço fitness, espaço gourmet com área externa e, no rooftop, piscina e espaço parrilla. Projeto arquitetônico, paisagístico e luminotécnico da arquiteta Duda Kopper, interiores da Butiá Arquitetura e incorporação da AMX Property.',
+        area: ['Tipo, finais 01 e 02: 95 m² privativos, 3 suítes (ou 2 suítes e living estendido), lavabo e 2 vagas', 'Garden 01 e 02: com área externa privativa de 31,07 m² e 32,47 m²'],
+        tipologia: 'Apartamentos de 3 suítes, com opção de 2 suítes e living estendido, e 2 gardens',
+        vagas: '2 vagas por apartamento',
+        torres: 'Torre única, com 2 apartamentos por andar, 2 elevadores (social e serviço) e lazer no rooftop',
+        unidades: 'Sob consulta',
+        valores: [
+          'A partir de R$ 1.289.000',
+          '95 m² privativos, 3 suítes e 2 vagas: a partir de R$ 1.289.000',
+          'Valores das peças de divulgação da AMX Property de novembro/2026. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Artur Fabião Carneiro, 145 · Passo d\'Areia, Porto Alegre',
+        infra: { piscina: 'Piscina no rooftop', academia: 'Espaço fitness, entregue equipado', festas: '', gourmet: 'Espaço gourmet com área externa e espaço parrilla no rooftop', kids: '', quadra: '', portaria: 'Central de coletas e entregas', coworking: '' },
+        lazerGrupos: [['Lazer', ['Hall decorado', 'Espaço fitness', 'Espaço gourmet com área externa', 'Central de coletas e entregas']], ['Rooftop', ['Piscina', 'Espaço parrilla']]],
+        diferenciais: ['Pronto para morar, com apartamento decorado para visitação', 'Só 2 apartamentos por andar', 'Lazer entregue e equipado', 'Esquadrias super amplas, com iluminação natural e ventilação cruzada', 'Fachada ativa, com ripados, plaquetas cerâmicas e pintura texturizada', 'Projeto que segue os Pactos com a Sustentabilidade da arquiteta Duda Kopper', 'Walk Score 93/100, a 5 minutos do Shopping Iguatemi'],
+        creditos: [['Arquitetura, paisagismo e luminotécnica', 'Arq. Maria Eduarda (Duda) Kopper'], ['Interiores', 'Butiá Arquitetura'], ['Incorporação', 'AMX Property']],
+        plantas: [{ src: AX01 + 'planta-final-01.webp', nome: '95 m² · 3 suítes', meta: 'Final 01, de frente, 2 vagas' }, { src: AX01 + 'planta-final-02.webp', nome: '95 m² · 3 suítes', meta: 'Final 02, 2 vagas' }, { src: AX01 + 'planta-garden-01.webp', nome: 'Garden 01', meta: 'Com área externa privativa' }, { src: AX01 + 'planta-garden-02.webp', nome: 'Garden 02', meta: 'Com área externa privativa' }],
+        implantacao: [],
+        legal: 'Incorporação: AMX Property. Incorporação registrada sob o nº R1/205.411 na 4ª Zona do Registro de Imóveis de Porto Alegre; projeto aprovado sob o expediente único 002.343839.00.2. Empreendimento pronto. Disponibilidade sob consulta.',
+        torre: AX01 + 'fachada.webp', notaImagens: 'Fotos do empreendimento pronto e do apartamento decorado.', regiao: REG_AX01,
+        fotos: [fotoAX01('fachada-real', 'Fachada do Artus pronto'), fotoAX01('fachada', 'Fachada'), fotoAX01('hall', 'Hall decorado'), fotoAX01('living-decorado', 'Living do apartamento decorado'), fotoAX01('living-1', 'Living'), fotoAX01('living-2', 'Living integrado'), fotoAX01('living-3', 'Living'), fotoAX01('cozinha-1', 'Cozinha integrada'), fotoAX01('cozinha-2', 'Cozinha'), fotoAX01('cozinha-3', 'Cozinha'), fotoAX01('suite-principal-1', 'Suíte principal'), fotoAX01('suite-principal-2', 'Suíte principal'), fotoAX01('banheiro-suite-principal', 'Banheiro da suíte principal'), fotoAX01('suite-americana-1', 'Suíte americana'), fotoAX01('suite-americana-2', 'Suíte americana'), fotoAX01('fitness-1', 'Espaço fitness'), fotoAX01('fitness-2', 'Espaço fitness'), fotoAX01('gourmet-1', 'Espaço gourmet'), fotoAX01('gourmet-2', 'Espaço gourmet'), fotoAX01('gourmet-3', 'Espaço gourmet'), fotoAX01('gourmet-4', 'Espaço gourmet'), fotoAX01('gourmet-5', 'Área externa do espaço gourmet'), fotoAX01('rooftop-1', 'Rooftop'), fotoAX01('rooftop-2', 'Rooftop'), fotoAX01('rooftop-3', 'Rooftop'), fotoAX01('rooftop-4', 'Rooftop'), fotoAX01('rooftop-5', 'Rooftop'), fotoAX01('rooftop-6', 'Rooftop'), fotoAX01('rooftop-7', 'Rooftop'), fotoAX01('garagem', 'Garagem')]
+      },
+      {
+        nome: 'Brando',
+        cidade: 'Porto Alegre', bairro: 'Rio Branco',
+        resumo: '3 suítes e garden · 130 a 216 m²',
+        tipo: 'Apartamento', status: 'Pré-lançamento',
+        texto: 'Na Rua Vitor Meireles, 167, no Rio Branco, entre árvores centenárias e a poucos minutos do Parcão e da Rua Padre Chagas: torre única com só 18 apartamentos, dois por andar, de 130,61 m² privativos com 3 suítes, living de 40 m² integrado à cozinha e 2 ou 3 vagas, além de uma unidade garden de 216,22 m² e depósito privativo para todos. Os jardins fazem parte da fachada, e o lazer fica no rooftop, no 11º andar, com piscina, lounge externo, lounge gourmet, fitness wellness, fitness aeróbico e espaço kids, com vista para Porto Alegre. Tem gerador e a Certificação Diamante, o selo mais alto de sustentabilidade da Prefeitura de Porto Alegre. Arquitetura de Duda Kopper com Teresa Ribeiro, interiores da Butiá Arquitetura e incorporação da AMX Property.',
+        area: ['Tipo (3º ao 10º pavimento): 130,61 m² privativos, 3 suítes, living de 40,31 m² e 2 ou 3 vagas', 'Garden (2º pavimento): 216,22 m² privativos'],
+        tipologia: 'Apartamentos de 3 suítes, dois por andar, e 1 garden',
+        vagas: '2 ou 3 vagas, com depósito privativo',
+        torres: 'Torre única, com 2 apartamentos por andar e lazer no rooftop (11º andar)',
+        unidades: '18 apartamentos',
+        valores: [
+          'A partir de R$ 1.849.000',
+          'Unidade 201, 130,61 m², 3 suítes e 2 vagas simples: R$ 1.849.000 (condição especial de pré-lançamento)',
+          'Valores das peças de divulgação da AMX Property de novembro/2026. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Vitor Meireles, 167 · Rio Branco, Porto Alegre',
+        infra: { piscina: 'Piscina no rooftop', academia: 'Fitness wellness e fitness aeróbico', festas: '', gourmet: 'Lounge gourmet no rooftop', kids: 'Espaço kids', quadra: '', portaria: 'Sistema de segurança e controle de acessos, com central delivery', coworking: '' },
+        lazerGrupos: [['Térreo', ['Acesso', 'Hall de entrada', 'Central delivery']], ['Rooftop (11º andar)', ['Piscina', 'Lounge externo', 'Lounge gourmet', 'Fitness wellness', 'Fitness aeróbico', 'Espaço kids']]],
+        diferenciais: ['Só 18 apartamentos, dois por andar', 'Certificação Diamante de sustentabilidade da Prefeitura de Porto Alegre', 'Jardins incorporados à fachada', 'Laje plana de 20 cm, alvenaria 100% e paredes externas mais espessas', 'Persianas elétricas e vidros laminados nos dormitórios', 'Gerador, depósito privativo e bicicletário', 'Projeto com princípios de neuroarquitetura', 'Walk Score 99/100, perto do Parcão e da Padre Chagas'],
+        creditos: [['Arquitetura', 'Arq. Maria Eduarda (Duda) Kopper, com a arquiteta Teresa Ribeiro'], ['Interiores', 'Butiá Arquitetura'], ['Incorporação', 'AMX Property']],
+        plantas: [{ src: AX02 + 'planta-tipo.webp', nome: '130,61 m² · 3 suítes', meta: 'Andares tipo, do 3º ao 10º pavimento' }, { src: AX02 + 'planta-garden.webp', nome: 'Garden de 216,22 m²', meta: '2º pavimento' }],
+        implantacao: [{ src: AX02 + 'planta-rooftop.webp', nome: 'Rooftop', meta: '11º andar: piscina, lounges, fitness e espaço kids' }, { src: AX02 + 'implantacao-terreo.webp', nome: 'Térreo', meta: 'Acesso, hall e central delivery' }, { src: AX02 + 'implantacao-subsolo-1.webp', nome: '1º subsolo', meta: 'Garagem' }, { src: AX02 + 'implantacao-subsolo-2.webp', nome: '2º subsolo', meta: 'Garagem' }],
+        legal: 'Incorporação: AMX Property. Incorporação registrada sob o nº R.8/79.020 na 1ª Zona do Registro de Imóveis de Porto Alegre; projeto aprovado sob o expediente único 002.292140.00.5. Pré-lançamento. Imagens meramente ilustrativas. Disponibilidade sob consulta.',
+        torre: AX02 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_AX02,
+        fotos: [fotoAX02('fachada', 'Fachada'), fotoAX02('fachada-jardins', 'Fachada com os jardins', true), fotoAX02('acesso', 'Acesso'), fotoAX02('hall', 'Hall de entrada'), fotoAX02('ambiente-1', 'Living'), fotoAX02('ambiente-2', 'Living'), fotoAX02('ambiente-3', 'Jantar e cozinha'), fotoAX02('ambiente-4', 'Suíte master'), fotoAX02('ambiente-5', 'Dormitório'), fotoAX02('ambiente-6', 'Dormitório'), fotoAX02('piscina', 'Piscina no rooftop'), fotoAX02('lounge-externo', 'Rooftop com piscina e lounge externo'), fotoAX02('lounge-gourmet-1', 'Lounge gourmet'), fotoAX02('lounge-gourmet-2', 'Lounge gourmet'), fotoAX02('espaco-kids', 'Espaço kids'), fotoAX02('fitness-wellness', 'Fitness wellness'), fotoAX02('fitness-aerobico', 'Fitness aeróbico')]
+      },
+      {
+        nome: 'Roca 815 Residences',
+        cidade: 'Porto Alegre', bairro: 'Bela Vista',
+        resumo: '3 ou 4 suítes, um por andar · 203 m²',
+        tipo: 'Apartamento', status: 'Em obras',
+        texto: 'Na Rua Artur Rocha, 815, no Bela Vista, um dos bairros mais valorizados e arborizados de Porto Alegre: torre de só 11 apartamentos, um por andar, de 203 m² privativos com 3 suítes (ou 4, sendo 2 americanas), 3 vagas e depósito, living integrado à cozinha com churrasqueira, lareira e sacada no living e nas suítes. A fachada é revestida em plaquetas e pedra natural, e o lazer vai do térreo ao rooftop: salão de festas com cozinha auxiliar, espaço kids, espaço fitness, lounge externo com lareira e, no topo, rooftop bar e piscina. Tem gerador full, piso aquecido nos banheiros e a Certificação Diamante de sustentabilidade da Prefeitura de Porto Alegre. Arquitetura de Duda Kopper, interiores da Butiá Arquitetura e incorporação da AMX Property com a Mapa Incorporadora. Em obras, com entrega prevista para 2027.',
+        area: ['Tipo: 203 m² privativos, 3 suítes (ou 4, sendo 2 americanas) e 3 vagas', 'Garden: unidade especial com 47,82 m² de área externa privativa'],
+        tipologia: 'Apartamentos de 3 ou 4 suítes, um por andar, e 1 garden',
+        vagas: '3 vagas por apartamento, com depósito',
+        torres: 'Torre única, com 1 apartamento por andar, 2 elevadores (social e serviço) e lazer do térreo ao rooftop',
+        unidades: '11 apartamentos',
+        valores: [
+          'A partir de R$ 3.699.000',
+          'Unidade 501, 203 m², 3 ou 4 suítes e 3 vagas: R$ 3.699.000 (consulte fluxo de pagamento diferenciado)',
+          'Valores das peças de divulgação da AMX Property de novembro/2026. Sujeitos a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Artur Rocha, 815 · Bela Vista, Porto Alegre',
+        infra: { piscina: 'Piscina no rooftop', academia: 'Espaço fitness', festas: 'Salão de festas com cozinha auxiliar', gourmet: 'Rooftop bar e lounge externo com lareira', kids: 'Espaço kids', quadra: '', portaria: 'Guarita, sistema de segurança completo e central de coletas e entregas', coworking: '' },
+        lazerGrupos: [['Térreo e garagem', ['Hall de entrada', 'Central de coletas e entregas', 'Bicicletário', 'Garagem']], ['Lazer', ['Salão de festas com cozinha auxiliar', 'Espaço kids', 'Espaço fitness', 'Lounge externo com lareira']], ['Rooftop', ['Piscina', 'Rooftop bar']]],
+        diferenciais: ['Só 11 apartamentos, um por andar', 'Certificação Diamante de sustentabilidade da Prefeitura de Porto Alegre', 'Churrasqueira, lareira e sacada no living e nas suítes', 'Piso aquecido nos banheiros e fechadura eletrônica', 'Gerador full para apartamentos e áreas comuns', 'Espera seca para carregador de carro elétrico (1 por apartamento)', 'Fachada em plaquetas e pedra natural', 'Silver Winner no International Excellence Awards 2025 (Urban and Residential Design)'],
+        creditos: [['Arquitetura', 'Arq. Maria Eduarda (Duda) Kopper'], ['Interiores', 'Butiá Arquitetura'], ['Incorporação', 'AMX Property e Mapa Incorporadora']],
+        plantas: [{ src: AX03 + 'planta-3-suites.webp', nome: '203 m² · 3 suítes', meta: '3 vagas' }, { src: AX03 + 'planta-4-suites.webp', nome: '203 m² · 4 suítes', meta: 'Com 2 suítes americanas, 3 vagas' }, { src: AX03 + 'planta-garden.webp', nome: 'Garden', meta: 'Com 47,82 m² de área externa privativa' }],
+        implantacao: [],
+        legal: 'Incorporação: AMX Property em parceria com a Mapa Incorporadora. Incorporação registrada sob o nº R1/218.677 na 1ª Zona do Registro de Imóveis de Porto Alegre. Em obras, com entrega prevista para 2027. Imagens ilustrativas. Disponibilidade sob consulta.',
+        torre: AX03 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_AX03,
+        fotos: [fotoAX03('fachada', 'Fachada'), fotoAX03('fachada-vertical', 'A torre', true), fotoAX03('fachada-detalhe', 'A torre e o paisagismo', true), fotoAX03('hall', 'Hall de entrada'), fotoAX03('living-decorado', 'Living do apartamento decorado'), fotoAX03('living-integrado', 'Living integrado'), fotoAX03('cozinha', 'Cozinha integrada'), fotoAX03('suite-master', 'Suíte master'), fotoAX03('banheiro-suite-master', 'Banheiro da suíte master'), fotoAX03('suite-infantil', 'Suíte infantil'), fotoAX03('suite-jovem', 'Suíte jovem'), fotoAX03('salao-de-festas-1', 'Salão de festas'), fotoAX03('salao-de-festas-2', 'Salão de festas'), fotoAX03('espaco-kids', 'Espaço kids'), fotoAX03('fitness', 'Espaço fitness'), fotoAX03('piscina-1', 'Lounge externo com lareira'), fotoAX03('piscina-2', 'Rooftop'), fotoAX03('piscina-3', 'Piscina no rooftop'), fotoAX03('bicicletario', 'Bicicletário'), fotoAX03('garagem', 'Garagem')]
+      }
+    ],
     // (07/12/2026) RFM: 9 empreendimentos do tabelao 'Parcerias RFM' (o Lorena 1724 ficou fora: a pasta nao tem imagem do predio)
     'RFM': [
       {
@@ -19890,6 +20000,7 @@
     // (26/11/2026) logo da Fraiha, sem fundo
     'Fraiha': { src: 'fotos/parcerias/fraiha.png', w: 560, h: 269 },
     'RFM': { src: 'fotos/parcerias/rfm.png', w: 1274, h: 456 },
+    'AMX Property': { src: 'fotos/parcerias/amx.png', w: 560, h: 227 },
     // (30/11/2026) logos da BEYOND (palavra em grafite) e da Prescott (no verde-petroleo dela), do vetor das brochuras
     'BEYOND': { src: 'fotos/parcerias/beyond.png', w: 560, h: 82 },
     'Prescott': { src: 'fotos/parcerias/prescott.png', w: 560, h: 83 },
@@ -19921,7 +20032,7 @@
   // (30/11/2026) BEYOND e Prescott entram (Emirados Arabes)
   // (30/11/2026) Florida: os empreendimentos do empreendimentos-eua.js entram em EMPREENDIMENTOS (a DAMAC soma aos dos Emirados)
   if (window.EMP_EUA) Object.keys(window.EMP_EUA.empreendimentos).forEach(function (k) { EMPREENDIMENTOS[k] = (EMPREENDIMENTOS[k] || []).concat(window.EMP_EUA.empreendimentos[k]); });
-  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'RFM', 'BEYOND', 'Prescott', 'Binghatti', 'DAMAC', 'Emaar', 'Imtiaz', 'Sobha', 'Zoya'].concat(window.EMP_EUA ? Object.keys(window.EMP_EUA.empreendimentos) : []);
+  var NO_AR = ['Vitacon', 'Living', 'Mitre', 'Lavvi', 'Cyrela', 'Trisul', 'One', 'EZTEC', 'Even', 'WDS', 'Kallas', 'Meta', 'Fraiha', 'RFM', 'AMX Property', 'BEYOND', 'Prescott', 'Binghatti', 'DAMAC', 'Emaar', 'Imtiaz', 'Sobha', 'Zoya'].concat(window.EMP_EUA ? Object.keys(window.EMP_EUA.empreendimentos) : []);
   var filtrado = NO_AR.length > 0;
   // (13/11/2026) parceria no ar so em algumas cidades: a Cyrela tambem esta nas listas de Porto Alegre e do Rio,
   // mas os empreendimentos dela que temos sao todos da capital; nas outras cidades ela continua guardada
@@ -20164,7 +20275,7 @@
     { id: '2a5', nome: 'R$ 2 a 5 milhões', curto: 'de R$ 2 a 5 milhões', min: 2000000, max: 5000000 },
     { id: 'mais5', nome: 'Acima de R$ 5 milhões', curto: 'acima de R$ 5 milhões', min: 5000000, max: Infinity }
   ];
-  var REGIOES = ['Zona Sul', 'Zona Oeste', 'Zona Norte', 'Zona Leste', 'Centro', 'Grande São Paulo e ABC', 'Litoral e interior'];
+  var REGIOES = ['Zona Sul', 'Zona Oeste', 'Zona Norte', 'Zona Leste', 'Centro', 'Grande São Paulo e ABC', 'Litoral e interior', 'Porto Alegre'];
   var busca = { faixa: null, regiao: null, quantos: 24 };
   function precoDe(em) {
     var v = Array.isArray(em.valores) ? em.valores[0] : em.valores;
@@ -20174,6 +20285,7 @@
   function regiaoDe(em) {
     var cidade = em.cidade || 'São Paulo, capital', b = em.bairro || '';
     if (/Santo André|São Bernardo|São Caetano|Guarulhos|Osasco/.test(cidade)) return 'Grande São Paulo e ABC';
+    if (/^Porto Alegre/.test(cidade)) return 'Porto Alegre';
     if (!/^São Paulo/.test(cidade)) return 'Litoral e interior';
     if (/Bela Vista|Consolação|Liberdade|Cambuci|Higienópolis|^Centro|Brás|\bPari\b/.test(b)) return 'Centro';
     if (/Pinheiros|Perdizes|Pompeia|Pacaembu|Barra Funda|Lapa|Leopoldina|Madalena|Butantã|Morumbi|Guedala|Itaim|Jardim Europa|Jardins|Jardim Paulista|Vila Olímpia/.test(b)) return 'Zona Oeste';
@@ -20266,6 +20378,7 @@
     'Meta': { nome: 'Meta Incorporadora', fundacao: 2009, sede: 'SP', ufs: ['SP'], fonte: 'books da Meta e Bloomberg Línea', texto: 'A Meta Incorporadora é uma incorporadora boutique de São Paulo, fundada em 2009, dedicada a empreendimentos residenciais e comerciais de alto padrão, com arquitetura assinada e atenção ao design. As obras ficam a cargo da Souza Lima Construtora, do mesmo grupo, com mais de 25 anos de experiência em obras de altíssimo padrão na cidade.' },
     'Fraiha': { nome: 'Fraiha Incorporadora', fundacao: 1972, sede: 'SP', ufs: ['SP'], fonte: 'portfólio Oportunidades nov/2026 e books da Fraiha', texto: 'A Fraiha Incorporadora desenvolve e constrói empreendimentos de alto padrão nos melhores endereços de São Paulo desde 1972. São mais de 40 empreendimentos entregues e mais de 500 mil m² construídos, em bairros como Moema, Pinheiros, Alto de Pinheiros e Ibirapuera, com vendas pela própria Fraiha Vendas, na Avenida Moema.' },
     'RFM': { nome: 'RFM Construtora e Incorporadora', sede: 'SP', ufs: ['SP'], fonte: 'books do Edifício Jardim, Canto Sabiá e Oscar 900 (RFM)', texto: 'A RFM constrói e incorpora em São Paulo há mais de 45 anos, com mais de 3,8 milhões de metros quadrados executados e mais de 5 mil unidades comerciais, hoteleiras, residenciais e de serviços entregues. Foi a primeira construtora de São Paulo a receber o certificado ISO 9001, em 1997; tem a certificação PBQP-H desde 2009 e a AQUA desde 2020, e venceu nove vezes o Prêmio Master Imobiliário. Pela RFM Incorporadora, desenvolve residenciais de altíssimo padrão nos Jardins, no Itaim, na Vila Nova Conceição, em Moema e no Alto de Pinheiros, muitas vezes em parceria com outras incorporadoras.' },
+    'AMX Property': { nome: 'AMX Property', sede: 'RS', ufs: ['RS'], fonte: 'site da AMX Property (amxproperty.com.br)', texto: 'A AMX Property é uma incorporadora de Porto Alegre dedicada a residenciais de alto padrão, em que arquitetura, sustentabilidade e bem-estar andam juntos desde o projeto: poucos apartamentos por andar, materiais duráveis, equipe própria de obra e princípios de neuroarquitetura. Assina o Artus (Passo d’Areia), o Roca 815 (Bela Vista), o Brando (Rio Branco), o Z800 e o Sky, com projetos da arquiteta Duda Kopper, e é dirigida por Frederico Kopper e Marco Burtet.' },
     // (30/11/2026) Emirados: so o que as brochuras dizem (sem ano de fundacao nem sede confirmados)
     'BEYOND': { nome: 'BEYOND', fonte: 'brochuras do BELLA by PASSO e do SHIONE', texto: 'A BEYOND é uma incorporadora de Dubai dedicada a residências de alto padrão à beira-mar, com arquitetura autoral e lazer de resort. Assina o PASSO, na Palm Jumeirah, e o SHIONE e o HADO, no masterplan Siora, nas Dubai Islands, com o compromisso de entregar no prazo casas pensadas para o bem-estar e a qualidade de vida dos moradores.' },
     'Prescott': { nome: 'Prescott', fonte: 'brochura do The Caden', texto: 'Há quase duas décadas a Prescott ajuda a formar alguns dos bairros mais procurados de Dubai, com empreendimentos marcados por qualidade, inovação e integridade. Foi premiada no Arabian Property Awards 2024–2025 pelo Legado by Prescott (Apartment Development of the Year) e pelo Serene Gardens II (Mixed-Use Development of the Year).' },
