@@ -1007,6 +1007,8 @@
   var AX01 = AX + 'artus/', fotoAX01 = fotoEm(AX01);
   var AX02 = AX + 'brando/', fotoAX02 = fotoEm(AX02);
   var AX03 = AX + 'roca-815/', fotoAX03 = fotoEm(AX03);
+  var AX04 = AX + 'royal-center/', fotoAX04 = fotoEm(AX04);
+  var AX05 = AX + 'neo-superquadra/', fotoAX05 = fotoEm(AX05);
   var FR01 = FR + 'ybira-jurupis/', fotoFR01 = fotoEm(FR01);
   var FR02 = FR + 'ybira-chibaras/', fotoFR02 = fotoEm(FR02);
   var FR03 = FR + '145-vianna/', fotoFR03 = fotoEm(FR03);
@@ -3147,6 +3149,20 @@
     numeros: [['91/100', 'de Walk Score: dá para viver o bairro a pé']],
     polos: 'Por perto: restaurantes, padarias e mercados, escolas, parques e serviços do Bela Vista.',
     fonte: 'Fonte: site da AMX Property (amxproperty.com.br).'
+  };
+  var REG_AX04 = {
+    titulo: 'A região · Rua Dom Pedro II',
+    texto: 'A Rua Dom Pedro II passa pelos bairros São João e Higienópolis, em Porto Alegre, numa região de comércio, serviços e escritórios.',
+    numeros: [],
+    polos: '',
+    fonte: 'Fonte: peça de divulgação da AMX Property (novembro/2026).'
+  };
+  var REG_AX05 = {
+    titulo: 'A região · Santa Maria Goretti',
+    texto: 'O Neo Superquadra fica no Santa Maria Goretti, na zona norte de Porto Alegre, perto da Avenida Assis Brasil, um dos principais eixos de comércio e serviços da cidade.',
+    numeros: [],
+    polos: '',
+    fonte: 'Fonte: peça de divulgação da AMX Property (novembro/2026).'
   };
   var REG_ME01 = {
     titulo: 'A região · Jardim Guedala',
@@ -16737,7 +16753,7 @@
       }
     ],
     // (26/11/2026) Fraiha Incorporadora: portfolio Oportunidades nov/2026 + books dos Linktrees (scratchpad/pdfs/fr)
-    // (11/12/2026) AMX Property (Porto Alegre): Artus, Brando e Roca 815; as duas salas de dacao e a campanha de comissao ficaram fora
+    // (11/12/2026) AMX Property (Porto Alegre): Artus, Brando, Roca 815 e as duas salas de dacao (Royal Center e Neo Superquadra); a campanha de comissao ficou fora
     'AMX Property': [
       {
         nome: 'Artus',
@@ -16819,6 +16835,60 @@
         legal: 'Incorporação: AMX Property em parceria com a Mapa Incorporadora. Incorporação registrada sob o nº R1/218.677 na 1ª Zona do Registro de Imóveis de Porto Alegre. Em obras, com entrega prevista para 2027. Imagens ilustrativas. Disponibilidade sob consulta.',
         torre: AX03 + 'fachada.webp', notaImagens: NOTA_PERSPECTIVA, regiao: REG_AX03,
         fotos: [fotoAX03('fachada', 'Fachada'), fotoAX03('fachada-vertical', 'A torre', true), fotoAX03('fachada-detalhe', 'A torre e o paisagismo', true), fotoAX03('hall', 'Hall de entrada'), fotoAX03('living-decorado', 'Living do apartamento decorado'), fotoAX03('living-integrado', 'Living integrado'), fotoAX03('cozinha', 'Cozinha integrada'), fotoAX03('suite-master', 'Suíte master'), fotoAX03('banheiro-suite-master', 'Banheiro da suíte master'), fotoAX03('suite-infantil', 'Suíte infantil'), fotoAX03('suite-jovem', 'Suíte jovem'), fotoAX03('salao-de-festas-1', 'Salão de festas'), fotoAX03('salao-de-festas-2', 'Salão de festas'), fotoAX03('espaco-kids', 'Espaço kids'), fotoAX03('fitness', 'Espaço fitness'), fotoAX03('piscina-1', 'Lounge externo com lareira'), fotoAX03('piscina-2', 'Rooftop'), fotoAX03('piscina-3', 'Piscina no rooftop'), fotoAX03('bicicletario', 'Bicicletário'), fotoAX03('garagem', 'Garagem')]
+      },
+      {
+        nome: 'Sala Comercial Royal Center',
+        cidade: 'Porto Alegre', bairro: 'São João',
+        resumo: 'Sala comercial com 3 vagas · 75,61 m²',
+        tipo: 'Sala comercial', status: 'Pronta para uso',
+        texto: 'Sala comercial pronta no Royal Center, na Rua Dom Pedro II, 1240, em Porto Alegre: 75,61 m² com 3 vagas de garagem, num edifício de escritórios com átrio central e jardineiras nos andares. A sala é vendida pela AMX Property como dação (imóvel que a incorporadora recebeu em pagamento) e sai de R$ 469.000 por R$ 439.000, com seis meses de condomínio pagos pela AMX.',
+        area: ['75,61 m²', '3 vagas de garagem'],
+        tipologia: 'Sala comercial',
+        vagas: '3 vagas',
+        torres: 'Edifício comercial pronto',
+        unidades: '1 sala à venda',
+        valores: [
+          'A partir de R$ 439.000',
+          'De R$ 469.000 por R$ 439.000, com 6 meses de condomínio pagos pela AMX',
+          'Condição das peças de divulgação da AMX Property de novembro/2026. Sujeita a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Dom Pedro II, 1240 · São João, Porto Alegre',
+        infra: { piscina: '', academia: '', festas: '', gourmet: '', kids: '', quadra: '', portaria: '', coworking: '' },
+        lazerGrupos: [],
+        diferenciais: ['Pronta para uso', '3 vagas de garagem', 'R$ 30.000 abaixo do valor anterior', '6 meses de condomínio pagos pela AMX'],
+        creditos: [['Venda', 'AMX Property (imóvel recebido em dação em pagamento)']],
+        plantas: [],
+        implantacao: [],
+        legal: 'Imóvel pronto, recebido pela AMX Property em dação em pagamento e oferecido à venda. Condição da peça de divulgação de novembro/2026 (preço e seis meses de condomínio pagos pela AMX), sujeita a alteração e à disponibilidade. Documentação sob consulta.',
+        torre: AX04 + 'fachada.webp', notaImagens: 'Foto do edifício.', regiao: REG_AX04,
+        fotos: [fotoAX04('fachada', 'Átrio do Royal Center')]
+      },
+      {
+        nome: 'Sala Comercial Neo Superquadra Corporate',
+        cidade: 'Porto Alegre', bairro: 'Santa Maria Goretti',
+        resumo: 'Sala comercial · 45,34 m²',
+        tipo: 'Sala comercial', status: 'Pronta para uso',
+        texto: 'Sala comercial pronta no Neo Superquadra, torre Office & Corporate, na Rua Santa Catarina, 40, no Santa Maria Goretti, em Porto Alegre: 45,34 m². A sala é vendida pela AMX Property como dação (imóvel que a incorporadora recebeu em pagamento) e sai de R$ 239.000 por R$ 215.000, com seis meses de condomínio pagos pela AMX.',
+        area: ['45,34 m²'],
+        tipologia: 'Sala comercial',
+        vagas: 'Sob consulta',
+        torres: 'Edifício comercial pronto',
+        unidades: '1 sala à venda',
+        valores: [
+          'A partir de R$ 215.000',
+          'De R$ 239.000 por R$ 215.000, com 6 meses de condomínio pagos pela AMX',
+          'Condição das peças de divulgação da AMX Property de novembro/2026. Sujeita a alteração sem aviso prévio e à disponibilidade.'
+        ],
+        endereco: 'Rua Santa Catarina, 40 · Santa Maria Goretti, Porto Alegre',
+        infra: { piscina: '', academia: '', festas: '', gourmet: '', kids: '', quadra: '', portaria: '', coworking: '' },
+        lazerGrupos: [],
+        diferenciais: ['Pronta para uso', 'Edifício corporativo com fachada de vidro', 'R$ 24.000 abaixo do valor anterior', '6 meses de condomínio pagos pela AMX'],
+        creditos: [['Venda', 'AMX Property (imóvel recebido em dação em pagamento)']],
+        plantas: [],
+        implantacao: [],
+        legal: 'Imóvel pronto, recebido pela AMX Property em dação em pagamento e oferecido à venda. Condição da peça de divulgação de novembro/2026 (preço e seis meses de condomínio pagos pela AMX), sujeita a alteração e à disponibilidade. Documentação sob consulta.',
+        torre: AX05 + 'fachada.webp', notaImagens: 'Foto do edifício.', regiao: REG_AX05,
+        fotos: [fotoAX05('fachada', 'Fachada do Neo Superquadra Corporate')]
       }
     ],
     // (07/12/2026) RFM: 9 empreendimentos do tabelao 'Parcerias RFM' (o Lorena 1724 ficou fora: a pasta nao tem imagem do predio)
