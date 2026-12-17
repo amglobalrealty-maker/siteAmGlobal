@@ -2689,6 +2689,29 @@
     .topo .botao { display: none; }
   }
 
+  /* (16/12) com o item Private Investments a barra nao cabe no notebook:
+     de 901 a 1499px ele vira so "Private" e os itens se aproximam um pouco.
+     No celular (menu aberto) e nas telas grandes o nome fica inteiro. */
+  @media (min-width: 901px) and (max-width: 1499px) {
+    .menu .menu-longo { display: none; }
+  }
+  @media (min-width: 901px) and (max-width: 1360px) {
+    .menu { gap: clamp(12px, 1.4vw, 18px); }
+    .menu a { letter-spacing: 0.14em; }
+    .topo-direita { gap: clamp(14px, 1.8vw, 24px); }
+  }
+  /* abaixo de 1100px nem assim cabe (ja nao cabia antes do item novo):
+     fica so o simbolo da marca, como na barra traduzida */
+  @media (min-width: 901px) and (max-width: 1100px) {
+    .topo .marca-nome { display: none; }
+    .topo .marca { flex-shrink: 0; }   /* sem isto o simbolo era espremido ate sumir */
+  }
+  @media (min-width: 901px) and (max-width: 1000px) {
+    .menu { gap: 11px; }
+    .menu a { letter-spacing: 0.09em; }
+    .topo-direita { gap: 12px; }
+  }
+
   @media (max-width: 1100px) {
     /* o bloco continua corrido; so a diferenca entre as duas escalas encolhe,
        porque numa tela estreita ela ficaria exagerada */
@@ -3023,6 +3046,8 @@
       <!-- (15/10) Empreendimentos: pagina propria, por pais, estado e cidade, com as
            parceiras e os empreendimentos de cada uma (empreendimentos.html) -->
       <a href="empreendimentos.html">Empreendimentos</a>
+      <!-- (16/12) Private Investments: Private Equity e off market para investidores qualificados -->
+      <a href="private-investments.html" class="notranslate">Private<span class="menu-longo"> Investments</span></a>
       <!-- "Mercado" volta aqui quando o painel de mercado for religado (ver a secao guardada, abaixo do Global) -->
       <a href="#contato">Contato</a>
     </nav>
