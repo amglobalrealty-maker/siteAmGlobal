@@ -767,7 +767,8 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0 clamp(24px, 2.8vw, 44px);
-    max-width: 820px;   /* (13/10) fica na coluna do texto; o planeta, do outro lado, sem nada por cima */
+    max-width: 1080px;  /* (13/10) era 820 na coluna do texto; (17/12) com o 05 Private Investments
+                           alargou para os cinco caberem numa linha so -- o planeta fica acima, sem nada por cima */
     margin-top: clamp(36px, 6vh, 64px);
     padding-top: clamp(16px, 2.4vh, 24px);
     border-top: 1px solid var(--linha-clara);
@@ -3307,12 +3308,14 @@
 
   </div>
 
-  <!-- os quatro servicos, so pelo nome; o texto completo esta na secao 04 -->
+  <!-- os servicos, so pelo nome; o texto dos quatro primeiros esta na secao 04.
+       O 05 (17/12) leva a pagina Private Investments -->
   <nav class="abertura-servicos sobe" aria-label="Serviços">
     <a href="#servicos" data-servico="comprar"><span class="abertura-num">01</span><span class="abertura-nome">Comprar</span></a>
     <a href="#servicos" data-servico="vender"><span class="abertura-num">02</span><span class="abertura-nome">Vender</span></a>
     <a href="#servicos" data-servico="investir"><span class="abertura-num">03</span><span class="abertura-nome">Investir</span></a>
     <a href="#servicos"><span class="abertura-num">04</span><span class="abertura-nome">Assessoria no exterior</span></a>
+    <a href="private-investments.html" class="notranslate"><span class="abertura-num">05</span><span class="abertura-nome">Private Investments</span></a>
   </nav>
   <!-- as pracas do site, como na referencia dela (13/10) -->
   <p class="abertura-pracas"><span>Brasil</span><span>Estados Unidos</span><span>Portugal</span><span>Emirados Árabes</span></p>
